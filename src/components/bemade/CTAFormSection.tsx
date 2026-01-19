@@ -193,14 +193,14 @@ const CTAFormSection = () => {
           <p className="text-cream/60 mb-4">Preferisci contattarci direttamente?</p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <a 
-              href="tel:+390312345678"
+              href="tel:+390362158329"
               className="inline-flex items-center gap-2 bg-card/50 border border-border rounded-full px-6 py-3 text-cream hover:border-primary/50 transition-colors"
             >
               <Phone className="w-4 h-4 text-primary" />
-              <span>+39 031 234 5678</span>
+              <span>+39 0362-1583295</span>
             </a>
             <a 
-              href="https://wa.me/393331234567"
+              href="https://wa.me/393400567815"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-secondary/10 border border-secondary/30 rounded-full px-6 py-3 text-cream hover:bg-secondary/20 transition-colors"

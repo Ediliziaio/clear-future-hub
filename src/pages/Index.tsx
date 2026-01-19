@@ -9,9 +9,11 @@ import OfferSection from "@/components/bemade/OfferSection";
 import ProductCatalog from "@/components/bemade/ProductCatalog";
 import TestimonialsSection from "@/components/bemade/TestimonialsSection";
 import GuaranteesSection from "@/components/bemade/GuaranteesSection";
+import ShowroomMapSection from "@/components/bemade/ShowroomMapSection";
 import CTAFormSection from "@/components/bemade/CTAFormSection";
 import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import FloatingCTA from "@/components/bemade/FloatingCTA";
+import LuminescentBackground from "@/components/bemade/LuminescentBackground";
 
 const Index = () => {
   const scrollToForm = () => {
@@ -30,10 +32,11 @@ const Index = () => {
         <link rel="canonical" href="https://www.bemade.it" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-screen bg-background relative">
+        <LuminescentBackground />
         <UrgencyBanner />
         <BeMadeHeader onOpenContact={scrollToForm} />
         
@@ -46,6 +49,7 @@ const Index = () => {
           <ProductCatalog onOpenContact={scrollToForm} />
           <TestimonialsSection />
           <GuaranteesSection />
+          <ShowroomMapSection />
           <CTAFormSection />
         </main>
         

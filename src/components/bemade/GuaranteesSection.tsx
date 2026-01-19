@@ -1,5 +1,5 @@
 import { useInView } from "@/hooks/useInView";
-import { Shield, RefreshCcw, Lock } from "lucide-react";
+import { Shield, Lock } from "lucide-react";
 
 const GuaranteesSection = () => {
   const { ref, isInView } = useInView({ threshold: 0.1 });
@@ -7,15 +7,9 @@ const GuaranteesSection = () => {
   const guarantees = [
     {
       icon: Shield,
-      title: "Struttura 20 Anni",
-      description: "Le strutture dei nostri divani sono garantite 20 anni. Non 2. Non 5. Venti. Se succede qualcosa alla struttura portante, interveniamo noi. Gratuitamente.",
-      highlight: "20 ANNI",
-    },
-    {
-      icon: RefreshCcw,
-      title: "Soddisfatto o Rimborsato",
-      description: "Hai 30 giorni dal momento della consegna per decidere. Siediti, usalo, fallo provare a tutta la famiglia. Se non sei soddisfatto al 100%, ti restituiamo ogni centesimo.",
-      highlight: "30 GIORNI",
+      title: "Garanzia a Vita",
+      description: "I nostri divani sono garantiti a vita. Non 2 anni. Non 5. Non 20. A VITA. Se succede qualcosa, interveniamo noi. Sempre. Gratuitamente.",
+      highlight: "A VITA",
     },
     {
       icon: Lock,
@@ -45,7 +39,7 @@ const GuaranteesSection = () => {
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            Le 3 Garanzie Che Eliminano{" "}
+            Le 2 Garanzie Che Eliminano{" "}
             <span className="text-primary">Ogni Tuo Rischio</span>
           </h2>
           <p 
@@ -59,7 +53,7 @@ const GuaranteesSection = () => {
         </div>
 
         {/* Guarantees grid */}
-        <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
           {guarantees.map((guarantee, index) => (
             <div 
               key={index}

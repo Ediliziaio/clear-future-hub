@@ -61,8 +61,8 @@
     --radius: 0.5rem;
 
     /* Typography */
-    --font-heading: 'Playfair Display', serif;
-    --font-body: 'Inter', sans-serif;
+    --font-heading: 'Inter Tight', sans-serif;
+    --font-body: 'Inter Tight', sans-serif;
 
     /* Shadows - Brand Bordeaux */
     --shadow-bordeaux: 0 0 40px hsl(345 75% 32% / 0.3);
@@ -242,6 +242,63 @@
     }
   }
 
+  /* Luminescent background animations */
+  @keyframes orb-float-1 {
+    0%, 100% {
+      transform: translate(0, 0) scale(1);
+      opacity: 0.4;
+    }
+    25% {
+      transform: translate(50px, -30px) scale(1.1);
+      opacity: 0.6;
+    }
+    50% {
+      transform: translate(20px, 40px) scale(0.9);
+      opacity: 0.3;
+    }
+    75% {
+      transform: translate(-30px, 10px) scale(1.05);
+      opacity: 0.5;
+    }
+  }
+
+  @keyframes orb-float-2 {
+    0%, 100% {
+      transform: translate(0, 0) scale(1);
+      opacity: 0.3;
+    }
+    33% {
+      transform: translate(-40px, 50px) scale(1.15);
+      opacity: 0.5;
+    }
+    66% {
+      transform: translate(30px, -20px) scale(0.85);
+      opacity: 0.35;
+    }
+  }
+
+  @keyframes orb-float-3 {
+    0%, 100% {
+      transform: translate(0, 0) scale(1);
+      opacity: 0.25;
+    }
+    50% {
+      transform: translate(-60px, -40px) scale(1.2);
+      opacity: 0.45;
+    }
+  }
+
+  @keyframes particle-pulse {
+    0%, 100% {
+      opacity: 0.2;
+      transform: scale(0.8);
+    }
+    50% {
+      opacity: 0.6;
+      transform: scale(1.2);
+    }
+  }
+
   .animate-fade-up {
     animation: fade-up 0.6s ease-out forwards;
   }
@@ -269,6 +326,22 @@
   .animate-shimmer {
     animation: shimmer 2s linear infinite;
     background-size: 200% 100%;
+  }
+
+  .animate-orb-1 {
+    animation: orb-float-1 20s ease-in-out infinite;
+  }
+
+  .animate-orb-2 {
+    animation: orb-float-2 25s ease-in-out infinite;
+  }
+
+  .animate-orb-3 {
+    animation: orb-float-3 30s ease-in-out infinite;
+  }
+
+  .animate-particle {
+    animation: particle-pulse 4s ease-in-out infinite;
   }
 
   .animation-delay-100 {

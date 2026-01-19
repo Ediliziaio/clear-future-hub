@@ -24,7 +24,7 @@ const FloatingCTA = () => {
         <div className="flex flex-col gap-3 animate-fade-up">
           {/* Phone */}
           <a
-            href="tel:+390312345678"
+            href="tel:+390362158329"
             className="flex items-center gap-3 bg-card border border-border rounded-full pl-4 pr-5 py-3 text-cream shadow-lg hover:border-primary/50 transition-all"
           >
             <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
@@ -35,7 +35,7 @@ const FloatingCTA = () => {
 
           {/* WhatsApp */}
           <a
-            href="https://wa.me/393331234567"
+            href="https://wa.me/393400567815"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 bg-card border border-border rounded-full pl-4 pr-5 py-3 text-cream shadow-lg hover:border-secondary/50 transition-all"

@@ -41,15 +41,15 @@ const BeMadeFooter = () => {
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
                 <span className="text-sm text-cream/70">
-                  Via del Design, 123<br />
-                  20821 Meda (MB)
+                  Via Marco Polo, 37<br />
+                  20821 - Meda (Monza Brianza)
                 </span>
               </li>
               <li>
-                <a href="tel:+390312345678" className="flex items-center gap-3 group">
+                <a href="tel:+390362158329" className="flex items-center gap-3 group">
                   <Phone className="w-4 h-4 text-primary flex-shrink-0" />
                   <span className="text-sm text-cream/70 group-hover:text-cream transition-colors">
-                    +39 031 234 5678
+                    +39 0362-1583295
                   </span>
                 </a>
               </li>
@@ -65,15 +65,15 @@ const BeMadeFooter = () => {
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
                 <span className="text-sm text-cream/70">
-                  Via dell'Artigianato, 45<br />
-                  20862 Arcore (MB)
+                  Via Felice Matteucci, 50<br />
+                  20862 - Arcore (Monza Brianza)
                 </span>
               </li>
               <li>
-                <a href="tel:+390398765432" className="flex items-center gap-3 group">
+                <a href="tel:+393400567815" className="flex items-center gap-3 group">
                   <Phone className="w-4 h-4 text-primary flex-shrink-0" />
                   <span className="text-sm text-cream/70 group-hover:text-cream transition-colors">
-                    +39 039 876 5432
+                    +39 340 056 7815
                   </span>
                 </a>
               </li>
@@ -99,14 +99,14 @@ const BeMadeFooter = () => {
             {/* Quick contact */}
             <div className="flex items-center gap-4">
               <a 
-                href="tel:+390312345678"
+                href="tel:+390362158329"
                 className="inline-flex items-center gap-2 bg-primary/10 border border-primary/30 rounded-full px-4 py-2 text-cream text-sm hover:bg-primary/20 transition-colors"
               >
                 <Phone className="w-4 h-4" />
                 <span>Chiama Ora</span>
               </a>
               <a 
-                href="https://wa.me/393331234567"
+                href="https://wa.me/393400567815"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-secondary/10 border border-secondary/30 rounded-full px-4 py-2 text-cream text-sm hover:bg-secondary/20 transition-colors"
