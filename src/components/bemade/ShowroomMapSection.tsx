@@ -1,0 +1,152 @@
+import { useInView } from "@/hooks/useInView";
+import { MapPin, Phone, Clock, Navigation } from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+const ShowroomMapSection = () => {
+  const { ref, isInView } = useInView({ threshold: 0.1 });
+
+  const showrooms = [
+    {
+      name: "Showroom Meda",
+      address: "Via Marco Polo, 37",
+      city: "20821 - Meda (Monza Brianza)",
+      phone: "+39 0362-1583295",
+      phoneLink: "tel:+390362158329",
+      mapsLink: "https://www.google.com/maps/search/?api=1&query=Via+Marco+Polo+37+20821+Meda+MB",
+      description: "Il cuore pulsante del design Made in Brianza",
+    },
+    {
+      name: "Showroom Arcore",
+      address: "Via Felice Matteucci, 50",
+      city: "20862 - Arcore (Monza Brianza)",
+      phone: "+39 340 056 7815",
+      phoneLink: "tel:+393400567815",
+      mapsLink: "https://www.google.com/maps/search/?api=1&query=Via+Felice+Matteucci+50+20862+Arcore+MB",
+      description: "Showroom ampliato con tutta la collezione",
+    },
+  ];
+
+  return (
+    <section ref={ref} className="py-20 md:py-32 bg-card relative overflow-hidden">
+      {/* Background decorations */}
+      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-secondary to-transparent" />
+      <div className="absolute top-1/3 left-10 w-64 h-64 bg-secondary/5 rounded-full blur-3xl" />
+      <div className="absolute bottom-1/4 right-10 w-80 h-80 bg-primary/5 rounded-full blur-3xl" />
+
+      <div className="container mx-auto px-4 relative z-10">
+        {/* Section header */}
+        <div className="max-w-3xl mx-auto text-center mb-16">
+          <p 
+            className={`text-secondary font-body text-sm uppercase tracking-[0.2em] mb-4 transition-all duration-700 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            Vieni a Trovarci
+          </p>
+          <h2 
+            className={`font-heading text-3xl md:text-4xl lg:text-5xl text-cream mb-6 transition-all duration-700 delay-100 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            I Nostri <span className="text-primary">Showroom</span>
+          </h2>
+          <p 
+            className={`text-lg text-cream/60 transition-all duration-700 delay-200 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            Due location esclusive nel cuore della Brianza, la capitale mondiale del mobile.
+          </p>
+        </div>
+
+        {/* Map embed */}
+        <div 
+          className={`mb-12 rounded-2xl overflow-hidden border border-border shadow-elegant transition-all duration-700 delay-300 ${
+            isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          }`}
+        >
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d89254.26891741!2d9.194!3d45.62!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786ba3c4ecbb4f1%3A0x4f86f61b9e0a7cde!2sMeda%2C%20MB!5e0!3m2!1sit!2sit!4v1700000000000!5m2!1sit!2sit"
+            width="100%"
+            height="400"
+            style={{ border: 0 }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            className="grayscale contrast-125 opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-500"
+            title="Mappa Showroom BeMade"
+          />
+        </div>
+
+        {/* Showroom cards */}
+        <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          {showrooms.map((showroom, index) => (
+            <div 
+              key={index}
+              className={`bg-background/50 border border-border rounded-2xl p-8 transition-all duration-700 hover:border-primary/30 ${
+                isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+              }`}
+              style={{ transitionDelay: `${400 + index * 100}ms` }}
+            >
+              {/* Showroom name */}
+              <h3 className="font-heading text-2xl text-cream mb-2">{showroom.name}</h3>
+              <p className="text-secondary text-sm mb-6">{showroom.description}</p>
+
+              {/* Address */}
+              <div className="flex items-start gap-3 mb-4">
+                <MapPin className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <div>
+                  <p className="text-cream">{showroom.address}</p>
+                  <p className="text-cream/70">{showroom.city}</p>
+                </div>
+              </div>
+
+              {/* Phone */}
+              <a 
+                href={showroom.phoneLink}
+                className="flex items-center gap-3 mb-4 group"
+              >
+                <Phone className="w-5 h-5 text-primary flex-shrink-0" />
+                <span className="text-cream group-hover:text-primary transition-colors">{showroom.phone}</span>
+              </a>
+
+              {/* Hours */}
+              <div className="flex items-center gap-3 mb-6 text-cream/60">
+                <Clock className="w-5 h-5 flex-shrink-0" />
+                <span>Lun - Sab: 9:00 - 19:00</span>
+              </div>
+
+              {/* CTA */}
+              <a 
+                href={showroom.mapsLink}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Button 
+                  variant="outline" 
+                  className="w-full border-primary/30 text-cream hover:bg-primary/10 hover:border-primary"
+                >
+                  <Navigation className="w-4 h-4 mr-2" />
+                  Ottieni Indicazioni
+                </Button>
+              </a>
+            </div>
+          ))}
+        </div>
+
+        {/* Bottom text */}
+        <p 
+          className={`text-center text-cream/50 text-sm mt-12 max-w-xl mx-auto transition-all duration-700 ${
+            isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          }`}
+          style={{ transitionDelay: "600ms" }}
+        >
+          Parcheggio gratuito disponibile presso entrambi gli showroom. 
+          Ti consigliamo di prenotare la visita per assicurarti una consulenza dedicata.
+        </p>
+      </div>
+    </section>
+  );
+};
+
+export default ShowroomMapSection;

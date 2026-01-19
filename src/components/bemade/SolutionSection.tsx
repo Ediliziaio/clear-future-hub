@@ -82,13 +82,24 @@ const SolutionSection = () => {
           </p>
         </div>
 
-        {/* Origin story */}
+        {/* Origin story with Founder */}
         <div 
           className={`max-w-3xl mx-auto mb-20 transition-all duration-700 delay-300 ${
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
           <div className="bg-card/50 border border-border rounded-xl p-8 md:p-12">
+            {/* Founder highlight */}
+            <div className="flex items-center gap-4 mb-8 pb-6 border-b border-border">
+              <div className="w-16 h-16 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                <span className="text-2xl font-bold text-primary">DC</span>
+              </div>
+              <div>
+                <h3 className="font-heading text-xl text-cream font-semibold">Daniele Corti</h3>
+                <p className="text-secondary text-sm">Fondatore BeMade • Da oltre 20 anni disegna e produce divani artigianali</p>
+              </div>
+            </div>
+            
             <p className="text-cream/80 text-lg leading-relaxed mb-6">
               BeMade nasce da una missione precisa: portare nelle case degli italiani divani artigianali 
               di altissima qualità, completamente personalizzabili, a un prezzo giusto — eliminando tutti 

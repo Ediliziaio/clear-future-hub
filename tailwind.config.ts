@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        heading: ['Playfair Display', 'serif'],
-        body: ['Inter', 'sans-serif'],
+        heading: ['Inter Tight', 'sans-serif'],
+        body: ['Inter Tight', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
