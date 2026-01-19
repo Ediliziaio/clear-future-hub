@@ -1,77 +1,56 @@
-import { useState } from "react";
 import { Helmet } from "react-helmet-async";
-import Header from "@/components/Header";
-import HeroSection from "@/components/HeroSection";
-import ProblemSection from "@/components/ProblemSection";
-import StatisticsSection from "@/components/StatisticsSection";
-import PositioningSection from "@/components/PositioningSection";
-import IntermediateCTA from "@/components/IntermediateCTA";
-import MethodSection from "@/components/MethodSection";
-import CrisiImpresaSection from "@/components/CrisiImpresaSection";
-import AuthoritySection from "@/components/AuthoritySection";
-import TeamSection from "@/components/TeamSection";
-import ComparisonSection from "@/components/ComparisonSection";
-import CaseStudiesSection from "@/components/CaseStudiesSection";
-import TestimonialsSection from "@/components/TestimonialsSection";
-import FAQSection from "@/components/FAQSection";
-import FinalCTASection from "@/components/FinalCTASection";
-import Footer from "@/components/Footer";
-import ContactModal from "@/components/ContactModal";
-import StickyCTA from "@/components/StickyCTA";
+import UrgencyBanner from "@/components/bemade/UrgencyBanner";
+import BeMadeHeader from "@/components/bemade/BeMadeHeader";
+import BeMadeHero from "@/components/bemade/BeMadeHero";
+import IntroSection from "@/components/bemade/IntroSection";
+import ProblemSection from "@/components/bemade/ProblemSection";
+import SolutionSection from "@/components/bemade/SolutionSection";
+import OfferSection from "@/components/bemade/OfferSection";
+import ProductCatalog from "@/components/bemade/ProductCatalog";
+import TestimonialsSection from "@/components/bemade/TestimonialsSection";
+import GuaranteesSection from "@/components/bemade/GuaranteesSection";
+import CTAFormSection from "@/components/bemade/CTAFormSection";
+import BeMadeFooter from "@/components/bemade/BeMadeFooter";
+import FloatingCTA from "@/components/bemade/FloatingCTA";
 
 const Index = () => {
-  const [isContactOpen, setIsContactOpen] = useState(false);
-
-  const openContact = () => setIsContactOpen(true);
-  const closeContact = () => setIsContactOpen(false);
+  const scrollToForm = () => {
+    document.getElementById("showroom")?.scrollIntoView({ behavior: "smooth" });
+  };
 
   return (
     <>
       <Helmet>
-        <title>Studio Tutela Debito | Avvocati Specializzati in Gestione Debiti</title>
+        <title>BeMade | Divani Artigianali Made in Brianza</title>
         <meta 
           name="description" 
-          content="Studio legale specializzato nella tutela del debitore. Consulenza legale per sovraindebitamento, ristrutturazione debiti e protezione patrimoniale. Primo colloquio gratuito." 
+          content="Divani artigianali su misura Made in Brianza. Qualità certificata, personalizzazione totale, prezzi diretti dal produttore. Showroom a Meda e Arcore. Sconto 50% fino a fine mese." 
         />
-        <meta name="keywords" content="avvocato debiti, tutela debitore, sovraindebitamento, ristrutturazione debiti, consulenza legale debiti" />
-        <link rel="canonical" href="https://www.studiotutedebito.it" />
+        <meta name="keywords" content="divani artigianali, divani su misura, divani Brianza, divani Meda, divani Arcore, divani Made in Italy" />
+        <link rel="canonical" href="https://www.bemade.it" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
       </Helmet>
 
       <div className="min-h-screen bg-background">
-        <Header onOpenContact={openContact} />
+        <UrgencyBanner />
+        <BeMadeHeader onOpenContact={scrollToForm} />
         
         <main>
-          <HeroSection onOpenContact={openContact} />
-          <CaseStudiesSection onOpenContact={openContact} />
+          <BeMadeHero onOpenContact={scrollToForm} />
+          <IntroSection />
           <ProblemSection />
-          <IntermediateCTA 
-            onOpenContact={openContact} 
-            text="Non restare fermo. Ogni giorno conta."
-          />
-          <StatisticsSection />
-          <PositioningSection />
-          <IntermediateCTA 
-            onOpenContact={openContact} 
-            text="Inizia oggi il tuo percorso verso la serenità."
-          />
-          <MethodSection />
-          <CrisiImpresaSection />
-          <AuthoritySection />
-          <TeamSection />
-          <ComparisonSection />
-          <IntermediateCTA 
-            onOpenContact={openContact} 
-            text="Scopri come possiamo aiutarti."
-          />
+          <SolutionSection />
+          <OfferSection onOpenContact={scrollToForm} />
+          <ProductCatalog onOpenContact={scrollToForm} />
           <TestimonialsSection />
-          <FAQSection />
-          <FinalCTASection onOpenContact={openContact} />
+          <GuaranteesSection />
+          <CTAFormSection />
         </main>
         
-        <Footer />
-        
-        <ContactModal isOpen={isContactOpen} onClose={closeContact} />
-        <StickyCTA onOpenContact={openContact} />
+        <BeMadeFooter />
+        <FloatingCTA />
       </div>
     </>
   );
