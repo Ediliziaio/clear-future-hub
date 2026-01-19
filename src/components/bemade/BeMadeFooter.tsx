@@ -5,25 +5,25 @@ const BeMadeFooter = () => {
   return (
     <footer className="bg-card border-t border-border">
       {/* Urgency reminder */}
-      <div className="bg-primary/10 border-b border-primary/20 py-4">
+      <div className="bg-primary/10 border-b border-primary/20 py-3 md:py-4">
         <div className="container mx-auto px-4 text-center">
-          <p className="text-cream text-sm">
+          <p className="text-cream text-xs md:text-sm">
             ⚠️ <span className="font-bold">RICORDA:</span> Questa offerta scade a fine mese. 
-            Lo sconto del 50% scompare. Non lasciare che succeda.
+            <span className="hidden sm:inline"> Lo sconto del 50% scompare. Non lasciare che succeda.</span>
           </p>
         </div>
       </div>
 
-      <div className="container mx-auto px-4 py-16">
-        <div className="grid md:grid-cols-4 gap-10">
+      <div className="container mx-auto px-4 py-10 md:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-10">
           {/* Brand */}
-          <div className="md:col-span-2">
+          <div className="md:col-span-2 text-center md:text-left">
             <img 
               src={bemadeLogo} 
               alt="BeMade - Divani Artigianali" 
-              className="h-14 w-auto mb-4"
+              className="h-12 md:h-14 w-auto mb-4 mx-auto md:mx-0"
             />
-            <p className="text-cream/70 text-sm leading-relaxed max-w-md mb-4">
+            <p className="text-cream/70 text-sm leading-relaxed max-w-md mb-4 mx-auto md:mx-0">
               Divani Artigianali Made in Brianza. Dal nostro laboratorio, al tuo salotto. 
               Senza intermediari.
             </p>
@@ -33,20 +33,20 @@ const BeMadeFooter = () => {
           </div>
 
           {/* Showroom Meda */}
-          <div>
+          <div className="text-center md:text-left">
             <h4 className="font-heading text-sm font-semibold text-cream uppercase tracking-wider mb-4">
               Showroom Meda
             </h4>
             <ul className="space-y-3">
-              <li className="flex items-start gap-3">
+              <li className="flex items-start gap-3 justify-center md:justify-start">
                 <MapPin className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
                 <span className="text-sm text-cream/70">
                   Via Marco Polo, 37<br />
-                  20821 - Meda (Monza Brianza)
+                  20821 - Meda (MB)
                 </span>
               </li>
               <li>
-                <a href="tel:+390362158329" className="flex items-center gap-3 group">
+                <a href="tel:+390362158329" className="flex items-center gap-3 group justify-center md:justify-start min-h-[44px]">
                   <Phone className="w-4 h-4 text-primary flex-shrink-0" />
                   <span className="text-sm text-cream/70 group-hover:text-cream transition-colors">
                     +39 0362-1583295
@@ -57,20 +57,20 @@ const BeMadeFooter = () => {
           </div>
 
           {/* Showroom Arcore */}
-          <div>
+          <div className="text-center md:text-left">
             <h4 className="font-heading text-sm font-semibold text-cream uppercase tracking-wider mb-4">
               Showroom Arcore
             </h4>
             <ul className="space-y-3">
-              <li className="flex items-start gap-3">
+              <li className="flex items-start gap-3 justify-center md:justify-start">
                 <MapPin className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
                 <span className="text-sm text-cream/70">
                   Via Felice Matteucci, 50<br />
-                  20862 - Arcore (Monza Brianza)
+                  20862 - Arcore (MB)
                 </span>
               </li>
               <li>
-                <a href="tel:+393400567815" className="flex items-center gap-3 group">
+                <a href="tel:+393400567815" className="flex items-center gap-3 group justify-center md:justify-start min-h-[44px]">
                   <Phone className="w-4 h-4 text-primary flex-shrink-0" />
                   <span className="text-sm text-cream/70 group-hover:text-cream transition-colors">
                     +39 340 056 7815
@@ -82,10 +82,10 @@ const BeMadeFooter = () => {
         </div>
 
         {/* Contact bar */}
-        <div className="border-t border-border mt-12 pt-8">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="border-t border-border mt-8 md:mt-12 pt-6 md:pt-8">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6">
             {/* Hours & Email */}
-            <div className="flex flex-wrap items-center justify-center gap-6">
+            <div className="flex flex-wrap items-center justify-center gap-4 md:gap-6">
               <div className="flex items-center gap-2 text-cream/60 text-sm">
                 <Clock className="w-4 h-4 text-secondary" />
                 <span>Lun - Sab: 9:00 - 19:00</span>
@@ -97,19 +97,19 @@ const BeMadeFooter = () => {
             </div>
 
             {/* Quick contact */}
-            <div className="flex items-center gap-4">
+            <div className="flex items-center gap-3 w-full md:w-auto">
               <a 
                 href="tel:+390362158329"
-                className="inline-flex items-center gap-2 bg-primary/10 border border-primary/30 rounded-full px-4 py-2 text-cream text-sm hover:bg-primary/20 transition-colors"
+                className="flex-1 md:flex-none inline-flex items-center justify-center gap-2 bg-primary/10 border border-primary/30 rounded-full px-4 py-2.5 text-cream text-sm hover:bg-primary/20 transition-colors min-h-[44px]"
               >
                 <Phone className="w-4 h-4" />
-                <span>Chiama Ora</span>
+                <span>Chiama</span>
               </a>
               <a 
                 href="https://wa.me/393400567815"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-secondary/10 border border-secondary/30 rounded-full px-4 py-2 text-cream text-sm hover:bg-secondary/20 transition-colors"
+                className="flex-1 md:flex-none inline-flex items-center justify-center gap-2 bg-secondary/10 border border-secondary/30 rounded-full px-4 py-2.5 text-cream text-sm hover:bg-secondary/20 transition-colors min-h-[44px]"
               >
                 <MessageSquare className="w-4 h-4" />
                 <span>WhatsApp</span>
@@ -119,20 +119,20 @@ const BeMadeFooter = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="border-t border-border mt-8 pt-8">
+        <div className="border-t border-border mt-6 md:mt-8 pt-6 md:pt-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-            <p className="text-xs text-cream/50">
+            <p className="text-xs text-cream/50 text-center md:text-left">
               © {new Date().getFullYear()} BeMade Divani Artigianali. Tutti i diritti riservati.
             </p>
-            <div className="flex items-center gap-6">
-              <a href="#" className="text-xs text-cream/50 hover:text-cream transition-colors">
+            <div className="flex items-center gap-4 md:gap-6">
+              <a href="#" className="text-xs text-cream/50 hover:text-cream transition-colors min-h-[44px] flex items-center">
                 Privacy Policy
               </a>
-              <a href="#" className="text-xs text-cream/50 hover:text-cream transition-colors">
+              <a href="#" className="text-xs text-cream/50 hover:text-cream transition-colors min-h-[44px] flex items-center">
                 Cookie Policy
               </a>
-              <a href="#" className="text-xs text-cream/50 hover:text-cream transition-colors">
-                Condizioni di Vendita
+              <a href="#" className="text-xs text-cream/50 hover:text-cream transition-colors min-h-[44px] flex items-center">
+                Condizioni
               </a>
             </div>
           </div>
