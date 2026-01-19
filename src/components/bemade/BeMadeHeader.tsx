@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Star } from "lucide-react";
 import bemadeLogo from "@/assets/bemade-logo.png";
 
 interface BeMadeHeaderProps {
@@ -38,14 +38,27 @@ const BeMadeHeader = ({ onOpenContact }: BeMadeHeaderProps) => {
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
-          {/* Logo */}
-          <a href="/" className="flex items-center">
-            <img 
-              src={bemadeLogo} 
-              alt="BeMade - Divani Artigianali" 
-              className="h-12 md:h-14 w-auto"
-            />
-          </a>
+          {/* Logo + Google badge */}
+          <div className="flex items-center gap-4">
+            <a href="/" className="flex items-center">
+              <img 
+                src={bemadeLogo} 
+                alt="BeMade - Divani Artigianali" 
+                className="h-12 md:h-14 w-auto"
+              />
+            </a>
+            {/* Google Reviews Badge */}
+            <div className="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-card/80 border border-border">
+              <div className="flex items-center gap-0.5">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="w-3 h-3 text-yellow-400 fill-yellow-400" />
+                ))}
+              </div>
+              <span className="text-xs text-cream">
+                <strong className="text-yellow-400">4.8</strong> +500 recensioni
+              </span>
+            </div>
+          </div>
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-8">

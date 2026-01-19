@@ -4,8 +4,11 @@ import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeHero from "@/components/bemade/BeMadeHero";
 import IntroSection from "@/components/bemade/IntroSection";
 import ProblemSection from "@/components/bemade/ProblemSection";
+import FactorySection from "@/components/bemade/FactorySection";
 import SolutionSection from "@/components/bemade/SolutionSection";
+import ProcessSection from "@/components/bemade/ProcessSection";
 import OfferSection from "@/components/bemade/OfferSection";
+import StatisticsSection from "@/components/bemade/StatisticsSection";
 import ProductCatalog from "@/components/bemade/ProductCatalog";
 import TestimonialsSection from "@/components/bemade/TestimonialsSection";
 import GuaranteesSection from "@/components/bemade/GuaranteesSection";
@@ -23,12 +26,12 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>BeMade | Divani Artigianali Made in Brianza</title>
+        <title>BeMade | Divani Artigianali Made in Brianza — Fabbrica Diretta</title>
         <meta 
           name="description" 
-          content="Divani artigianali su misura Made in Brianza. Qualità certificata, personalizzazione totale, prezzi diretti dal produttore. Showroom a Meda e Arcore. Sconto 50% fino a fine mese." 
+          content="Divani artigianali su misura Made in Brianza. Direttamente dalla fabbrica, zero intermediari. +500 recensioni Google 4.8 stelle. Showroom a Meda e Arcore. Sconto 50% fino a fine mese." 
         />
-        <meta name="keywords" content="divani artigianali, divani su misura, divani Brianza, divani Meda, divani Arcore, divani Made in Italy" />
+        <meta name="keywords" content="divani artigianali, divani su misura, divani Brianza, divani Meda, divani Arcore, divani Made in Italy, fabbrica divani, produttori divani" />
         <link rel="canonical" href="https://www.bemade.it" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -44,8 +47,11 @@ const Index = () => {
           <BeMadeHero onOpenContact={scrollToForm} />
           <IntroSection />
           <ProblemSection />
+          <FactorySection />
           <SolutionSection />
+          <ProcessSection />
           <OfferSection onOpenContact={scrollToForm} />
+          <StatisticsSection />
           <ProductCatalog onOpenContact={scrollToForm} />
           <TestimonialsSection />
           <GuaranteesSection />

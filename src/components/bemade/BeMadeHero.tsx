@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Star, Factory } from "lucide-react";
 import { useInView } from "@/hooks/useInView";
 
 interface BeMadeHeroProps {
@@ -29,14 +29,41 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
       </div>
 
       {/* Decorative elements */}
-      <div className="absolute top-1/4 left-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl" />
-      <div className="absolute bottom-1/4 right-10 w-80 h-80 bg-secondary/10 rounded-full blur-3xl" />
+      <div className="absolute top-1/4 left-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl animate-orb-1" />
+      <div className="absolute bottom-1/4 right-10 w-80 h-80 bg-secondary/10 rounded-full blur-3xl animate-orb-2" />
+      <div className="absolute top-1/2 right-1/4 w-40 h-40 bg-primary/5 rounded-full blur-2xl animate-orb-3" />
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
+          {/* Google Reviews Badge - Mobile */}
+          <div 
+            className={`md:hidden inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card/80 border border-border mb-6 transition-all duration-700 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            <div className="flex items-center gap-0.5">
+              {[...Array(5)].map((_, i) => (
+                <Star key={i} className="w-3 h-3 text-yellow-400 fill-yellow-400" />
+              ))}
+            </div>
+            <span className="text-xs text-cream">
+              <strong className="text-yellow-400">4.8</strong> +500 recensioni Google
+            </span>
+          </div>
+
+          {/* Factory Badge */}
+          <div 
+            className={`inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary/10 border border-secondary/20 mb-4 transition-all duration-700 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            <Factory className="w-4 h-4 text-secondary" />
+            <span className="text-xs md:text-sm text-secondary font-medium">Direttamente dalla Fabbrica — Zero Intermediari</span>
+          </div>
+
           {/* Pre-headline */}
           <p 
-            className={`text-secondary font-body text-sm md:text-base uppercase tracking-[0.3em] mb-6 transition-all duration-700 ${
+            className={`text-secondary font-body text-sm md:text-base uppercase tracking-[0.3em] mb-6 transition-all duration-700 delay-100 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
