@@ -6,8 +6,8 @@ const HeroVideoSection = () => {
   const { ref, isInView } = useInView({ threshold: 0.1 });
   const [isPlaying, setIsPlaying] = useState(false);
   
-  // Replace with your actual YouTube video ID
-  const youtubeVideoId = ""; // Add your YouTube video ID here
+  // YouTube video ID - Main presentation video
+  const youtubeVideoId = "Ql2o5YFU1j4";
 
   return (
     <section ref={ref} className="py-12 md:py-16 bg-background relative overflow-hidden">
@@ -63,7 +63,7 @@ const HeroVideoSection = () => {
                     Guarda il Video
                   </p>
                   <p className="text-cream/50 text-sm mt-1">
-                    Scopri la nostra storia
+                    Scopri come nasce un divano BeMade
                   </p>
 
                   {/* Placeholder text if no video */}

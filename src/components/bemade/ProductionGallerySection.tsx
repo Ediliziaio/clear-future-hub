@@ -1,24 +1,38 @@
 import { useInView } from "@/hooks/useInView";
 import { useState } from "react";
 import { ChevronLeft, ChevronRight, Play, Image, Video } from "lucide-react";
-import { Button } from "@/components/ui/button";
+
+// Import laboratory photos
+import sparachiodi from "@/assets/laboratorio/sparachiodi.jpg";
+import magazzinoTelai from "@/assets/laboratorio/magazzino-telai.jpg";
+import cinghieElastiche from "@/assets/laboratorio/cinghie-elastiche.jpg";
+import taglioTessuto from "@/assets/laboratorio/taglio-tessuto.jpg";
+import montaggio from "@/assets/laboratorio/montaggio.jpg";
+import cucitura from "@/assets/laboratorio/cucitura.jpg";
+import meccanismoRelax from "@/assets/laboratorio/meccanismo-relax.jpg";
+import controlloQualita from "@/assets/laboratorio/controllo-qualita.jpg";
+import divanoFinito from "@/assets/laboratorio/divano-finito.jpg";
+import fabbricaAerea from "@/assets/laboratorio/fabbrica-aerea.jpg";
 
 const ProductionGallerySection = () => {
   const { ref, isInView } = useInView({ threshold: 0.1 });
   const [currentSlide, setCurrentSlide] = useState(0);
 
-  // Placeholder images - will be replaced with actual factory photos
   const galleryImages = [
-    { id: 1, placeholder: true, title: "Il nostro laboratorio" },
-    { id: 2, placeholder: true, title: "Artigiani al lavoro" },
-    { id: 3, placeholder: true, title: "Selezione materiali" },
-    { id: 4, placeholder: true, title: "Cucitura artigianale" },
-    { id: 5, placeholder: true, title: "Controllo qualità" },
-    { id: 6, placeholder: true, title: "Prodotto finito" },
+    { id: 1, src: fabbricaAerea, title: "La nostra fabbrica" },
+    { id: 2, src: magazzinoTelai, title: "Telai in legno massello" },
+    { id: 3, src: cinghieElastiche, title: "Cinghie elastiche premium" },
+    { id: 4, src: sparachiodi, title: "Assemblaggio struttura" },
+    { id: 5, src: taglioTessuto, title: "Taglio tessuti" },
+    { id: 6, src: montaggio, title: "Montaggio componenti" },
+    { id: 7, src: cucitura, title: "Cucitura artigianale" },
+    { id: 8, src: meccanismoRelax, title: "Meccanismi relax" },
+    { id: 9, src: controlloQualita, title: "Controllo qualità" },
+    { id: 10, src: divanoFinito, title: "Il risultato finale" },
   ];
 
-  // YouTube video placeholder - replace VIDEO_ID with actual YouTube video ID
-  const youtubeVideoId = ""; // Add your YouTube video ID here
+  // YouTube video ID - Titolare presentation
+  const youtubeVideoId = "uV969PlBLsU";
 
   const nextSlide = () => {
     setCurrentSlide((prev) => (prev + 1) % galleryImages.length);
@@ -73,40 +87,37 @@ const ProductionGallerySection = () => {
               <h3 className="font-heading text-xl text-cream">Galleria Foto</h3>
             </div>
             
-            <div className="relative rounded-2xl overflow-hidden bg-background/50 border border-border aspect-[4/3]">
+            <div className="relative rounded-2xl overflow-hidden bg-background/50 border border-border aspect-[4/3] group">
               {/* Main slide */}
-              <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-muted to-background">
-                {galleryImages[currentSlide].placeholder ? (
-                  <div className="text-center p-8">
-                    <Image className="w-16 h-16 text-primary/30 mx-auto mb-4" />
-                    <p className="text-cream/40 text-sm">{galleryImages[currentSlide].title}</p>
-                    <p className="text-cream/30 text-xs mt-2">Carica foto laboratorio</p>
-                  </div>
-                ) : (
-                  <img 
-                    src={galleryImages[currentSlide].title} 
-                    alt={galleryImages[currentSlide].title}
-                    className="w-full h-full object-cover"
-                  />
-                )}
+              <div className="absolute inset-0">
+                <img 
+                  src={galleryImages[currentSlide].src} 
+                  alt={galleryImages[currentSlide].title}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                {/* Overlay with title */}
+                <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4">
+                  <p className="text-cream font-heading text-lg">{galleryImages[currentSlide].title}</p>
+                </div>
               </div>
 
               {/* Navigation arrows */}
               <button 
                 onClick={prevSlide}
-                className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-background/80 border border-border flex items-center justify-center text-cream hover:bg-primary/20 hover:border-primary transition-all"
+                className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-background/80 border border-border flex items-center justify-center text-cream hover:bg-primary/20 hover:border-primary transition-all opacity-0 group-hover:opacity-100"
               >
                 <ChevronLeft className="w-5 h-5" />
               </button>
               <button 
                 onClick={nextSlide}
-                className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-background/80 border border-border flex items-center justify-center text-cream hover:bg-primary/20 hover:border-primary transition-all"
+                className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-background/80 border border-border flex items-center justify-center text-cream hover:bg-primary/20 hover:border-primary transition-all opacity-0 group-hover:opacity-100"
               >
                 <ChevronRight className="w-5 h-5" />
               </button>
 
               {/* Slide counter */}
-              <div className="absolute bottom-4 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-background/80 border border-border">
+              <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-background/80 border border-border">
                 <span className="text-xs text-cream">
                   {currentSlide + 1} / {galleryImages.length}
                 </span>
@@ -137,34 +148,22 @@ const ProductionGallerySection = () => {
           >
             <div className="flex items-center gap-2 mb-4">
               <Video className="w-5 h-5 text-secondary" />
-              <h3 className="font-heading text-xl text-cream">Video Tour</h3>
+              <h3 className="font-heading text-xl text-cream">Le Parole del Fondatore</h3>
             </div>
 
             <div className="relative rounded-2xl overflow-hidden bg-background/50 border border-border aspect-[4/3]">
-              {youtubeVideoId ? (
-                <iframe
-                  src={`https://www.youtube.com/embed/${youtubeVideoId}?rel=0`}
-                  title="BeMade - Tour del Laboratorio"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                  className="absolute inset-0 w-full h-full"
-                />
-              ) : (
-                <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-muted to-background group cursor-pointer hover:bg-muted/50 transition-all">
-                  <div className="text-center">
-                    <div className="w-20 h-20 rounded-full bg-primary/20 border-2 border-primary flex items-center justify-center mx-auto mb-4 group-hover:bg-primary/30 group-hover:scale-110 transition-all">
-                      <Play className="w-8 h-8 text-primary ml-1" />
-                    </div>
-                    <p className="text-cream/60 text-sm">Video Tour del Laboratorio</p>
-                    <p className="text-cream/30 text-xs mt-2">Inserisci ID video YouTube</p>
-                  </div>
-                </div>
-              )}
+              <iframe
+                src={`https://www.youtube.com/embed/${youtubeVideoId}?rel=0`}
+                title="BeMade - Le Parole del Fondatore"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                className="absolute inset-0 w-full h-full"
+              />
             </div>
 
             {/* Video description */}
             <p className="text-cream/50 text-sm mt-4 text-center">
-              Guarda come nascono i nostri divani: dalla selezione dei materiali al prodotto finito.
+              Ascolta direttamente da chi ha fondato BeMade la passione che mettiamo in ogni divano.
             </p>
           </div>
         </div>
