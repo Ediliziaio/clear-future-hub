@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
-import { ChevronDown, Star, Factory } from "lucide-react";
+import { ChevronDown, Star, Factory, Play } from "lucide-react";
 import { useInView } from "@/hooks/useInView";
+import { useState } from "react";
 
 interface BeMadeHeroProps {
   onOpenContact: () => void;
@@ -8,6 +9,7 @@ interface BeMadeHeroProps {
 
 const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
   const { ref, isInView } = useInView({ threshold: 0.1 });
+  const [isVideoPlaying, setIsVideoPlaying] = useState(false);
 
   const scrollToContent = () => {
     const element = document.getElementById("intro");
@@ -89,6 +91,45 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
           >
             (E Che Questo Mese Puoi Portarti a Casa con uno Sconto Fino al 50% — Prima Che Sia Troppo Tardi)
           </p>
+
+          {/* Hero Video */}
+          <div 
+            className={`relative max-w-3xl mx-auto mb-8 transition-all duration-700 delay-250 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            <div className="relative aspect-video rounded-2xl overflow-hidden border-2 border-primary/30 shadow-2xl">
+              {!isVideoPlaying ? (
+                <button
+                  onClick={() => setIsVideoPlaying(true)}
+                  className="absolute inset-0 w-full h-full group cursor-pointer"
+                >
+                  {/* Video Thumbnail */}
+                  <img 
+                    src={`https://img.youtube.com/vi/-AmLHlk-Pq4/maxresdefault.jpg`}
+                    alt="Video BeMade"
+                    className="w-full h-full object-cover"
+                  />
+                  {/* Overlay */}
+                  <div className="absolute inset-0 bg-charcoal/40 group-hover:bg-charcoal/30 transition-colors duration-300" />
+                  {/* Play Button */}
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-primary/90 group-hover:bg-primary flex items-center justify-center transition-all duration-300 group-hover:scale-110 glow-bordeaux">
+                      <Play className="w-8 h-8 md:w-10 md:h-10 text-cream fill-cream ml-1" />
+                    </div>
+                  </div>
+                </button>
+              ) : (
+                <iframe
+                  src="https://www.youtube.com/embed/-AmLHlk-Pq4?autoplay=1&rel=0"
+                  title="Video BeMade"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  className="absolute inset-0 w-full h-full"
+                />
+              )}
+            </div>
+          </div>
 
           {/* Description */}
           <p 
