@@ -1,0 +1,114 @@
+import { Button } from "@/components/ui/button";
+import { ChevronDown } from "lucide-react";
+import { useInView } from "@/hooks/useInView";
+
+interface BeMadeHeroProps {
+  onOpenContact: () => void;
+}
+
+const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
+  const { ref, isInView } = useInView({ threshold: 0.1 });
+
+  const scrollToContent = () => {
+    const element = document.getElementById("intro");
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
+  return (
+    <section 
+      ref={ref}
+      className="relative min-h-screen flex items-center justify-center pt-32 pb-20 overflow-hidden"
+    >
+      {/* Background with subtle pattern */}
+      <div className="absolute inset-0 bg-gradient-hero">
+        <div className="absolute inset-0 opacity-5" style={{
+          backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23EDDDD5' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+        }} />
+      </div>
+
+      {/* Decorative elements */}
+      <div className="absolute top-1/4 left-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-1/4 right-10 w-80 h-80 bg-secondary/10 rounded-full blur-3xl" />
+
+      <div className="container mx-auto px-4 relative z-10">
+        <div className="max-w-4xl mx-auto text-center">
+          {/* Pre-headline */}
+          <p 
+            className={`text-secondary font-body text-sm md:text-base uppercase tracking-[0.3em] mb-6 transition-all duration-700 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            Finalmente svelato il segreto dei salotti più ammirati della Brianza
+          </p>
+
+          {/* Main Headline */}
+          <h1 
+            className={`font-heading text-4xl md:text-5xl lg:text-6xl xl:text-7xl text-cream leading-tight mb-6 transition-all duration-700 delay-100 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            Il Divano Che i Tuoi Ospiti Non Smetteranno di{" "}
+            <span className="text-primary">Toccare, Ammirare</span> e...{" "}
+            <span className="italic">Invidiarti</span>
+          </h1>
+
+          {/* Sub-headline */}
+          <p 
+            className={`text-lg md:text-xl text-cream/80 mb-4 transition-all duration-700 delay-200 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            (E Che Questo Mese Puoi Portarti a Casa con uno Sconto Fino al 50% — Prima Che Sia Troppo Tardi)
+          </p>
+
+          {/* Description */}
+          <p 
+            className={`text-base md:text-lg text-cream/60 max-w-2xl mx-auto mb-10 transition-all duration-700 delay-300 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            Divani artigianali Made in Brianza, costruiti uno ad uno dai maestri tappezzieri 
+            più richiesti d'Italia. Zero intermediari. Zero compromessi. 100% su misura per te.
+          </p>
+
+          {/* CTA */}
+          <div 
+            className={`flex flex-col sm:flex-row items-center justify-center gap-4 transition-all duration-700 delay-400 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            <Button 
+              onClick={onOpenContact}
+              size="lg"
+              className="bg-primary hover:bg-bordeaux-light text-cream text-lg px-10 py-6 glow-bordeaux"
+            >
+              Prenota la Tua Visita Gratuita
+            </Button>
+            <Button 
+              variant="outline"
+              size="lg"
+              onClick={() => document.getElementById("collezione")?.scrollIntoView({ behavior: "smooth" })}
+              className="border-cream/30 text-cream hover:bg-cream/10 text-lg px-10 py-6"
+            >
+              Scopri la Collezione
+            </Button>
+          </div>
+        </div>
+
+        {/* Scroll indicator */}
+        <button 
+          onClick={scrollToContent}
+          className={`absolute bottom-10 left-1/2 -translate-x-1/2 text-cream/50 hover:text-cream transition-all duration-700 delay-500 ${
+            isInView ? "opacity-100" : "opacity-0"
+          }`}
+        >
+          <ChevronDown className="w-8 h-8 animate-bounce" />
+        </button>
+      </div>
+    </section>
+  );
+};
+
+export default BeMadeHero;

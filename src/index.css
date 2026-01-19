@@ -4,93 +4,106 @@
 
 @layer base {
   :root {
-    /* Brand Colors from Tutela Debito Logo */
-    /* Navy Blue #1e3a5f → HSL(210, 52%, 25%) */
-    /* Vivid Gold #f5b800 → HSL(45, 100%, 48%) */
+    /* BeMade Brand Colors */
+    /* Nero (Black) - Background principale */
+    /* Bordeaux #8f1537 → HSL(345, 75%, 32%) */
+    /* Verde Petrolio #187278 → HSL(183, 68%, 28%) */
+    /* Crema #EDDDD5 → HSL(18, 44%, 88%) */
     
-    /* Dark Navy Background */
-    --background: 210 52% 8%;
-    --foreground: 0 0% 98%;
+    /* Dark Background - Pure Black */
+    --background: 0 0% 4%;
+    --foreground: 18 44% 88%;
 
-    /* Card surfaces - slightly lighter navy */
-    --card: 210 50% 12%;
-    --card-foreground: 0 0% 98%;
+    /* Card surfaces - slightly lighter */
+    --card: 0 0% 8%;
+    --card-foreground: 18 44% 88%;
 
-    --popover: 210 50% 12%;
-    --popover-foreground: 0 0% 98%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 18 44% 88%;
 
-    /* Primary - Brand Navy #1e3a5f */
-    --primary: 210 52% 25%;
-    --primary-foreground: 0 0% 98%;
+    /* Primary - Bordeaux #8f1537 */
+    --primary: 345 75% 32%;
+    --primary-foreground: 18 44% 88%;
 
-    /* Secondary */
-    --secondary: 210 45% 18%;
-    --secondary-foreground: 0 0% 98%;
+    /* Secondary - Verde Petrolio #187278 */
+    --secondary: 183 68% 28%;
+    --secondary-foreground: 18 44% 88%;
 
     /* Muted */
-    --muted: 210 30% 22%;
-    --muted-foreground: 210 15% 55%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
 
-    /* Accent - Brand Gold #f5b800 */
-    --accent: 45 100% 48%;
-    --accent-foreground: 210 52% 8%;
+    /* Accent - Bordeaux */
+    --accent: 345 75% 32%;
+    --accent-foreground: 18 44% 88%;
 
-    /* Gold variations - Brand Gold */
-    --gold: 45 100% 48%;
-    --gold-light: 45 100% 60%;
-    --gold-dark: 45 90% 40%;
+    /* Cream - Brand Cream #EDDDD5 */
+    --cream: 18 44% 88%;
+    --cream-dark: 18 30% 75%;
+
+    /* Bordeaux variations */
+    --bordeaux: 345 75% 32%;
+    --bordeaux-light: 345 65% 45%;
+    --bordeaux-dark: 345 80% 22%;
+
+    /* Teal variations - Verde Petrolio */
+    --teal: 183 68% 28%;
+    --teal-light: 183 55% 40%;
+    --teal-dark: 183 75% 18%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive-foreground: 18 44% 88%;
 
-    --border: 210 40% 20%;
-    --input: 210 40% 20%;
-    --ring: 45 100% 48%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 345 75% 32%;
 
     --radius: 0.5rem;
 
     /* Typography */
-    --font-heading: 'Inter Tight', sans-serif;
-    --font-body: 'Inter Tight', sans-serif;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
 
-    /* Shadows - Brand Gold */
-    --shadow-gold: 0 0 40px hsl(45 100% 48% / 0.3);
-    --shadow-elegant: 0 25px 50px -12px hsl(210 52% 0% / 0.8);
+    /* Shadows - Brand Bordeaux */
+    --shadow-bordeaux: 0 0 40px hsl(345 75% 32% / 0.3);
+    --shadow-elegant: 0 25px 50px -12px hsl(0 0% 0% / 0.8);
+    --shadow-teal: 0 0 40px hsl(183 68% 28% / 0.3);
 
     /* Gradients - Brand Colors */
-    --gradient-hero: linear-gradient(135deg, hsl(210 52% 8%) 0%, hsl(210 50% 12%) 100%);
-    --gradient-gold: linear-gradient(135deg, hsl(45 100% 48%) 0%, hsl(45 100% 58%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(0 0% 4%) 0%, hsl(0 0% 8%) 100%);
+    --gradient-bordeaux: linear-gradient(135deg, hsl(345 75% 32%) 0%, hsl(345 65% 45%) 100%);
+    --gradient-teal: linear-gradient(135deg, hsl(183 68% 28%) 0%, hsl(183 55% 40%) 100%);
 
-    --sidebar-background: 210 52% 8%;
-    --sidebar-foreground: 0 0% 98%;
-    --sidebar-primary: 45 100% 48%;
-    --sidebar-primary-foreground: 210 52% 8%;
-    --sidebar-accent: 210 50% 15%;
-    --sidebar-accent-foreground: 0 0% 98%;
-    --sidebar-border: 210 40% 20%;
-    --sidebar-ring: 45 100% 48%;
+    --sidebar-background: 0 0% 4%;
+    --sidebar-foreground: 18 44% 88%;
+    --sidebar-primary: 345 75% 32%;
+    --sidebar-primary-foreground: 18 44% 88%;
+    --sidebar-accent: 0 0% 12%;
+    --sidebar-accent-foreground: 18 44% 88%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 345 75% 32%;
   }
 
   .dark {
-    --background: 210 52% 8%;
-    --foreground: 0 0% 98%;
-    --card: 210 50% 12%;
-    --card-foreground: 0 0% 98%;
-    --popover: 210 50% 12%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 210 52% 25%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 210 45% 18%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 210 30% 22%;
-    --muted-foreground: 210 15% 55%;
-    --accent: 45 100% 48%;
-    --accent-foreground: 210 52% 8%;
+    --background: 0 0% 4%;
+    --foreground: 18 44% 88%;
+    --card: 0 0% 8%;
+    --card-foreground: 18 44% 88%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 18 44% 88%;
+    --primary: 345 75% 32%;
+    --primary-foreground: 18 44% 88%;
+    --secondary: 183 68% 28%;
+    --secondary-foreground: 18 44% 88%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 345 75% 32%;
+    --accent-foreground: 18 44% 88%;
     --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 210 40% 20%;
-    --input: 210 40% 20%;
-    --ring: 45 100% 48%;
+    --destructive-foreground: 18 44% 88%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 345 75% 32%;
   }
 }
 
@@ -115,29 +128,46 @@
 }
 
 @layer components {
-  .text-gradient-gold {
+  .text-gradient-bordeaux {
     @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(135deg, hsl(45 100% 48%) 0%, hsl(45 100% 60%) 100%);
+    background-image: linear-gradient(135deg, hsl(345 75% 32%) 0%, hsl(345 65% 45%) 100%);
+  }
+
+  .text-gradient-teal {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(183 68% 28%) 0%, hsl(183 55% 40%) 100%);
   }
 
   .bg-gradient-hero {
     background: var(--gradient-hero);
   }
 
-  .bg-gradient-gold {
-    background: var(--gradient-gold);
+  .bg-gradient-bordeaux {
+    background: var(--gradient-bordeaux);
   }
 
-  .shadow-gold {
-    box-shadow: var(--shadow-gold);
+  .bg-gradient-teal {
+    background: var(--gradient-teal);
+  }
+
+  .shadow-bordeaux {
+    box-shadow: var(--shadow-bordeaux);
+  }
+
+  .shadow-teal {
+    box-shadow: var(--shadow-teal);
   }
 
   .shadow-elegant {
     box-shadow: var(--shadow-elegant);
   }
 
-  .glow-gold {
-    box-shadow: 0 0 20px hsl(45 100% 48% / 0.4), 0 0 40px hsl(45 100% 48% / 0.2);
+  .glow-bordeaux {
+    box-shadow: 0 0 20px hsl(345 75% 32% / 0.4), 0 0 40px hsl(345 75% 32% / 0.2);
+  }
+
+  .glow-teal {
+    box-shadow: 0 0 20px hsl(183 68% 28% / 0.4), 0 0 40px hsl(183 68% 28% / 0.2);
   }
 }
 
@@ -176,10 +206,10 @@
 
   @keyframes glow-pulse {
     0%, 100% {
-      box-shadow: 0 0 20px hsl(45 100% 48% / 0.3);
+      box-shadow: 0 0 20px hsl(345 75% 32% / 0.3);
     }
     50% {
-      box-shadow: 0 0 40px hsl(45 100% 48% / 0.6);
+      box-shadow: 0 0 40px hsl(345 75% 32% / 0.6);
     }
   }
 
@@ -200,6 +230,15 @@
     to {
       opacity: 1;
       transform: scale(1);
+    }
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
     }
   }
 
@@ -225,6 +264,11 @@
 
   .animate-count-up {
     animation: count-up 0.8s ease-out forwards;
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2s linear infinite;
+    background-size: 200% 100%;
   }
 
   .animation-delay-100 {

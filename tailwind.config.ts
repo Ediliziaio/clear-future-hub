@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        heading: ['Inter Tight', 'sans-serif'],
-        body: ['Inter Tight', 'sans-serif'],
+        heading: ['Playfair Display', 'serif'],
+        body: ['Inter', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -51,17 +51,22 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        /* Brand Gold #f5b800 */
-        gold: {
-          DEFAULT: "hsl(var(--gold))",
-          light: "hsl(var(--gold-light))",
-          dark: "hsl(var(--gold-dark))",
+        /* Brand Cream #EDDDD5 */
+        cream: {
+          DEFAULT: "hsl(var(--cream))",
+          dark: "hsl(var(--cream-dark))",
         },
-        /* Brand Navy #1e3a5f */
-        navy: {
-          DEFAULT: "hsl(210 52% 25%)",
-          light: "hsl(210 45% 35%)",
-          dark: "hsl(210 52% 15%)",
+        /* Brand Bordeaux #8f1537 */
+        bordeaux: {
+          DEFAULT: "hsl(var(--bordeaux))",
+          light: "hsl(var(--bordeaux-light))",
+          dark: "hsl(var(--bordeaux-dark))",
+        },
+        /* Brand Teal #187278 */
+        teal: {
+          DEFAULT: "hsl(var(--teal))",
+          light: "hsl(var(--teal-light))",
+          dark: "hsl(var(--teal-dark))",
         },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
@@ -93,8 +98,8 @@ export default {
           to: { opacity: "1", transform: "translateY(0)" },
         },
         "glow-pulse": {
-          "0%, 100%": { boxShadow: "0 0 20px hsl(42 75% 55% / 0.3)" },
-          "50%": { boxShadow: "0 0 40px hsl(42 75% 55% / 0.6)" },
+          "0%, 100%": { boxShadow: "0 0 20px hsl(345 75% 32% / 0.3)" },
+          "50%": { boxShadow: "0 0 40px hsl(345 75% 32% / 0.6)" },
         },
       },
       animation: {
