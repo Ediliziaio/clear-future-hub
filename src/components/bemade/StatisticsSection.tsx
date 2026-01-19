@@ -18,7 +18,7 @@ const StatisticsSection = () => {
       hasStars: false,
     },
     {
-      value: "1000+",
+      value: "20.000+",
       label: "Divani Realizzati",
       sublabel: "E contando",
       hasStars: false,
