@@ -2,6 +2,14 @@ import { useInView } from "@/hooks/useInView";
 import { Button } from "@/components/ui/button";
 import { Sofa, Sparkles, Settings2, Armchair, Heart, Zap } from "lucide-react";
 
+// Import sofa images
+import infinityImg from "@/assets/divani/infinity.jpg";
+import loganImg from "@/assets/divani/logan.jpg";
+import legendImg from "@/assets/divani/legend.jpg";
+import dylanImg from "@/assets/divani/dylan.jpg";
+import diagoImg from "@/assets/divani/diago.jpg";
+import harvardImg from "@/assets/divani/harvard.png";
+
 interface ProductCatalogProps {
   onOpenContact: () => void;
 }
@@ -12,6 +20,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
   const products = [
     {
       name: "INFINITY",
+      image: infinityImg,
       tagline: "Il Divano Che Si Adatta a Infinite Configurazioni",
       forWho: "Vuole libertà totale di configurazione e ama cambiare",
       icon: Settings2,
@@ -25,6 +34,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "LOGAN",
+      image: loganImg,
       tagline: "18 Mesi di Ricerca Per Curve Che Nessun Altro Sa Fare",
       forWho: "Cerca forme uniche e ama distinguersi",
       icon: Sparkles,
@@ -38,6 +48,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "LEGEND",
+      image: legendImg,
       tagline: "7 Posizioni Diverse Per 7 Modi Diversi di Rilassarti",
       forWho: "Vuole il massimo del comfort relax",
       icon: Armchair,
@@ -51,6 +62,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "DYLAN",
+      image: dylanImg,
       tagline: "Alta Sartoria Per Il Tuo Salotto",
       forWho: "Cerca eleganza assoluta senza rinunciare al comfort",
       icon: Heart,
@@ -64,6 +76,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "DIAGO",
+      image: diagoImg,
       tagline: "Morbidezza Estrema, Zero Compromessi",
       forWho: "Vuole sprofondarci dentro e non alzarsi mai più",
       icon: Sofa,
@@ -77,6 +90,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "HARVARD",
+      image: harvardImg,
       tagline: "Non È Un Divano. È Un Sistema Completo.",
       forWho: "Vuole versatilità estrema e ama sorprendere",
       icon: Zap,
@@ -133,15 +147,27 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
               }`}
               style={{ transitionDelay: `${300 + index * 100}ms` }}
             >
-              {/* Image placeholder */}
-              <div className="relative aspect-[4/3] bg-gradient-to-br from-muted to-background overflow-hidden">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <product.icon className="w-16 h-16 text-primary/30 group-hover:text-primary/50 transition-colors" />
+              {/* Product Image */}
+              <div className="relative aspect-[4/3] overflow-hidden">
+                <img 
+                  src={product.image} 
+                  alt={`Divano ${product.name} - BeMade`}
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                {/* Gradient overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent opacity-60" />
+                
+                {/* Model name badge */}
+                <div className="absolute top-4 left-4">
+                  <span className="bg-primary/90 text-cream px-3 py-1 text-xs font-heading uppercase tracking-wider rounded">
+                    {product.name}
+                  </span>
                 </div>
-                {/* Overlay on hover */}
-                <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                  <p className="text-cream/80 text-sm">
-                    <span className="text-secondary">Per chi:</span> {product.forWho}
+                
+                {/* Hover overlay with "for who" info */}
+                <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-4">
+                  <p className="text-cream/90 text-sm">
+                    <span className="text-secondary font-medium">Per chi:</span> {product.forWho}
                   </p>
                 </div>
               </div>
