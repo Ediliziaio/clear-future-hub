@@ -1,5 +1,14 @@
 import { useInView } from "@/hooks/useInView";
-import { Factory, Award, Users, Hammer, Layers, CheckCircle2 } from "lucide-react";
+import { Factory, Users, Hammer, Layers } from "lucide-react";
+
+// Import factory images
+import controlloQualita from "@/assets/factory/controllo-qualita.jpg";
+import artigianoBemade from "@/assets/factory/artigiano-bemade.jpg";
+import preparazioneSpedizione from "@/assets/factory/preparazione-spedizione.jpg";
+import magazzinoTelai from "@/assets/factory/magazzino-telai.jpg";
+import montaggioMeccanismo from "@/assets/factory/montaggio-meccanismo.jpg";
+import assemblaggioDivano from "@/assets/factory/assemblaggio-divano.jpg";
+import sparachiodi from "@/assets/factory/sparachiodi.jpg";
 
 const FactorySection = () => {
   const { ref, isInView } = useInView({ threshold: 0.1 });
@@ -118,15 +127,42 @@ const FactorySection = () => {
           ))}
         </div>
 
-        {/* Factory image placeholder */}
+        {/* Factory photo gallery */}
         <div 
-          className={`mt-10 md:mt-16 rounded-xl md:rounded-2xl overflow-hidden bg-gradient-to-br from-muted to-background border border-border aspect-[16/9] md:aspect-[21/9] flex items-center justify-center transition-all duration-700 delay-700 ${
+          className={`mt-10 md:mt-16 transition-all duration-700 delay-700 ${
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <div className="text-center p-4">
-            <Factory className="w-12 h-12 md:w-16 md:h-16 text-primary/30 mx-auto mb-3 md:mb-4" />
-            <p className="text-cream/40 text-xs md:text-sm">Inserire foto del laboratorio / artigiani al lavoro</p>
+          {/* Main featured image */}
+          <div className="rounded-xl md:rounded-2xl overflow-hidden mb-3 md:mb-4">
+            <img 
+              src={controlloQualita} 
+              alt="Controllo qualità artigianale del divano" 
+              className="w-full h-[200px] md:h-[400px] object-cover"
+            />
+          </div>
+          
+          {/* Photo grid */}
+          <div className="grid grid-cols-3 md:grid-cols-6 gap-2 md:gap-3">
+            {[
+              { src: montaggioMeccanismo, alt: "Montaggio meccanismo relax" },
+              { src: sparachiodi, alt: "Lavorazione con sparachiodi" },
+              { src: magazzinoTelai, alt: "Magazzino telai in legno" },
+              { src: assemblaggioDivano, alt: "Assemblaggio divano" },
+              { src: artigianoBemade, alt: "Artigiano BeMade al lavoro" },
+              { src: preparazioneSpedizione, alt: "Preparazione spedizione" },
+            ].map((photo, index) => (
+              <div 
+                key={index}
+                className="rounded-lg md:rounded-xl overflow-hidden aspect-square group"
+              >
+                <img 
+                  src={photo.src} 
+                  alt={photo.alt}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+            ))}
           </div>
         </div>
       </div>
