@@ -4,7 +4,7 @@ const IntroSection = () => {
   const { ref, isInView } = useInView({ threshold: 0.1 });
 
   return (
-    <section id="intro" ref={ref} className="py-20 md:py-32 bg-background relative overflow-hidden">
+    <section id="intro" ref={ref} className="py-16 md:py-32 bg-background relative overflow-hidden">
       {/* Subtle accent */}
       <div className="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-32 bg-gradient-to-b from-transparent via-primary to-transparent" />
       
@@ -12,14 +12,14 @@ const IntroSection = () => {
         <div className="max-w-3xl mx-auto">
           {/* Opening question */}
           <p 
-            className={`text-2xl md:text-3xl font-heading text-cream italic mb-8 transition-all duration-700 ${
+            className={`text-xl md:text-3xl font-heading text-cream italic mb-6 md:mb-8 transition-all duration-700 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
             Lascia che ti faccia una domanda scomoda...
           </p>
 
-          <div className={`space-y-6 text-cream/80 text-lg leading-relaxed transition-all duration-700 delay-100 ${
+          <div className={`space-y-5 md:space-y-6 text-cream/80 text-base md:text-lg leading-relaxed transition-all duration-700 delay-100 ${
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}>
             <p>
@@ -42,14 +42,14 @@ const IntroSection = () => {
 
           {/* Second question */}
           <p 
-            className={`text-2xl md:text-3xl font-heading text-cream italic mt-12 mb-8 transition-all duration-700 delay-200 ${
+            className={`text-xl md:text-3xl font-heading text-cream italic mt-10 md:mt-12 mb-6 md:mb-8 transition-all duration-700 delay-200 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
             Ora, lascia che ti faccia un'altra domanda...
           </p>
 
-          <div className={`space-y-6 text-cream/80 text-lg leading-relaxed transition-all duration-700 delay-300 ${
+          <div className={`space-y-5 md:space-y-6 text-cream/80 text-base md:text-lg leading-relaxed transition-all duration-700 delay-300 ${
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}>
             <p>
@@ -62,7 +62,7 @@ const IntroSection = () => {
               tutte uguali, con quella stoffa che dopo due anni già mostra i segni?
             </p>
 
-            <p className="text-cream text-xl font-medium">
+            <p className="text-cream text-lg md:text-xl font-medium">
               Se la risposta ti ha fatto storcere un po' il naso... continua a leggere.
             </p>
 
@@ -72,7 +72,7 @@ const IntroSection = () => {
               li stai impressionando.
             </p>
 
-            <p className="text-secondary text-xl font-medium">
+            <p className="text-secondary text-lg md:text-xl font-medium">
               E, solo per questo mese, potrai farlo risparmiando fino al 50%.
             </p>
           </div>

@@ -35,27 +35,27 @@ const FactorySection = () => {
   ];
 
   return (
-    <section id="la-fabbrica" ref={ref} className="py-20 md:py-32 bg-background relative overflow-hidden">
-      {/* Decorative elements */}
-      <div className="absolute top-20 left-0 w-1/3 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
-      <div className="absolute bottom-20 right-0 w-1/3 h-px bg-gradient-to-l from-transparent via-secondary/30 to-transparent" />
-      <div className="absolute top-1/4 right-10 w-64 h-64 bg-primary/5 rounded-full blur-[100px]" />
-      <div className="absolute bottom-1/4 left-10 w-80 h-80 bg-secondary/5 rounded-full blur-[120px]" />
+    <section id="la-fabbrica" ref={ref} className="py-16 md:py-32 bg-background relative overflow-hidden">
+      {/* Decorative elements - hidden on mobile */}
+      <div className="hidden md:block absolute top-20 left-0 w-1/3 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
+      <div className="hidden md:block absolute bottom-20 right-0 w-1/3 h-px bg-gradient-to-l from-transparent via-secondary/30 to-transparent" />
+      <div className="hidden md:block absolute top-1/4 right-10 w-64 h-64 bg-primary/5 rounded-full blur-[100px]" />
+      <div className="hidden md:block absolute bottom-1/4 left-10 w-80 h-80 bg-secondary/5 rounded-full blur-[120px]" />
 
       <div className="container mx-auto px-4 relative z-10">
         {/* Main headline */}
-        <div className="max-w-4xl mx-auto text-center mb-16">
+        <div className="max-w-4xl mx-auto text-center mb-12 md:mb-16">
           <div 
-            className={`inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-6 transition-all duration-700 ${
+            className={`inline-flex items-center gap-2 px-3 md:px-4 py-1.5 md:py-2 rounded-full bg-primary/10 border border-primary/20 mb-4 md:mb-6 transition-all duration-700 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            <Factory className="w-4 h-4 text-primary" />
-            <span className="text-sm text-primary font-medium">Dal Laboratorio al Tuo Salotto</span>
+            <Factory className="w-3.5 h-3.5 md:w-4 md:h-4 text-primary" />
+            <span className="text-xs md:text-sm text-primary font-medium">Dal Laboratorio al Tuo Salotto</span>
           </div>
           
           <h2 
-            className={`font-heading text-3xl md:text-4xl lg:text-5xl text-cream mb-6 transition-all duration-700 delay-100 ${
+            className={`font-heading text-2xl md:text-4xl lg:text-5xl text-cream mb-4 md:mb-6 transition-all duration-700 delay-100 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
@@ -64,7 +64,7 @@ const FactorySection = () => {
           </h2>
           
           <p 
-            className={`text-lg md:text-xl text-cream/70 max-w-3xl mx-auto transition-all duration-700 delay-200 ${
+            className={`text-base md:text-xl text-cream/70 max-w-3xl mx-auto transition-all duration-700 delay-200 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
@@ -76,42 +76,42 @@ const FactorySection = () => {
 
         {/* Numbers grid */}
         <div 
-          className={`grid grid-cols-2 md:grid-cols-4 gap-6 mb-20 transition-all duration-700 delay-300 ${
+          className={`grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6 mb-12 md:mb-20 transition-all duration-700 delay-300 ${
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
           {numbers.map((item, index) => (
             <div 
               key={index}
-              className="text-center p-6 rounded-xl bg-card/50 border border-border hover:border-primary/30 transition-all duration-300"
+              className="text-center p-4 md:p-6 rounded-xl bg-card/50 border border-border hover:border-primary/30 transition-all duration-300"
             >
-              <div className="text-4xl md:text-5xl font-bold text-primary mb-2">
+              <div className="text-2xl md:text-5xl font-bold text-primary mb-1 md:mb-2">
                 {item.value}
               </div>
-              <p className="text-sm text-cream/60 uppercase tracking-wider">
+              <p className="text-xs md:text-sm text-cream/60 uppercase tracking-wider">
                 {item.label}
               </p>
             </div>
           ))}
         </div>
 
-        {/* Features grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* Features grid - 2x2 on mobile */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
           {features.map((feature, index) => (
             <div 
               key={index}
-              className={`group p-6 rounded-xl bg-card/50 border border-border hover:border-primary/30 transition-all duration-700 hover:shadow-bordeaux ${
+              className={`group p-4 md:p-6 rounded-xl bg-card/50 border border-border hover:border-primary/30 transition-all duration-700 hover:shadow-bordeaux ${
                 isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
               style={{ transitionDelay: `${400 + index * 100}ms` }}
             >
-              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
-                <feature.icon className="w-6 h-6 text-primary" />
+              <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-3 md:mb-4 group-hover:bg-primary/20 transition-colors">
+                <feature.icon className="w-5 h-5 md:w-6 md:h-6 text-primary" />
               </div>
-              <h3 className="font-heading text-lg text-cream mb-2">
+              <h3 className="font-heading text-sm md:text-lg text-cream mb-1 md:mb-2">
                 {feature.title}
               </h3>
-              <p className="text-sm text-cream/60 leading-relaxed">
+              <p className="text-xs md:text-sm text-cream/60 leading-relaxed">
                 {feature.description}
               </p>
             </div>
@@ -120,13 +120,13 @@ const FactorySection = () => {
 
         {/* Factory image placeholder */}
         <div 
-          className={`mt-16 rounded-2xl overflow-hidden bg-gradient-to-br from-muted to-background border border-border aspect-[21/9] flex items-center justify-center transition-all duration-700 delay-700 ${
+          className={`mt-10 md:mt-16 rounded-xl md:rounded-2xl overflow-hidden bg-gradient-to-br from-muted to-background border border-border aspect-[16/9] md:aspect-[21/9] flex items-center justify-center transition-all duration-700 delay-700 ${
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <div className="text-center">
-            <Factory className="w-16 h-16 text-primary/30 mx-auto mb-4" />
-            <p className="text-cream/40 text-sm">Inserire foto del laboratorio / artigiani al lavoro</p>
+          <div className="text-center p-4">
+            <Factory className="w-12 h-12 md:w-16 md:h-16 text-primary/30 mx-auto mb-3 md:mb-4" />
+            <p className="text-cream/40 text-xs md:text-sm">Inserire foto del laboratorio / artigiani al lavoro</p>
           </div>
         </div>
       </div>
