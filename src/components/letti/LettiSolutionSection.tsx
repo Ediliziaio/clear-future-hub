@@ -101,7 +101,7 @@ const LettiSolutionSection = () => {
             </div>
             
             <p className="text-cream/80 text-lg leading-relaxed mb-6">
-              Dopo anni a creare divani per le case più belle d'Italia, ci siamo chiesti: 
+              Dopo anni a creare arredi di qualità per le case più belle d'Italia, ci siamo chiesti:
               perché non portare la stessa qualità artigianale anche nella camera da letto? 
               Dove passiamo un terzo della vita?
             </p>

@@ -23,7 +23,7 @@ const LettiOfferSection = ({ onOpenContact }: LettiOfferSectionProps) => {
     {
       icon: CheckCircle2,
       title: "Creare Clienti a Vita",
-      description: "Chi prova un nostro letto, poi torna per il divano, le poltrone, il letto dei figli. È un investimento sul futuro.",
+      description: "Chi prova un nostro letto, poi torna per le poltrone, il letto degli ospiti, la cameretta dei figli. È un investimento sul futuro.",
     },
   ];
 
