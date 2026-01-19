@@ -5,17 +5,17 @@ import LettiHero from "@/components/letti/LettiHero";
 import LettiDiscountBanner from "@/components/letti/LettiDiscountBanner";
 import LettiIntroSection from "@/components/letti/LettiIntroSection";
 import LettiProblemSection from "@/components/letti/LettiProblemSection";
-import FactorySection from "@/components/bemade/FactorySection";
-import ProductionGallerySection from "@/components/bemade/ProductionGallerySection";
+import LettiFactorySection from "@/components/letti/LettiFactorySection";
+import LettiProductionGallerySection from "@/components/letti/LettiProductionGallerySection";
 import LettiSolutionSection from "@/components/letti/LettiSolutionSection";
-import ProcessSection from "@/components/bemade/ProcessSection";
+import LettiProcessSection from "@/components/letti/LettiProcessSection";
 import LettiOfferSection from "@/components/letti/LettiOfferSection";
-import StatisticsSection from "@/components/bemade/StatisticsSection";
+import LettiStatisticsSection from "@/components/letti/LettiStatisticsSection";
 import LettiProductCatalog from "@/components/letti/LettiProductCatalog";
-import TestimonialsSection from "@/components/bemade/TestimonialsSection";
+import LettiTestimonialsSection from "@/components/letti/LettiTestimonialsSection";
 import LettiGuaranteesSection from "@/components/letti/LettiGuaranteesSection";
 import ShowroomMapSection from "@/components/bemade/ShowroomMapSection";
-import CTAFormSection from "@/components/bemade/CTAFormSection";
+import LettiCTAFormSection from "@/components/letti/LettiCTAFormSection";
 import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import FloatingCTA from "@/components/bemade/FloatingCTA";
 import LuminescentBackground from "@/components/bemade/LuminescentBackground";
@@ -49,17 +49,17 @@ const LettiMaterassi = () => {
           <LettiDiscountBanner onOpenContact={scrollToForm} />
           <LettiIntroSection />
           <LettiProblemSection />
-          <FactorySection />
-          <ProductionGallerySection />
+          <LettiFactorySection />
+          <LettiProductionGallerySection />
           <LettiSolutionSection />
-          <ProcessSection />
+          <LettiProcessSection />
           <LettiOfferSection onOpenContact={scrollToForm} />
-          <StatisticsSection />
+          <LettiStatisticsSection />
           <LettiProductCatalog onOpenContact={scrollToForm} />
-          <TestimonialsSection />
+          <LettiTestimonialsSection />
           <LettiGuaranteesSection />
           <ShowroomMapSection />
-          <CTAFormSection />
+          <LettiCTAFormSection />
         </main>
         
         <BeMadeFooter />
