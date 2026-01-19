@@ -2,9 +2,12 @@ import { Helmet } from "react-helmet-async";
 import UrgencyBanner from "@/components/bemade/UrgencyBanner";
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeHero from "@/components/bemade/BeMadeHero";
+import HeroVideoSection from "@/components/bemade/HeroVideoSection";
+import DiscountBannerSection from "@/components/bemade/DiscountBannerSection";
 import IntroSection from "@/components/bemade/IntroSection";
 import ProblemSection from "@/components/bemade/ProblemSection";
 import FactorySection from "@/components/bemade/FactorySection";
+import ProductionGallerySection from "@/components/bemade/ProductionGallerySection";
 import SolutionSection from "@/components/bemade/SolutionSection";
 import ProcessSection from "@/components/bemade/ProcessSection";
 import OfferSection from "@/components/bemade/OfferSection";
@@ -45,9 +48,12 @@ const Index = () => {
         
         <main>
           <BeMadeHero onOpenContact={scrollToForm} />
+          <HeroVideoSection />
+          <DiscountBannerSection onOpenContact={scrollToForm} />
           <IntroSection />
           <ProblemSection />
           <FactorySection />
+          <ProductionGallerySection />
           <SolutionSection />
           <ProcessSection />
           <OfferSection onOpenContact={scrollToForm} />
