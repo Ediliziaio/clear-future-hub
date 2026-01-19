@@ -43,7 +43,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     {
       name: "INFINITY",
       image: infinityImg,
-      gallery: [infinityImg],
+      gallery: [infinityImg, infinityImg, infinityImg],
       tagline: "Sistema Modulare dalle Linee Essenziali",
       forWho: "Vuole libertà totale di configurazione per open space moderni",
       icon: Settings2,
@@ -65,7 +65,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     {
       name: "LOGAN",
       image: loganImg,
-      gallery: [loganImg],
+      gallery: [loganImg, loganImg, loganImg],
       tagline: "Forme Sinuose Che Sfidano la Geometria",
       forWho: "Cerca un pezzo scultoreo che diventi opera d'arte in salotto",
       icon: Sparkles,
@@ -87,7 +87,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     {
       name: "LEGEND",
       image: legendImg,
-      gallery: [legendImg],
+      gallery: [legendImg, legendImg, legendImg],
       tagline: "Il Relax Assoluto con Poggiatesta Reclinabili",
       forWho: "Vuole il massimo comfort con sedute estraibili e schienali regolabili",
       icon: Armchair,
@@ -109,7 +109,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     {
       name: "DYLAN",
       image: dylanImg,
-      gallery: [dylanImg],
+      gallery: [dylanImg, dylanImg, dylanImg],
       tagline: "Alta Sartoria Per Il Tuo Salotto",
       forWho: "Cerca eleganza assoluta con dettagli raffinati e cuciture a vista",
       icon: Heart,
@@ -131,7 +131,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     {
       name: "DIAGO",
       image: diagoImg,
-      gallery: [diagoImg],
+      gallery: [diagoImg, diagoImg, diagoImg],
       tagline: "Pelle Pieno Fiore Color Cognac",
       forWho: "Ama il lusso autentico e le forme organiche avvolgenti",
       icon: Sofa,
@@ -153,7 +153,7 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     {
       name: "HARVARD",
       image: harvardImg,
-      gallery: [harvardImg],
+      gallery: [harvardImg, harvardImg, harvardImg],
       tagline: "Sistema Versatile Total White",
       forWho: "Vuole configurazioni infinite con pouf coordinato per famiglie esigenti",
       icon: Zap,

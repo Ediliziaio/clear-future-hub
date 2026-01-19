@@ -1,33 +1,45 @@
 import { useInView } from "@/hooks/useInView";
-import { Quote } from "lucide-react";
+import { Quote, Star } from "lucide-react";
 
 const TestimonialsSection = () => {
   const { ref, isInView } = useInView({ threshold: 0.1 });
 
   const testimonials = [
     {
-      text: "Quando è arrivato il divano Infinity, mia moglie ha pianto. Non scherzo. Dopo anni di divani \"così così\", finalmente abbiamo qualcosa di cui siamo orgogliosi. Gli ospiti lo notano sempre, chiedono sempre dove l'abbiamo preso. E noi sorridiamo.",
-      name: "Marco T.",
-      location: "Monza",
-      product: "Divano Infinity configurazione angolare",
+      text: "Il mio nuovo divano Logan è stato consegnato stamattina… STUPENDO!!!! Perfetto in ogni dettaglio proprio come lo volevamo noi… siamo super entusiasti dell'esperienza con Bemade: personale gentile e qualificato, grazie soprattutto al sig Mauro che ci ha consigliato e seguito dal progetto alla consegna.",
+      name: "Cliente verificato",
+      location: "Trustpilot",
+      product: "Divano Logan",
     },
     {
-      text: "Avevo un budget preciso e pensavo di dovermi accontentare. Poi sono entrata nello showroom di Meda. Stessa qualità che avevo visto in un negozio di design a Milano, ma a metà prezzo. Non ci credevo. Adesso ho il mio Dylan in salotto e ogni sera mi complimento da sola per la scelta.",
-      name: "Francesca M.",
-      location: "Como",
-      product: "Divano Dylan 3 posti",
+      text: "Dalla scelta del divano alla consegna tutto perfetto. Abbiamo visto come vengono realizzate le strutture, i cuscini e i rivestimenti. I ragazzi che ci hanno consegnato e montato il divano sono stati puntuali, precisi e gentilissimi. L'esperienza non può che essere super positiva.",
+      name: "Cliente verificato",
+      location: "Meda",
+      product: "Divano in pelle + pouf",
     },
     {
-      text: "Sono un medico. La schiena per me non è un optional. Dopo 2 divani sbagliati che mi hanno peggiorato i dolori cervicali, ho trovato BeMade. Il Legend con il meccanismo a 7 posizioni mi ha cambiato la vita. La sera mi siedo, regolo l'inclinazione perfetta, e finalmente mi rilasso davvero.",
-      name: "Dott. Alessandro R.",
-      location: "Lecco",
-      product: "Divano Legend con chaise longue",
+      text: "Siamo capitati per caso in Bemade; ci hanno portato in produzione per toccare con mano la qualità produttiva. Ne abbiamo comprato due (Infinity e Jolie); sono veramente belli e di qualità. Un grazie a Michele che ci ha assistito nella scelta.",
+      name: "Cliente verificato",
+      location: "Trustpilot",
+      product: "Divano Infinity e Jolie",
     },
     {
-      text: "Il Logan è un'opera d'arte. Ogni volta che entro in salotto mi fermo a guardarlo. Le curve, i colori, la qualità dei materiali... è esattamente quello che avevo sempre desiderato ma non pensavo esistesse. Grazie BeMade.",
-      name: "Valentina B.",
-      location: "Bergamo",
-      product: "Divano Logan configurazione ad angolo",
+      text: "Mi sono rivolta a Bemade in quanto cercavo un divano particolare. Il personale altamente preparato mi ha consigliato al meglio. Sono venuti a casa mia per una consulenza personalizzata. Il divano ha superato le mie aspettative: su misura e unico al mondo a prezzi accessibili.",
+      name: "Cliente verificato",
+      location: "Meda",
+      product: "Divano su misura",
+    },
+    {
+      text: "Assistenza pre e post acquisto eccezionale. Tito e i suoi colleghi hanno saputo soddisfare tutte le nostre esigenze e sono stati gentilissimi. I divani sono di ottima qualità e la pelle è bellissima.",
+      name: "Cliente verificato",
+      location: "Trustpilot",
+      product: "Divano in pelle",
+    },
+    {
+      text: "Siamo stati accolti da Katia che con gentilezza ci ha lasciato girare lo show-room. Esperienza di acquisto molto positiva: bellezza e qualità dei prodotti, rigorosamente made in Italy. Complimenti a questa bella realtà imprenditoriale italiana!",
+      name: "Cliente verificato",
+      location: "Arcore",
+      product: "Divano Glamour",
     },
   ];
 
@@ -43,13 +55,13 @@ const TestimonialsSection = () => {
       
       <div className="container mx-auto px-4 relative z-10">
         {/* Section header */}
-        <div className="max-w-3xl mx-auto text-center mb-16">
+        <div className="max-w-3xl mx-auto text-center mb-12">
           <p 
             className={`text-secondary font-body text-sm uppercase tracking-[0.2em] mb-4 transition-all duration-700 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            Testimonianze
+            Testimonianze Verificate
           </p>
           <h2 
             className={`font-heading text-3xl md:text-4xl lg:text-5xl text-cream mb-6 transition-all duration-700 delay-100 ${
@@ -59,37 +71,64 @@ const TestimonialsSection = () => {
             Cosa Dicono I Clienti Che Hanno Già{" "}
             <span className="text-primary">Scelto BeMade</span>
           </h2>
+
+          {/* Trustpilot badge */}
+          <a 
+            href="https://it.trustpilot.com/review/bemade.it" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className={`inline-flex items-center gap-3 px-6 py-3 rounded-full bg-card border border-border hover:border-green-500/50 transition-all duration-500 group ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+            style={{ transitionDelay: "150ms" }}
+          >
+            <div className="flex items-center gap-1">
+              {[...Array(5)].map((_, i) => (
+                <Star 
+                  key={i} 
+                  className={`w-4 h-4 ${i < 4 ? "text-green-500 fill-green-500" : "text-green-500 fill-green-500/50"}`} 
+                />
+              ))}
+            </div>
+            <span className="text-cream text-sm">
+              <strong className="text-green-500">4.6/5</strong> su Trustpilot — Leggi tutte le recensioni
+            </span>
+          </a>
         </div>
 
         {/* Testimonials grid */}
-        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
           {testimonials.map((testimonial, index) => (
             <div 
               key={index}
-              className={`bg-card/30 border border-border/50 rounded-xl p-8 transition-all duration-700 hover:border-primary/30 ${
+              className={`bg-card/30 border border-border/50 rounded-xl p-6 transition-all duration-700 hover:border-primary/30 ${
                 isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
               style={{ transitionDelay: `${200 + index * 100}ms` }}
             >
-              {/* Quote icon */}
-              <Quote className="w-8 h-8 text-primary/50 mb-4" />
+              {/* Stars */}
+              <div className="flex items-center gap-1 mb-4">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="w-4 h-4 text-green-500 fill-green-500" />
+                ))}
+              </div>
               
               {/* Quote text */}
-              <blockquote className="text-cream/80 text-base leading-relaxed mb-6 italic">
+              <blockquote className="text-cream/80 text-sm leading-relaxed mb-6">
                 "{testimonial.text}"
               </blockquote>
 
               {/* Author */}
-              <div className="flex items-center gap-4">
+              <div className="flex items-center gap-4 border-t border-border/30 pt-4">
                 {/* Avatar placeholder */}
-                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-primary/30 to-secondary/30 flex items-center justify-center">
-                  <span className="text-cream font-heading text-lg">
-                    {testimonial.name.split(" ").map(n => n[0]).join("")}
+                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-green-500/30 to-secondary/30 flex items-center justify-center">
+                  <span className="text-cream font-heading text-sm">
+                    ✓
                   </span>
                 </div>
                 <div>
-                  <p className="text-cream font-medium">{testimonial.name}</p>
-                  <p className="text-cream/50 text-sm">{testimonial.location}</p>
+                  <p className="text-cream font-medium text-sm">{testimonial.name}</p>
+                  <p className="text-cream/50 text-xs">{testimonial.location}</p>
                   <p className="text-secondary text-xs">{testimonial.product}</p>
                 </div>
               </div>
