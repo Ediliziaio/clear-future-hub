@@ -1,6 +1,6 @@
 import { useInView } from "@/hooks/useInView";
 import { Button } from "@/components/ui/button";
-import { Bed, Moon, Layers, Sparkles } from "lucide-react";
+import { Bed, Layers } from "lucide-react";
 
 interface LettiProductCatalogProps {
   onOpenContact: () => void;
@@ -9,60 +9,90 @@ interface LettiProductCatalogProps {
 const LettiProductCatalog = ({ onOpenContact }: LettiProductCatalogProps) => {
   const { ref, isInView } = useInView({ threshold: 0.05 });
 
-  const products = [
+  const beds = [
     {
-      name: "LETTO AURORA",
-      tagline: "Testiera Imbottita Capitonné",
-      forWho: "Cerca eleganza senza tempo con dettagli sartoriali",
-      icon: Bed,
-      description: "Struttura in legno massello con testiera imbottita capitonné. Lavorazione completamente artigianale. Disponibile con contenitore.",
-      features: [
-        "Testiera capitonné artigianale",
-        "Legno massello certificato",
-        "Contenitore opzionale",
-        "Misure su misura",
-      ],
+      name: "BOSTON",
+      tagline: "Morbido e Confortevole",
+      description: "Letto imbottito con contenitore, design accogliente e funzionale per il massimo comfort.",
     },
     {
-      name: "LETTO NUVOLA",
-      tagline: "Design Minimale Flottante",
-      forWho: "Ama le linee pulite e l'effetto sospeso",
-      icon: Moon,
-      description: "Design contemporaneo con effetto flottante. Base arretrata che crea l'illusione di leggerezza. Perfetto per camere moderne.",
-      features: [
-        "Effetto flottante",
-        "Design minimale",
-        "Base nascosta",
-        "LED perimetrale opzionale",
-      ],
+      name: "HERO",
+      tagline: "Comfort ed Eleganza",
+      description: "Comodo, elegante e con contenitore. Massimo comfort e design raffinato per la tua camera.",
     },
     {
-      name: "MATERASSO EQUILIBRIO",
-      tagline: "7 Zone Differenziate Memory",
-      forWho: "Cerca il massimo supporto ergonomico personalizzato",
-      icon: Layers,
-      description: "Materasso a 7 zone con memory foam a densità differenziata. Adattamento anatomico perfetto. Fodera sfoderabile e lavabile.",
-      features: [
-        "7 zone di comfort",
-        "Memory foam HD",
-        "Fodera anallergica",
-        "Garanzia 15 anni",
-      ],
+      name: "WASHINGTON",
+      tagline: "Comfort Imbattibile",
+      description: "Spazio extra con contenitore integrato per massimo comfort e praticità quotidiana.",
     },
     {
-      name: "MATERASSO NATURA",
-      tagline: "Lattice Naturale Certificato",
-      forWho: "Preferisce materiali 100% naturali e sostenibili",
-      icon: Sparkles,
-      description: "Lattice 100% naturale certificato. Traspirante, antibatterico, ecologico. Per chi cerca il sonno più naturale possibile.",
-      features: [
-        "Lattice 100% naturale",
-        "Certificato OEKO-TEX",
-        "Antibatterico naturale",
-        "Altamente traspirante",
-      ],
+      name: "MALIBÙ",
+      tagline: "Soffice Abbraccio",
+      description: "Testata soffice che ti accoglie in un morbido abbraccio ogni sera.",
+    },
+    {
+      name: "STANFORD",
+      tagline: "Design Elegante",
+      description: "Imbottito con contenitore. Massimo comfort e stile in camera da letto.",
+    },
+    {
+      name: "MIAMI",
+      tagline: "Tocco Glamour",
+      description: "Moderno ed elegante con cuscinatura testata raffinata per un tocco glamour.",
+    },
+    {
+      name: "BELFAST",
+      tagline: "Stile Moderno",
+      description: "Design moderno con pratico contenitore per organizzare al meglio la tua camera.",
+    },
+    {
+      name: "NEW YORK",
+      tagline: "Cuciture Orizzontali",
+      description: "Testata come un grande cuscino con cuciture orizzontali per un effetto unico.",
+    },
+    {
+      name: "ORLANDO",
+      tagline: "Lavorazione Capitonné",
+      description: "Effetto morbido con testata capitonné artigianale per un'eleganza senza tempo.",
+    },
+    {
+      name: "PHILADELPHIA",
+      tagline: "Comfort Lettura",
+      description: "Cuscini generosamente imbottiti per una postura ottimale durante la lettura.",
+    },
+    {
+      name: "SEATTLE",
+      tagline: "Pratico e Raffinato",
+      description: "Modello pratico e raffinato con contenitore per uno stile contemporaneo.",
+    },
+    {
+      name: "SOMMIER",
+      tagline: "Raffinata Semplicità",
+      description: "Ideale per ambienti contemporanei o tradizionali, essenziale e versatile.",
+    },
+    {
+      name: "CHICAGO",
+      tagline: "Testiera Ultrasoft",
+      description: "Testiera ultra morbida con pratico contenitore per il massimo relax.",
     },
   ];
+
+  const mattresses = [
+    {
+      name: "EQUILIBRIO",
+      tagline: "7 Zone Differenziate Memory",
+      description: "Materasso a 7 zone con memory foam a densità differenziata. Adattamento anatomico perfetto.",
+      features: ["7 zone di comfort", "Memory foam HD", "Fodera anallergica", "Garanzia 15 anni"],
+    },
+    {
+      name: "NATURA",
+      tagline: "Lattice Naturale Certificato",
+      description: "Lattice 100% naturale certificato. Traspirante, antibatterico, ecologico.",
+      features: ["Lattice 100% naturale", "Certificato OEKO-TEX", "Antibatterico naturale", "Altamente traspirante"],
+    },
+  ];
+
+  const bedFeatures = ["Contenitore integrato", "Imbottitura artigianale", "Personalizzabile", "Made in Brianza"];
 
   return (
     <section id="collezione" ref={ref} className="py-16 md:py-32 bg-card relative overflow-hidden">
@@ -97,61 +127,133 @@ const LettiProductCatalog = ({ onOpenContact }: LettiProductCatalogProps) => {
           </p>
         </div>
 
-        {/* Product grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto mb-12">
-          {products.map((product, index) => (
-            <div 
-              key={product.name}
-              className={`group bg-background/50 border border-border rounded-xl overflow-hidden transition-all duration-700 hover:border-secondary/50 ${
-                isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-              }`}
-              style={{ transitionDelay: `${300 + index * 100}ms` }}
-            >
-              {/* Product placeholder image */}
-              <div className="relative aspect-[16/9] bg-gradient-to-br from-secondary/10 to-secondary/5 flex items-center justify-center">
-                <product.icon className="w-16 h-16 text-secondary/30" />
-                {/* Model name badge */}
-                <div className="absolute top-4 left-4">
-                  <span className="bg-secondary/90 text-background px-3 py-1 text-xs font-heading uppercase tracking-wider rounded">
-                    {product.name}
-                  </span>
+        {/* Beds Section */}
+        <div className="mb-16">
+          <h3 
+            className={`text-lg md:text-xl text-cream/80 font-heading mb-6 flex items-center gap-3 transition-all duration-700 delay-200 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            <Bed className="w-5 h-5 text-secondary" />
+            Letti Imbottiti con Contenitore
+            <span className="text-cream/40 text-sm font-body">({beds.length} modelli)</span>
+          </h3>
+          
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+            {beds.map((bed, index) => (
+              <div 
+                key={bed.name}
+                className={`group bg-background/50 border border-border rounded-xl overflow-hidden transition-all duration-700 hover:border-secondary/50 ${
+                  isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+                }`}
+                style={{ transitionDelay: `${300 + index * 50}ms` }}
+              >
+                {/* Product placeholder image */}
+                <div className="relative aspect-[16/10] bg-gradient-to-br from-secondary/10 to-secondary/5 flex items-center justify-center">
+                  <Bed className="w-12 h-12 text-secondary/30" />
+                  {/* Model name badge */}
+                  <div className="absolute top-3 left-3">
+                    <span className="bg-secondary/90 text-background px-2.5 py-1 text-xs font-heading uppercase tracking-wider rounded">
+                      {bed.name}
+                    </span>
+                  </div>
+                </div>
+
+                {/* Content */}
+                <div className="p-4 md:p-5">
+                  <h4 className="font-heading text-lg text-cream mb-1">{bed.name}</h4>
+                  <p className="text-secondary text-sm italic mb-2">{bed.tagline}</p>
+                  <p className="text-cream/60 text-sm leading-relaxed mb-4">
+                    {bed.description}
+                  </p>
+
+                  {/* Features */}
+                  <div className="flex flex-wrap gap-1.5 mb-4">
+                    {bedFeatures.slice(0, 3).map((feature, i) => (
+                      <span key={i} className="text-xs text-cream/50 bg-cream/5 px-2 py-0.5 rounded">
+                        {feature}
+                      </span>
+                    ))}
+                  </div>
+
+                  {/* CTA */}
+                  <Button 
+                    variant="outline"
+                    size="sm"
+                    onClick={onOpenContact}
+                    className="w-full border-secondary/30 text-cream hover:bg-secondary/10 hover:border-secondary text-sm"
+                  >
+                    Richiedi Info
+                  </Button>
                 </div>
               </div>
+            ))}
+          </div>
+        </div>
 
-              {/* Content */}
-              <div className="p-6">
-                <h3 className="font-heading text-xl text-cream mb-1">{product.name}</h3>
-                <p className="text-secondary text-sm italic mb-3">{product.tagline}</p>
-                <p className="text-cream/70 text-sm leading-relaxed mb-4">
-                  {product.description}
-                </p>
-                
-                <p className="text-cream/50 text-xs mb-3">
-                  <span className="text-secondary font-medium">Per chi:</span> {product.forWho}
-                </p>
+        {/* Mattresses Section */}
+        <div className="mb-12">
+          <h3 
+            className={`text-lg md:text-xl text-cream/80 font-heading mb-6 flex items-center gap-3 transition-all duration-700 ${
+              isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            <Layers className="w-5 h-5 text-secondary" />
+            Materassi Artigianali
+            <span className="text-cream/40 text-sm font-body">({mattresses.length} modelli)</span>
+          </h3>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 max-w-3xl">
+            {mattresses.map((mattress, index) => (
+              <div 
+                key={mattress.name}
+                className={`group bg-background/50 border border-border rounded-xl overflow-hidden transition-all duration-700 hover:border-secondary/50 ${
+                  isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+                }`}
+                style={{ transitionDelay: `${800 + index * 100}ms` }}
+              >
+                {/* Product placeholder image */}
+                <div className="relative aspect-[16/10] bg-gradient-to-br from-secondary/10 to-secondary/5 flex items-center justify-center">
+                  <Layers className="w-12 h-12 text-secondary/30" />
+                  {/* Model name badge */}
+                  <div className="absolute top-3 left-3">
+                    <span className="bg-secondary/90 text-background px-2.5 py-1 text-xs font-heading uppercase tracking-wider rounded">
+                      {mattress.name}
+                    </span>
+                  </div>
+                </div>
 
-                {/* Features */}
-                <ul className="space-y-2 mb-6">
-                  {product.features.map((feature, i) => (
-                    <li key={i} className="flex items-center gap-2 text-xs text-cream/60">
-                      <span className="w-1 h-1 rounded-full bg-secondary" />
-                      {feature}
-                    </li>
-                  ))}
-                </ul>
+                {/* Content */}
+                <div className="p-4 md:p-5">
+                  <h4 className="font-heading text-lg text-cream mb-1">{mattress.name}</h4>
+                  <p className="text-secondary text-sm italic mb-2">{mattress.tagline}</p>
+                  <p className="text-cream/60 text-sm leading-relaxed mb-4">
+                    {mattress.description}
+                  </p>
 
-                {/* CTA */}
-                <Button 
-                  variant="outline"
-                  size="sm"
-                  onClick={onOpenContact}
-                  className="w-full border-secondary/30 text-cream hover:bg-secondary/10 hover:border-secondary text-sm"
-                >
-                  Richiedi Informazioni
-                </Button>
+                  {/* Features */}
+                  <ul className="space-y-1.5 mb-4">
+                    {mattress.features.map((feature, i) => (
+                      <li key={i} className="flex items-center gap-2 text-xs text-cream/50">
+                        <span className="w-1 h-1 rounded-full bg-secondary" />
+                        {feature}
+                      </li>
+                    ))}
+                  </ul>
+
+                  {/* CTA */}
+                  <Button 
+                    variant="outline"
+                    size="sm"
+                    onClick={onOpenContact}
+                    className="w-full border-secondary/30 text-cream hover:bg-secondary/10 hover:border-secondary text-sm"
+                  >
+                    Richiedi Info
+                  </Button>
+                </div>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
 
         {/* Bottom note */}
@@ -159,7 +261,7 @@ const LettiProductCatalog = ({ onOpenContact }: LettiProductCatalogProps) => {
           className={`text-center text-cream/50 text-sm max-w-2xl mx-auto transition-all duration-700 ${
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
-          style={{ transitionDelay: "700ms" }}
+          style={{ transitionDelay: "1000ms" }}
         >
           📷 <strong className="text-cream/70">Foto prodotti in arrivo!</strong> Nel frattempo, 
           vieni a provarli dal vivo nei nostri showroom di Meda e Arcore.
