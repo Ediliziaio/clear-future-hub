@@ -2,7 +2,6 @@ import { Helmet } from "react-helmet-async";
 import UrgencyBanner from "@/components/bemade/UrgencyBanner";
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeHero from "@/components/bemade/BeMadeHero";
-import HeroVideoSection from "@/components/bemade/HeroVideoSection";
 import DiscountBannerSection from "@/components/bemade/DiscountBannerSection";
 import IntroSection from "@/components/bemade/IntroSection";
 import ProblemSection from "@/components/bemade/ProblemSection";
@@ -48,7 +47,6 @@ const Index = () => {
         
         <main>
           <BeMadeHero onOpenContact={scrollToForm} />
-          <HeroVideoSection />
           <DiscountBannerSection onOpenContact={scrollToForm} />
           <IntroSection />
           <ProblemSection />
