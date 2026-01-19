@@ -29,7 +29,7 @@ const FactorySection = () => {
 
   const numbers = [
     { value: "20+", label: "Anni di Esperienza" },
-    { value: "1000+", label: "Divani Realizzati" },
+    { value: "20.000+", label: "Divani Realizzati" },
     { value: "200+", label: "Tessuti Disponibili" },
     { value: "100%", label: "Made in Brianza" },
   ];
@@ -68,7 +68,7 @@ const FactorySection = () => {
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            Dal 2003, produciamo ogni singolo divano nel nostro laboratorio in Brianza. 
+            Produciamo ogni singolo divano nel nostro laboratorio in Brianza. 
             Quando acquisti da noi, stai comprando direttamente dal produttore — 
             <span className="text-secondary"> nessun ricarico, nessun passaggio intermedio</span>.
           </p>
