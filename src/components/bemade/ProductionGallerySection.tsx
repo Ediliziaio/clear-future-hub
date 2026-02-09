@@ -19,7 +19,7 @@ const ProductionGallerySection = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const galleryImages = [
-    { id: 1, src: fabbricaAerea, title: "La nostra fabbrica" },
+    { id: 1, src: fabbricaAerea, title: "Il Nostro Showroom" },
     { id: 2, src: magazzinoTelai, title: "Telai in legno massello" },
     { id: 3, src: cinghieElastiche, title: "Cinghie elastiche premium" },
     { id: 4, src: sparachiodi, title: "Assemblaggio struttura" },
