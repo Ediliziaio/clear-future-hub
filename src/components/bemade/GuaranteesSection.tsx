@@ -7,9 +7,9 @@ const GuaranteesSection = () => {
   const guarantees = [
     {
       icon: Shield,
-      title: "Garanzia a Vita",
-      description: "I nostri divani sono garantiti a vita. Non 2 anni. Non 5. Non 20. A VITA. Se succede qualcosa, interveniamo noi. Sempre. Gratuitamente.",
-      highlight: "A VITA",
+      title: "Garanzia Assistenza",
+      description: "Se trovi difetti, interveniamo subito per sostituire il tuo divano.",
+      highlight: "ASSISTENZA",
     },
     {
       icon: Lock,
