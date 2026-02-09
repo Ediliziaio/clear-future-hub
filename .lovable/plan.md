@@ -1,132 +1,90 @@
 
 
-## Piano: Rimozione Header Fisso + Nuova Barra Mobile durante Scroll
+## Piano: Correzione Banner + Countdown Dinamico
 
-### Riepilogo Richieste
+### Problema Identificato
 
-1. **Header**: Rimuovere il comportamento fisso durante lo scroll
-2. **Mobile**: Mostrare barra fissa con WhatsApp/Telefono + messaggio sconto 50% quando si scrolla
-3. **Codice da rimuovere**: `HeroVideoSection.tsx` non è utilizzato
+Dallo screenshot, il banner con `fixed top-0` copre parzialmente l'header che ora ha `relative`. Inoltre serve un countdown dinamico che mostra i giorni mancanti a fine mese.
 
 ---
 
-### Situazione Attuale
+### Soluzione
 
-| Componente | Stato |
-|------------|-------|
-| `BeMadeHeader` | Fisso con `fixed top-10` (sempre visibile) |
-| `UrgencyBanner` | Fisso in alto su tutte le piattaforme |
-| `FloatingCTA` | Appare dopo 500px scroll (WhatsApp/Phone) |
-| `HeroVideoSection` | Importato ma mai usato |
+#### 1. Cambiare UrgencyBanner da `fixed` a `relative`
 
----
+Il banner non sarà più fisso, ma farà parte del flusso normale della pagina (come l'header). Così non ci sarà sovrapposizione.
 
-### Modifiche Pianificate
+| Prima | Dopo |
+|-------|------|
+| `fixed top-0` | `relative` |
 
-#### 1. BeMadeHeader.tsx - Rimuovere posizione fissa
+#### 2. Aggiungere Countdown Dinamico
 
-Cambiare il comportamento dell'header:
-- **Desktop**: Header normale (non fisso), scorre con la pagina
-- **Mobile**: Header normale (non fisso), scorre con la pagina
+Calcolare automaticamente i giorni rimanenti fino a fine mese:
+- Oggi: 9 febbraio 2026
+- Giorni in febbraio 2026: 28 (non bisestile)
+- Giorni rimanenti: 28 - 9 = **19 giorni**
 
+**Nuovo testo:**
+
+**Desktop:**
 ```text
-Prima:  fixed top-10 (sempre visibile)
-Dopo:   relative (scorre con pagina)
+ATTENZIONE: Offerta valida SOLO fino a fine mese, l'offerta scade tra X GIORNI — Sconto fino al 50% su TUTTA la Collezione Artigianale
 ```
 
-#### 2. Nuovo Componente: MobileScrollBar.tsx
-
-Creare una barra fissa **SOLO mobile** che appare durante lo scroll con:
-
+**Mobile:**
 ```text
-+--------------------------------------------------+
-| ⚡ -50% fino al 31  |  📞 Chiama  |  💬 WhatsApp |
-+--------------------------------------------------+
-```
-
-**Caratteristiche:**
-- Visibile solo su mobile (`md:hidden`)
-- Appare dopo 300px di scroll
-- Posizione fissa in basso
-- Contiene: messaggio sconto + icone call-to-action dirette
-
-#### 3. UrgencyBanner.tsx - Rimuovere banner mobile durante scroll
-
-Dato che la nuova `MobileScrollBar` conterrà il messaggio sconto:
-- Il banner in alto rimane solo su **desktop**
-- Su mobile, il banner scompare e la `MobileScrollBar` prende il controllo durante scroll
-
-#### 4. Eliminare HeroVideoSection.tsx
-
-File `src/components/bemade/HeroVideoSection.tsx`:
-- Non è importato/usato in nessuna pagina
-- Può essere eliminato per pulizia codice
-
----
-
-### Nuova Struttura Mobile
-
-```text
-SENZA SCROLL:
-┌─────────────────────────┐
-│ 🔔 Banner Urgenza       │ ← Visibile
-├─────────────────────────┤
-│ 🏠 Header con Logo      │ ← Visibile
-├─────────────────────────┤
-│                         │
-│    Contenuto Pagina     │
-│                         │
-└─────────────────────────┘
-
-CON SCROLL (>300px):
-┌─────────────────────────┐
-│                         │
-│    Contenuto Pagina     │
-│                         │
-├─────────────────────────┤
-│ ⚡-50% | 📞 | 💬       │ ← Barra fissa bottom
-└─────────────────────────┘
+⚡ -50% scade tra X giorni!
 ```
 
 ---
 
-### File da Modificare/Creare
+### File da Modificare
 
-| File | Azione |
-|------|--------|
-| `src/components/bemade/BeMadeHeader.tsx` | Cambiare da `fixed` a posizione relativa |
-| `src/components/bemade/MobileScrollBar.tsx` | NUOVO - Barra mobile con sconto + CTA |
-| `src/components/bemade/UrgencyBanner.tsx` | Nascondere su mobile quando scroll attivo (opzionale, gestito dalla nuova barra) |
-| `src/pages/Index.tsx` | Aggiungere `MobileScrollBar` |
-| `src/pages/StoreGoogle.tsx` | Aggiungere `MobileScrollBar` |
-| `src/pages/LettiMaterassi.tsx` | Aggiungere `MobileScrollBar` (con sconto 30%) |
-| `src/components/bemade/HeroVideoSection.tsx` | ELIMINARE - Non usato |
+| File | Modifica |
+|------|----------|
+| `src/components/bemade/UrgencyBanner.tsx` | `fixed` → `relative` + aggiungere calcolo giorni dinamico |
+| `src/components/letti/LettiUrgencyBanner.tsx` | Stesse modifiche (per pagina letti) |
+| `src/components/bemade/MobileScrollBar.tsx` | Aggiungere countdown dinamico nel testo |
 
 ---
 
-### Dettagli MobileScrollBar.tsx
+### Dettagli Tecnici
 
+**Calcolo giorni rimanenti:**
 ```tsx
-// Struttura prevista
-- Appare solo dopo 300px scroll
-- Solo mobile (md:hidden)
-- Posizione fixed bottom-0
-- Layout: flex con 3 elementi
-  - Messaggio: "⚡ -50% fino al 31"
-  - Icona Phone con link tel:
-  - Icona WhatsApp con link wa.me
-- Background: gradient bordeaux
-- Z-index: 60 (sopra tutto)
+const getDaysUntilEndOfMonth = () => {
+  const today = new Date();
+  const lastDayOfMonth = new Date(today.getFullYear(), today.getMonth() + 1, 0);
+  const daysRemaining = lastDayOfMonth.getDate() - today.getDate();
+  return daysRemaining;
+};
 ```
+
+Questo calcola automaticamente:
+- Quanti giorni ha il mese corrente (gestisce correttamente gennaio 31, febbraio 28/29, ecc.)
+- Quanti giorni mancano da oggi
+
+**Esempio output:**
+- 9 febbraio → 19 giorni
+- 25 marzo → 6 giorni
+- 1 gennaio → 30 giorni
 
 ---
 
-### Considerazioni FloatingCTA
+### Struttura Finale
 
-Il componente `FloatingCTA` esistente:
-- Attualmente appare dopo 500px su **tutte** le piattaforme
-- Con questa modifica, su **mobile** sarà sostituito dalla nuova `MobileScrollBar`
-- Su **desktop** continuerà a funzionare come prima
+```text
+┌─────────────────────────────────────────────────────┐
+│ ⚠ ATTENZIONE: scade tra 19 GIORNI — Sconto 50%... │ ← Banner (relative)
+├─────────────────────────────────────────────────────┤
+│ 🏠 Header con Logo e Menu                          │ ← Header (relative)
+├─────────────────────────────────────────────────────┤
+│                                                     │
+│              Contenuto Pagina                       │
+│                                                     │
+└─────────────────────────────────────────────────────┘
+```
 
-Modificheremo `FloatingCTA` per nasconderlo su mobile: `hidden md:flex`
+Nessuna sovrapposizione, tutto scorre insieme.
 
