@@ -19,6 +19,12 @@ import jolieImg from "@/assets/divani/jolie.jpg";
 import venereImg from "@/assets/divani/venere.jpg";
 import victoriaImg from "@/assets/divani/victoria.jpg";
 import diagoNewImg from "@/assets/divani/diago-new.jpg";
+import chesterfieldImg from "@/assets/divani/chesterfield.jpg";
+import stephanieImg from "@/assets/divani/stephanie.jpg";
+import spaceImg from "@/assets/divani/space.jpg";
+import dominoImg from "@/assets/divani/domino.jpg";
+import denverImg from "@/assets/divani/denver.jpg";
+import medaImg from "@/assets/divani/meda.jpg";
 
 interface Product {
   name: string;
@@ -314,8 +320,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "MEDA",
-      image: infinityImg,
-      gallery: [infinityImg, infinityImg, infinityImg],
+      image: medaImg,
+      gallery: [medaImg, medaImg, medaImg],
       tagline: "Comfort e Stile Inconfondibili",
       forWho: "Cerca un classico artigianale dal comfort garantito",
       icon: Sofa,
@@ -336,8 +342,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "DENVER",
-      image: loganImg,
-      gallery: [loganImg, loganImg, loganImg],
+      image: denverImg,
+      gallery: [denverImg, denverImg, denverImg],
       tagline: "Forme Morbide e Accoglienti",
       forWho: "Ama divani moderni e grintosi dalle forme accoglienti",
       icon: Sparkles,
@@ -358,8 +364,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "DOMINO",
-      image: legendImg,
-      gallery: [legendImg, legendImg, legendImg],
+      image: dominoImg,
+      gallery: [dominoImg, dominoImg, dominoImg],
       tagline: "Design Moderno, Comfort Assoluto",
       forWho: "Cerca il relax quotidiano con design contemporaneo",
       icon: Armchair,
@@ -402,8 +408,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "SPACE",
-      image: diagoImg,
-      gallery: [diagoImg, diagoImg, diagoImg],
+      image: spaceImg,
+      gallery: [spaceImg, spaceImg, spaceImg],
       tagline: "Contenitore Integrato Smart",
       forWho: "Ha bisogno di spazio extra per coperte e cuscini",
       icon: Zap,
@@ -424,8 +430,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "STEPHANIE",
-      image: harvardImg,
-      gallery: [harvardImg, harvardImg, harvardImg],
+      image: stephanieImg,
+      gallery: [stephanieImg, stephanieImg, stephanieImg],
       tagline: "Artigianalità nei Dettagli",
       forWho: "Apprezza la cura maniacale per i dettagli",
       icon: Heart,
@@ -446,8 +452,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "CHESTERFIELD",
-      image: diagoImg,
-      gallery: [diagoImg, diagoImg, diagoImg],
+      image: chesterfieldImg,
+      gallery: [chesterfieldImg, chesterfieldImg, chesterfieldImg],
       tagline: "Icona Senza Tempo del Design",
       forWho: "Ama lo stile classico inglese con lavorazione capitonné",
       icon: Sofa,
