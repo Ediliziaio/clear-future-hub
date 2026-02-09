@@ -1,39 +1,26 @@
 
 
-## Piano: Sostituzione Immagine Fabbrica
+## Piano: Modifica Titolo Immagine Galleria
 
 ### Cosa Fare
 
-Sostituire l'immagine aerea della fabbrica (quella mostrata nello screenshot con "La nostra fabbrica") con la nuova foto notturna dello showroom BeMade.
+Cambiare il titolo della prima immagine nella galleria foto da **"La nostra fabbrica"** a **"Il Nostro Showroom"**.
 
 ---
 
-### Passaggi
+### Modifica
 
-#### 1. Copiare la nuova immagine nel progetto
-
-Copiare il file caricato nella cartella assets:
-- **Da**: `user-uploads://Bemade_1min_01_00_57_04.jpg`
-- **A**: `src/assets/laboratorio/fabbrica-aerea.jpg` (sovrascrive l'immagine esistente)
-
-Questo approccio è il più semplice: sostituendo il file con lo stesso nome, non serve modificare alcun codice. L'immagine verrà automaticamente aggiornata sia nella Home che in Store-Google.
+| File | Riga | Prima | Dopo |
+|------|------|-------|------|
+| `src/components/bemade/ProductionGallerySection.tsx` | 22 | `title: "La nostra fabbrica"` | `title: "Il Nostro Showroom"` |
 
 ---
 
 ### Risultato
 
-| Pagina | Prima | Dopo |
-|--------|-------|------|
-| Home (`/`) | Foto aerea fabbrica | Showroom notturno BeMade |
-| Store Google (`/store-google`) | Foto aerea fabbrica | Showroom notturno BeMade |
+La modifica si applicherà automaticamente a:
+- **Home Page** (`/`)
+- **Store Google** (`/store-google`)
 
----
-
-### File Coinvolti
-
-| File | Azione |
-|------|--------|
-| `src/assets/laboratorio/fabbrica-aerea.jpg` | Sostituire con nuova immagine |
-
-Nessuna modifica al codice necessaria.
+Entrambe le pagine usano lo stesso componente `ProductionGallerySection`.
 
