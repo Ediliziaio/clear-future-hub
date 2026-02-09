@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import Index from "./pages/Index";
+import StoreGoogle from "./pages/StoreGoogle";
 import LettiMaterassi from "./pages/LettiMaterassi";
 import NotFound from "./pages/NotFound";
 
@@ -19,6 +20,7 @@ const App = () => (
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<Index />} />
+            <Route path="/store-google" element={<StoreGoogle />} />
             <Route path="/letti-materassi" element={<LettiMaterassi />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
