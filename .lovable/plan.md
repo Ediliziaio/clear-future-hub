@@ -1,108 +1,119 @@
 
 
-## Piano: Integrazione Cookiebot per Gestione Cookie
+## Piano: Pagina Grazie + Aggiornamento Orari
 
-### Codici Ricevuti
+### Riepilogo
 
-| Componente | Descrizione |
-|------------|-------------|
-| **Consent Default Script** | Imposta tutti i consensi come "denied" di default (GDPR compliant) |
-| **Cookiebot Script** | Carica il banner e gestisce i consensi (ID: `4cea84bc-c703-4426-8817-758bc671fa87`) |
+Creeremo una nuova pagina di ringraziamento `/grazie-store` e aggiorneremo gli orari e gli indirizzi nelle 3 sezioni modulo contatti esistenti.
 
 ---
 
-### Posizionamento Critico
+### 1. Nuova Pagina: `/grazie-store`
 
-Per funzionare correttamente con GDPR, l'ordine degli script nell'`<head>` deve essere:
+Creeremo `src/pages/GrazieStore.tsx` con:
 
+**Struttura della pagina:**
+- Header BeMade (coerente con il resto del sito)
+- Sezione principale di ringraziamento con:
+  - Messaggio di ringraziamento chiaro
+  - Conferma che un consulente li contatterà nelle prossime ore
+- CTA "Vienici a trovare in Negozio" con:
+  - Indirizzi completi dei 2 showroom
+  - Mappa Google integrata
+  - Orari: **Lun-Dom 10:00-19:00** (tutti i giorni incluso sabato e domenica)
+- Footer BeMade
+
+**Contenuto previsto:**
 ```text
-1. Cookiebot Consent Default (PRIMA di tutto)
-2. Cookiebot Script (caricamento banner)
-3. GTM, GA4, Meta Pixel (DOPO Cookiebot)
-```
-
-Questo ordine garantisce che:
-- I cookie siano bloccati di default prima che vengano caricati gli script di tracking
-- Il banner Cookiebot appaia e gestisca i consensi
-- I tracking si attivino solo dopo il consenso dell'utente
+Grazie per la tua richiesta!
+Un nostro consulente ti contatterà nelle prossime ore.
 
 ---
 
-### Modifiche al File index.html
+Vienici a Trovare in Negozio
 
-Aggiungerò i due script Cookiebot **all'inizio della sezione `<head>`**, subito dopo i meta tag:
+MEDA
+Via Marco Polo, 37 - 20821 Meda (MB)
 
-#### Posizione: Dopo riga 14 (dopo twitter:card)
+ARCORE
+Via Felice Matteucci, 50 - 20862 Arcore (MB)
 
-```html
-<!-- Cookiebot Consent Default -->
-<script data-cookieconsent="ignore">
-    window.dataLayer = window.dataLayer || [];
-    function gtag() {
-        dataLayer.push(arguments);
-    }
-    gtag("consent", "default", {
-        ad_personalization: "denied",
-        ad_storage: "denied",
-        ad_user_data: "denied",
-        analytics_storage: "denied",
-        functionality_storage: "denied",
-        personalization_storage: "denied",
-        security_storage: "granted",
-        wait_for_update: 500,
-    });
-    gtag("set", "ads_data_redaction", true);
-    gtag("set", "url_passthrough", false);
-</script>
-<!-- End Cookiebot Consent Default -->
-
-<!-- Cookiebot -->
-<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" 
-    data-cbid="4cea84bc-c703-4426-8817-758bc671fa87" 
-    data-blockingmode="auto" 
-    type="text/javascript"></script>
-<!-- End Cookiebot -->
+Siamo aperti tutti i giorni: Lun-Dom 10:00-19:00
 ```
 
 ---
 
-### Struttura Finale dell'Head
+### 2. Aggiornamento CTAFormSection.tsx (Divani)
 
+Nella sezione "I Nostri Showroom":
+- Aggiungere gli indirizzi sotto i nomi degli showroom
+- Cambiare orario da `Lun-Sab 9:00-19:00` a `Lun-Dom 10:00-19:00`
+
+**Prima:**
 ```text
-<head>
-├── Meta tags (charset, viewport, title, description, OG, Twitter)
-├── Cookiebot Consent Default    ← NUOVO (imposta consensi a "denied")
-├── Cookiebot Script             ← NUOVO (carica banner)
-├── Inter Tight Font
-├── Google Tag Manager
-├── Google Analytics 4
-└── Meta Pixel
-</head>
+MEDA - Il cuore del design brianzolo
+ARCORE - Showroom ampliato
+Lun-Sab 9:00-19:00
 ```
+
+**Dopo:**
+```text
+MEDA - Via Marco Polo, 37
+ARCORE - Via Felice Matteucci, 50
+Lun-Dom 10:00-19:00
+```
+
+---
+
+### 3. Aggiornamento LettiCTAFormSection.tsx (Letti)
+
+Stesse modifiche della sezione divani:
+- Aggiungere indirizzi
+- Orario: `Lun-Dom 10:00-19:00`
+
+---
+
+### 4. Aggiornamento ShowroomMapSection.tsx
+
+Cambiare gli orari nelle card degli showroom:
+- Da: `Lun - Sab: 10:00 - 19:00` + `Domenica su appuntamento`
+- A: `Lun - Dom: 10:00 - 19:00` (rimuovere nota domenica)
+
+---
+
+### 5. Routing (App.tsx)
+
+Aggiungere la nuova route:
+```tsx
+<Route path="/grazie-store" element={<GrazieStore />} />
+```
+
+---
+
+### File da Modificare/Creare
+
+| File | Azione |
+|------|--------|
+| `src/pages/GrazieStore.tsx` | NUOVO - Pagina di ringraziamento |
+| `src/App.tsx` | Aggiungere route `/grazie-store` |
+| `src/components/bemade/CTAFormSection.tsx` | Aggiornare indirizzi e orari |
+| `src/components/letti/LettiCTAFormSection.tsx` | Aggiornare indirizzi e orari |
+| `src/components/bemade/ShowroomMapSection.tsx` | Aggiornare orari |
 
 ---
 
 ### Dettagli Tecnici
 
-| Impostazione | Valore | Significato |
-|--------------|--------|-------------|
-| `ad_personalization` | denied | Nessuna personalizzazione ads |
-| `ad_storage` | denied | Nessun cookie pubblicitario |
-| `ad_user_data` | denied | Nessun dato utente per ads |
-| `analytics_storage` | denied | Nessun cookie analytics |
-| `functionality_storage` | denied | Nessun cookie funzionale |
-| `personalization_storage` | denied | Nessun cookie personalizzazione |
-| `security_storage` | granted | Cookie sicurezza sempre attivi |
-| `wait_for_update` | 500ms | Attesa risposta consenso |
-| `data-blockingmode` | auto | Blocco automatico script |
+**Pagina GrazieStore:**
+- Utilizza componenti esistenti (Header, Footer, LuminescentBackground)
+- Mappa Google embed identica a ShowroomMapSection
+- Design coerente con il brand (colori, font, stile)
+- SEO: meta noindex per evitare indicizzazione pagina di conferma
 
----
+**Orari aggiornati (ovunque):**
+- `Lun-Dom 10:00-19:00`
 
-### Risultato
-
-Dopo l'implementazione:
-- Banner cookie Cookiebot visibile su ogni pagina
-- Tutti i tracking bloccati finché l'utente non accetta
-- Conformità GDPR/ePrivacy garantita
-- Cookiebot ID: `4cea84bc-c703-4426-8817-758bc671fa87`
+**Indirizzi da mostrare:**
+- MEDA: Via Marco Polo, 37 - 20821 Meda (MB)
+- ARCORE: Via Felice Matteucci, 50 - 20862 Arcore (MB)
 
