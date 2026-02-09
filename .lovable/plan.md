@@ -1,90 +1,39 @@
 
 
-## Piano: Correzione Banner + Countdown Dinamico
+## Piano: Sostituzione Immagine Fabbrica
 
-### Problema Identificato
+### Cosa Fare
 
-Dallo screenshot, il banner con `fixed top-0` copre parzialmente l'header che ora ha `relative`. Inoltre serve un countdown dinamico che mostra i giorni mancanti a fine mese.
-
----
-
-### Soluzione
-
-#### 1. Cambiare UrgencyBanner da `fixed` a `relative`
-
-Il banner non sarà più fisso, ma farà parte del flusso normale della pagina (come l'header). Così non ci sarà sovrapposizione.
-
-| Prima | Dopo |
-|-------|------|
-| `fixed top-0` | `relative` |
-
-#### 2. Aggiungere Countdown Dinamico
-
-Calcolare automaticamente i giorni rimanenti fino a fine mese:
-- Oggi: 9 febbraio 2026
-- Giorni in febbraio 2026: 28 (non bisestile)
-- Giorni rimanenti: 28 - 9 = **19 giorni**
-
-**Nuovo testo:**
-
-**Desktop:**
-```text
-ATTENZIONE: Offerta valida SOLO fino a fine mese, l'offerta scade tra X GIORNI — Sconto fino al 50% su TUTTA la Collezione Artigianale
-```
-
-**Mobile:**
-```text
-⚡ -50% scade tra X giorni!
-```
+Sostituire l'immagine aerea della fabbrica (quella mostrata nello screenshot con "La nostra fabbrica") con la nuova foto notturna dello showroom BeMade.
 
 ---
 
-### File da Modificare
+### Passaggi
 
-| File | Modifica |
-|------|----------|
-| `src/components/bemade/UrgencyBanner.tsx` | `fixed` → `relative` + aggiungere calcolo giorni dinamico |
-| `src/components/letti/LettiUrgencyBanner.tsx` | Stesse modifiche (per pagina letti) |
-| `src/components/bemade/MobileScrollBar.tsx` | Aggiungere countdown dinamico nel testo |
+#### 1. Copiare la nuova immagine nel progetto
 
----
+Copiare il file caricato nella cartella assets:
+- **Da**: `user-uploads://Bemade_1min_01_00_57_04.jpg`
+- **A**: `src/assets/laboratorio/fabbrica-aerea.jpg` (sovrascrive l'immagine esistente)
 
-### Dettagli Tecnici
-
-**Calcolo giorni rimanenti:**
-```tsx
-const getDaysUntilEndOfMonth = () => {
-  const today = new Date();
-  const lastDayOfMonth = new Date(today.getFullYear(), today.getMonth() + 1, 0);
-  const daysRemaining = lastDayOfMonth.getDate() - today.getDate();
-  return daysRemaining;
-};
-```
-
-Questo calcola automaticamente:
-- Quanti giorni ha il mese corrente (gestisce correttamente gennaio 31, febbraio 28/29, ecc.)
-- Quanti giorni mancano da oggi
-
-**Esempio output:**
-- 9 febbraio → 19 giorni
-- 25 marzo → 6 giorni
-- 1 gennaio → 30 giorni
+Questo approccio è il più semplice: sostituendo il file con lo stesso nome, non serve modificare alcun codice. L'immagine verrà automaticamente aggiornata sia nella Home che in Store-Google.
 
 ---
 
-### Struttura Finale
+### Risultato
 
-```text
-┌─────────────────────────────────────────────────────┐
-│ ⚠ ATTENZIONE: scade tra 19 GIORNI — Sconto 50%... │ ← Banner (relative)
-├─────────────────────────────────────────────────────┤
-│ 🏠 Header con Logo e Menu                          │ ← Header (relative)
-├─────────────────────────────────────────────────────┤
-│                                                     │
-│              Contenuto Pagina                       │
-│                                                     │
-└─────────────────────────────────────────────────────┘
-```
+| Pagina | Prima | Dopo |
+|--------|-------|------|
+| Home (`/`) | Foto aerea fabbrica | Showroom notturno BeMade |
+| Store Google (`/store-google`) | Foto aerea fabbrica | Showroom notturno BeMade |
 
-Nessuna sovrapposizione, tutto scorre insieme.
+---
+
+### File Coinvolti
+
+| File | Azione |
+|------|--------|
+| `src/assets/laboratorio/fabbrica-aerea.jpg` | Sostituire con nuova immagine |
+
+Nessuna modifica al codice necessaria.
 
