@@ -1,15 +1,21 @@
-import { useState } from "react";
+import { useEffect } from "react";
 import { useInView } from "@/hooks/useInView";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Label } from "@/components/ui/label";
-import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { CheckCircle2, MapPin, Clock, Phone, MessageSquare } from "lucide-react";
 
 const CTAFormSection = () => {
   const { ref, isInView } = useInView({ threshold: 0.1 });
-  const [showroomChoice, setShowroomChoice] = useState("meda");
+
+  // Load LeadConnector form script
+  useEffect(() => {
+    const script = document.createElement('script');
+    script.src = 'https://link.msgsndr.com/js/form_embed.js';
+    script.async = true;
+    document.body.appendChild(script);
+    
+    return () => {
+      document.body.removeChild(script);
+    };
+  }, []);
 
   const benefits = [
     "Ricevi conferma immediata via email/WhatsApp",
@@ -91,7 +97,7 @@ const CTAFormSection = () => {
             </div>
           </div>
 
-          {/* Right: Form */}
+          {/* Right: LeadConnector Form */}
           <div 
             className={`bg-card/50 border border-border rounded-xl md:rounded-2xl p-5 md:p-8 transition-all duration-700 delay-300 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
@@ -101,86 +107,23 @@ const CTAFormSection = () => {
               Prenota la Tua Visita Gratuita
             </h3>
 
-            <form className="space-y-4 md:space-y-6" onSubmit={(e) => e.preventDefault()}>
-              <div className="grid sm:grid-cols-2 gap-3 md:gap-4">
-                <div className="space-y-2">
-                  <Label htmlFor="name" className="text-cream text-sm">Nome e Cognome</Label>
-                  <Input 
-                    id="name" 
-                    placeholder="Mario Rossi" 
-                    className="bg-background/50 border-border text-cream placeholder:text-cream/40 h-12 md:h-10"
-                  />
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="phone" className="text-cream text-sm">Telefono</Label>
-                  <Input 
-                    id="phone" 
-                    type="tel" 
-                    placeholder="+39 333 1234567" 
-                    className="bg-background/50 border-border text-cream placeholder:text-cream/40 h-12 md:h-10"
-                  />
-                </div>
-              </div>
-
-              <div className="space-y-2">
-                <Label htmlFor="email" className="text-cream text-sm">Email</Label>
-                <Input 
-                  id="email" 
-                  type="email" 
-                  placeholder="mario.rossi@email.com" 
-                  className="bg-background/50 border-border text-cream placeholder:text-cream/40 h-12 md:h-10"
-                />
-              </div>
-
-              <div className="space-y-3">
-                <Label className="text-cream text-sm">Showroom preferito</Label>
-                <RadioGroup 
-                  value={showroomChoice} 
-                  onValueChange={setShowroomChoice}
-                  className="flex gap-6"
-                >
-                  <div className="flex items-center space-x-3">
-                    <RadioGroupItem value="meda" id="meda" className="border-cream text-primary w-5 h-5" />
-                    <Label htmlFor="meda" className="text-cream/80 cursor-pointer text-base">Meda</Label>
-                  </div>
-                  <div className="flex items-center space-x-3">
-                    <RadioGroupItem value="arcore" id="arcore" className="border-cream text-primary w-5 h-5" />
-                    <Label htmlFor="arcore" className="text-cream/80 cursor-pointer text-base">Arcore</Label>
-                  </div>
-                </RadioGroup>
-              </div>
-
-              <div className="space-y-2">
-                <Label htmlFor="date" className="text-cream text-sm">Giorno preferito per la visita</Label>
-                <Input 
-                  id="date" 
-                  type="date" 
-                  className="bg-background/50 border-border text-cream h-12 md:h-10"
-                />
-              </div>
-
-              <div className="space-y-2">
-                <Label htmlFor="notes" className="text-cream text-sm">Note aggiuntive (opzionale)</Label>
-                <Textarea 
-                  id="notes" 
-                  placeholder="Raccontaci cosa stai cercando..." 
-                  className="bg-background/50 border-border text-cream placeholder:text-cream/40 resize-none min-h-[80px]"
-                  rows={3}
-                />
-              </div>
-
-              <Button 
-                type="submit"
-                size="lg"
-                className="w-full bg-primary hover:bg-bordeaux-light text-cream text-base md:text-lg py-6 md:py-6 glow-bordeaux min-h-[56px]"
-              >
-                Prenota la Mia Visita Gratuita + Sconto 50%
-              </Button>
-
-              <p className="text-center text-cream/50 text-xs">
-                Cliccando prenoti la visita senza impegno. Nessun obbligo d'acquisto.
-              </p>
-            </form>
+            <iframe
+              src="https://api.leadconnectorhq.com/widget/form/ltshID1edv7EC9ElGsEq"
+              style={{ width: '100%', height: '478px', border: 'none', borderRadius: '4px' }}
+              id="inline-ltshID1edv7EC9ElGsEq"
+              data-layout='{"id":"INLINE"}'
+              data-trigger-type="alwaysShow"
+              data-trigger-value=""
+              data-activation-type="alwaysActivated"
+              data-activation-value=""
+              data-deactivation-type="neverDeactivate"
+              data-deactivation-value=""
+              data-form-name="Modulo Contatto Store"
+              data-height="478"
+              data-layout-iframe-id="inline-ltshID1edv7EC9ElGsEq"
+              data-form-id="ltshID1edv7EC9ElGsEq"
+              title="Modulo Contatto Store"
+            />
           </div>
         </div>
 
