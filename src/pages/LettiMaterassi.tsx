@@ -65,7 +65,7 @@ const LettiMaterassi = () => {
         
         <BeMadeFooter />
         <FloatingCTA />
-        <MobileScrollBar discountText="⚡ -30% fino al 31" />
+        <MobileScrollBar discountPercent={30} />
       </div>
     </>
   );

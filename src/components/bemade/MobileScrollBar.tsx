@@ -1,12 +1,19 @@
 import { useState, useEffect } from "react";
 import { Phone, MessageSquare, Zap } from "lucide-react";
 
+const getDaysUntilEndOfMonth = () => {
+  const today = new Date();
+  const lastDayOfMonth = new Date(today.getFullYear(), today.getMonth() + 1, 0);
+  return lastDayOfMonth.getDate() - today.getDate();
+};
+
 interface MobileScrollBarProps {
-  discountText?: string;
+  discountPercent?: number;
 }
 
-const MobileScrollBar = ({ discountText = "⚡ -50% fino al 31" }: MobileScrollBarProps) => {
+const MobileScrollBar = ({ discountPercent = 50 }: MobileScrollBarProps) => {
   const [isVisible, setIsVisible] = useState(false);
+  const daysRemaining = getDaysUntilEndOfMonth();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -27,7 +34,7 @@ const MobileScrollBar = ({ discountText = "⚡ -50% fino al 31" }: MobileScrollB
           <div className="flex items-center gap-1.5 flex-1 min-w-0">
             <Zap className="w-4 h-4 text-cream flex-shrink-0" />
             <span className="text-xs font-bold text-cream truncate">
-              {discountText}
+              ⚡ -{discountPercent}% scade tra {daysRemaining} giorni!
             </span>
           </div>
 
