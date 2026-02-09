@@ -19,6 +19,7 @@ import CTAFormSection from "@/components/bemade/CTAFormSection";
 import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import FloatingCTA from "@/components/bemade/FloatingCTA";
 import LuminescentBackground from "@/components/bemade/LuminescentBackground";
+import MobileScrollBar from "@/components/bemade/MobileScrollBar";
 
 const StoreGoogle = () => {
   const scrollToForm = () => {
@@ -65,6 +66,7 @@ const StoreGoogle = () => {
         
         <BeMadeFooter />
         <FloatingCTA />
+        <MobileScrollBar />
       </div>
     </>
   );

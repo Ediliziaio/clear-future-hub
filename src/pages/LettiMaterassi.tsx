@@ -19,6 +19,7 @@ import LettiCTAFormSection from "@/components/letti/LettiCTAFormSection";
 import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import FloatingCTA from "@/components/bemade/FloatingCTA";
 import LuminescentBackground from "@/components/bemade/LuminescentBackground";
+import MobileScrollBar from "@/components/bemade/MobileScrollBar";
 
 const LettiMaterassi = () => {
   const scrollToForm = () => {
@@ -64,6 +65,7 @@ const LettiMaterassi = () => {
         
         <BeMadeFooter />
         <FloatingCTA />
+        <MobileScrollBar discountText="⚡ -30% fino al 31" />
       </div>
     </>
   );

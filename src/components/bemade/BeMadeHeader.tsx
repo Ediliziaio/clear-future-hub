@@ -30,11 +30,7 @@ const BeMadeHeader = ({ onOpenContact }: BeMadeHeaderProps) => {
 
   return (
     <header
-      className={`fixed top-10 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-background/95 backdrop-blur-md border-b border-border"
-          : "bg-transparent"
-      }`}
+      className="relative z-50 bg-background/95 backdrop-blur-md border-b border-border"
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">

@@ -18,7 +18,7 @@ const FloatingCTA = () => {
   if (!isVisible) return null;
 
   return (
-    <div className="fixed bottom-20 md:bottom-6 right-4 md:right-6 z-50 flex flex-col items-end gap-2 md:gap-3">
+    <div className="hidden md:flex fixed bottom-6 right-6 z-50 flex-col items-end gap-3">
       {/* Expanded options */}
       {isExpanded && (
         <div className="flex flex-col gap-2 md:gap-3 animate-fade-up">
