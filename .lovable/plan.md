@@ -1,71 +1,107 @@
 
-## Piano: Aggiunta Foto Reali a 6 Divani
+## Piano: Pulizia File Non Utilizzati
 
-### Riepilogo
-Copiare le 6 foto caricate nella cartella `src/assets/divani/` e aggiornare il catalogo prodotti per sostituire i placeholder con le immagini reali.
+### Analisi Completata
 
----
-
-### File Foto da Copiare
-
-| Foto Caricata | Nome File Destinazione | Modello |
-|---------------|------------------------|---------|
-| `user-uploads://chester.jpg` | `src/assets/divani/chesterfield.jpg` | CHESTERFIELD |
-| `user-uploads://STEFANIA_2.jpg` | `src/assets/divani/stephanie.jpg` | STEPHANIE |
-| `user-uploads://spazio_2.jpg` | `src/assets/divani/space.jpg` | SPACE |
-| `user-uploads://Domino_DEF.jpg` | `src/assets/divani/domino.jpg` | DOMINO |
-| `user-uploads://denver_1.jpg` | `src/assets/divani/denver.jpg` | DENVER |
-| `user-uploads://Meda_1.jpg` | `src/assets/divani/meda.jpg` | MEDA |
+Ho analizzato l'intero progetto confrontando i file esistenti con quelli effettivamente importati nelle pagine. Il sito ha solo 2 pagine attive:
+- **Home** (`/`) → `src/pages/Index.tsx` 
+- **Letti e Materassi** (`/letti-materassi`) → `src/pages/LettiMaterassi.tsx`
 
 ---
 
-### Modifiche al File ProductCatalog.tsx
+### File da Eliminare
 
-#### 1. Aggiungere nuovi import (dopo riga 21)
+#### Componenti Non Utilizzati (13 file)
 
-```tsx
-import chesterfieldImg from "@/assets/divani/chesterfield.jpg";
-import stephanieImg from "@/assets/divani/stephanie.jpg";
-import spaceImg from "@/assets/divani/space.jpg";
-import dominoImg from "@/assets/divani/domino.jpg";
-import denverImg from "@/assets/divani/denver.jpg";
-import medaImg from "@/assets/divani/meda.jpg";
+Questi componenti nella cartella `src/components/` non sono importati in nessuna pagina:
+
+| File | Motivo |
+|------|--------|
+| `AuthoritySection.tsx` | Componente vecchio, non usato |
+| `CaseStudiesSection.tsx` | Componente vecchio, non usato |
+| `ComparisonSection.tsx` | Componente vecchio, non usato |
+| `ContactModal.tsx` | Sostituito dal form LeadConnector |
+| `CrisiImpresaSection.tsx` | Componente vecchio, non usato |
+| `FAQSection.tsx` | Componente vecchio, non usato |
+| `FinalCTASection.tsx` | Componente vecchio, non usato |
+| `Footer.tsx` | Sostituito da `BeMadeFooter.tsx` |
+| `Header.tsx` | Sostituito da `BeMadeHeader.tsx` |
+| `HeroSection.tsx` | Sostituito da `BeMadeHero.tsx` |
+| `IntermediateCTA.tsx` | Componente vecchio, non usato |
+| `MethodSection.tsx` | Componente vecchio, non usato |
+| `NavLink.tsx` | Componente vecchio, non usato |
+| `PositioningSection.tsx` | Componente vecchio, non usato |
+| `ProblemSection.tsx` | Esiste versione in `bemade/` |
+| `StatisticsSection.tsx` | Esiste versione in `bemade/` |
+| `StickyCTA.tsx` | Sostituito da `FloatingCTA.tsx` |
+| `TeamSection.tsx` | Componente vecchio, non usato |
+| `TestimonialsSection.tsx` | Esiste versione in `bemade/` |
+
+#### Immagini Non Utilizzate (3 file)
+
+| File | Motivo |
+|------|--------|
+| `src/assets/authority-legal.jpg` | Usato solo da `AuthoritySection.tsx` (da eliminare) |
+| `src/assets/hero-lawyer.jpg` | Usato solo da `HeroSection.tsx` (da eliminare) |
+| `src/assets/cta-handshake.jpg` | Usato solo da `FinalCTASection.tsx` (da eliminare) |
+| `src/assets/logo-tutela-debito.png` | Usato solo da `Header.tsx` (da eliminare) |
+
+---
+
+### Riepilogo Spazio Recuperato
+
+| Categoria | File | Risparmio Stimato |
+|-----------|------|-------------------|
+| Componenti obsoleti | 19 file .tsx | ~50-100 KB codice |
+| Immagini obsolete | 4 file .jpg/.png | ~500 KB - 2 MB |
+| **Totale** | **23 file** | **~600 KB - 2.1 MB** |
+
+---
+
+### Vantaggi
+
+1. **Build più veloce** - Meno file da processare durante la compilazione
+2. **Bundle più leggero** - Rimozione codice e immagini non utilizzate
+3. **Codebase più pulita** - Meno confusione per future modifiche
+4. **SEO migliorato** - Caricamento pagina più rapido
+
+---
+
+### File da Eliminare (Lista Completa)
+
+**Componenti** (19 file):
+```
+src/components/AuthoritySection.tsx
+src/components/CaseStudiesSection.tsx
+src/components/ComparisonSection.tsx
+src/components/ContactModal.tsx
+src/components/CrisiImpresaSection.tsx
+src/components/FAQSection.tsx
+src/components/FinalCTASection.tsx
+src/components/Footer.tsx
+src/components/Header.tsx
+src/components/HeroSection.tsx
+src/components/IntermediateCTA.tsx
+src/components/MethodSection.tsx
+src/components/NavLink.tsx
+src/components/PositioningSection.tsx
+src/components/ProblemSection.tsx
+src/components/StatisticsSection.tsx
+src/components/StickyCTA.tsx
+src/components/TeamSection.tsx
+src/components/TestimonialsSection.tsx
 ```
 
-#### 2. Aggiornare le immagini dei prodotti
-
-| Modello | Riga | Da (placeholder) | A (foto reale) |
-|---------|------|------------------|----------------|
-| MEDA | 317-318 | `infinityImg` | `medaImg` |
-| DENVER | 339-340 | `loganImg` | `denverImg` |
-| DOMINO | 361-362 | `legendImg` | `dominoImg` |
-| SPACE | 405-406 | `diagoImg` | `spaceImg` |
-| STEPHANIE | 427-428 | `harvardImg` | `stephanieImg` |
-| CHESTERFIELD | 449-450 | `diagoImg` | `chesterfieldImg` |
+**Immagini** (4 file):
+```
+src/assets/authority-legal.jpg
+src/assets/hero-lawyer.jpg
+src/assets/cta-handshake.jpg
+src/assets/logo-tutela-debito.png
+```
 
 ---
 
-### Risultato Finale
+### Nota Importante
 
-6 divani aggiuntivi nel catalogo mostreranno foto professionali reali:
-
-- **CHESTERFIELD**: Divano capitonne bianco classico
-- **STEPHANIE**: Divano angolare beige/marrone moderno
-- **SPACE**: Divano grigio angolare con vista citta
-- **DOMINO**: Poltrone e chaise longue turchesi bordo piscina
-- **DENVER**: Divano grigio angolare con poggiatesta
-- **MEDA**: Divano beige angolare in ambiente lussuoso
-
----
-
-### Totale Divani con Foto Reali
-
-Dopo questo aggiornamento: **14 divani su 20** avranno foto reali (8 precedenti + 6 nuove).
-
----
-
-### Dettagli Tecnici
-
-- Le immagini vengono salvate in `src/assets/divani/` per coerenza con le foto esistenti
-- Gli import usano alias `@/assets/` per compatibilita con Vite
-- Ogni prodotto avra la stessa foto sia come `image` principale che nella `gallery` (3 volte)
+Ho verificato che NESSUNO di questi file è importato nelle pagine attive del sito. La rimozione è completamente sicura e non romperà nulla.
