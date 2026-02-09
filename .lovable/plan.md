@@ -1,104 +1,64 @@
 
-## Piano: Integrazione Form LeadConnector nella Home Page
+## Piano: Aggiunta Foto Reali ai Divani nel Catalogo
 
-### Cosa Faremo
-Sostituire il form attuale (solo visivo, senza backend) con l'iframe LeadConnector che hai fornito. Questo permetterà di raccogliere i lead direttamente nel tuo CRM.
+### Riepilogo
+Copiare le 8 foto caricate nella cartella `src/assets/divani/` e aggiornare il catalogo prodotti per usare le immagini reali invece dei placeholder.
 
 ---
 
-### Modifiche al File
+### File Foto da Copiare
 
-**File**: `src/components/bemade/CTAFormSection.tsx`
+| Foto Caricata | Nome File Destinazione | Modello |
+|---------------|------------------------|---------|
+| `user-uploads://glamour.jpg` | `src/assets/divani/glamour.jpg` | GLAMOUR |
+| `user-uploads://gaudi_def_2.jpg` | `src/assets/divani/gaudi.jpg` | GAUDI |
+| `user-uploads://princeton.jpg` | `src/assets/divani/princeton.jpg` | PRINCETON |
+| `user-uploads://Lumia_0002.jpg` | `src/assets/divani/lumia.jpg` | LUMIA |
+| `user-uploads://Jolie_def.jpg` | `src/assets/divani/jolie.jpg` | JOLIE |
+| `user-uploads://Venere_bozza_1_1.jpg` | `src/assets/divani/venere.jpg` | VENERE |
+| `user-uploads://VITTORIA_10.jpg` | `src/assets/divani/victoria.jpg` | VICTORIA |
+| `user-uploads://DIAGO_copia.jpg` | `src/assets/divani/diago-new.jpg` | DIAGO |
 
-#### 1. Rimuovere il form HTML esistente (righe 104-183)
+---
 
-Il form attuale con campi Nome, Telefono, Email, Showroom, Data e Note verrà rimosso completamente.
+### Modifiche al File ProductCatalog.tsx
 
-#### 2. Inserire l'iframe LeadConnector
-
-Al posto del form, inseriremo:
+#### 1. Aggiungere nuovi import (dopo riga 13)
 
 ```tsx
-<iframe
-  src="https://api.leadconnectorhq.com/widget/form/ltshID1edv7EC9ElGsEq"
-  style={{ width: '100%', height: '478px', border: 'none', borderRadius: '4px' }}
-  id="inline-ltshID1edv7EC9ElGsEq"
-  data-layout='{"id":"INLINE"}'
-  data-trigger-type="alwaysShow"
-  data-trigger-value=""
-  data-activation-type="alwaysActivated"
-  data-activation-value=""
-  data-deactivation-type="neverDeactivate"
-  data-deactivation-value=""
-  data-form-name="Modulo Contatto Store"
-  data-height="478"
-  data-layout-iframe-id="inline-ltshID1edv7EC9ElGsEq"
-  data-form-id="ltshID1edv7EC9ElGsEq"
-  title="Modulo Contatto Store"
-/>
+import glamourImg from "@/assets/divani/glamour.jpg";
+import gaudiImg from "@/assets/divani/gaudi.jpg";
+import princetonImg from "@/assets/divani/princeton.jpg";
+import lumiaImg from "@/assets/divani/lumia.jpg";
+import jolieImg from "@/assets/divani/jolie.jpg";
+import venereImg from "@/assets/divani/venere.jpg";
+import victoriaImg from "@/assets/divani/victoria.jpg";
+import diagoNewImg from "@/assets/divani/diago-new.jpg";
 ```
 
-#### 3. Aggiungere lo script LeadConnector
+#### 2. Aggiornare le immagini dei prodotti
 
-Utilizzeremo un `useEffect` per caricare dinamicamente lo script `form_embed.js`:
-
-```tsx
-useEffect(() => {
-  const script = document.createElement('script');
-  script.src = 'https://link.msgsndr.com/js/form_embed.js';
-  script.async = true;
-  document.body.appendChild(script);
-  
-  return () => {
-    document.body.removeChild(script);
-  };
-}, []);
-```
-
-#### 4. Semplificare il componente
-
-- Rimuovere gli import non più necessari: `useState`, `Button`, `Input`, `Textarea`, `Label`, `RadioGroup`, `RadioGroupItem`
-- Rimuovere lo state `showroomChoice`
-- Mantenere il wrapper con stili coerenti con il design attuale
+| Modello | Da (placeholder) | A (foto reale) |
+|---------|------------------|----------------|
+| VENERE | `infinityImg` | `venereImg` |
+| JOLIE | `loganImg` | `jolieImg` |
+| LUMIA | `legendImg` | `lumiaImg` |
+| PRINCETON | `dylanImg` | `princetonImg` |
+| GAUDI | `diagoImg` | `gaudiImg` |
+| GLAMOUR | `harvardImg` | `glamourImg` |
+| VICTORIA | placeholder | `victoriaImg` |
+| DIAGO | `diagoImg` (originale) | `diagoNewImg` (nuova foto migliore) |
 
 ---
 
-### Struttura Finale
+### Risultato Finale
 
-```text
-┌─────────────────────────────────────────────────────────────────┐
-│                        SEZIONE CTA                               │
-├────────────────────────────┬────────────────────────────────────┤
-│  COLONNA SINISTRA          │  COLONNA DESTRA                    │
-│                            │                                     │
-│  ✓ Ricevi conferma...      │  ┌───────────────────────────────┐ │
-│  ✓ Un consulente...        │  │                               │ │
-│  ✓ Quando arrivi...        │  │    IFRAME LEADCONNECTOR       │ │
-│  ✓ Consulenza...           │  │    (478px altezza)            │ │
-│  ✓ Preventivo...           │  │                               │ │
-│                            │  │    Form con campi reali       │ │
-│  📍 MEDA  |  📍 ARCORE     │  │    gestiti dal tuo CRM        │ │
-│  🕐 Lun-Sab 9:00-19:00     │  │                               │ │
-│                            │  └───────────────────────────────┘ │
-├────────────────────────────┴────────────────────────────────────┤
-│              📞 Chiama    💬 WhatsApp                           │
-└─────────────────────────────────────────────────────────────────┘
-```
+8 divani nel catalogo mostreranno foto professionali reali invece dei placeholder, migliorando significativamente la presentazione del catalogo.
 
 ---
 
-### Vantaggi
+### Dettagli Tecnici
 
-| Prima | Dopo |
-|-------|------|
-| Form solo visivo | Form funzionante collegato al CRM |
-| Nessuna raccolta dati | Lead salvati in LeadConnector |
-| Submit finto | Automazioni email/SMS attive |
-
----
-
-### File da Modificare
-
-| File | Azione |
-|------|--------|
-| `src/components/bemade/CTAFormSection.tsx` | Sostituire form con iframe + script |
+- Le immagini vengono salvate in `src/assets/divani/` per coerenza con le foto esistenti
+- Gli import usano alias `@/assets/` per compatibilita con Vite
+- Ogni prodotto avrà la stessa foto sia come `image` principale che nella `gallery` (3 volte)
