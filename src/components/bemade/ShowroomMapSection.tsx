@@ -125,14 +125,9 @@ const ShowroomMapSection = () => {
               </a>
 
               {/* Hours */}
-              <div className="flex flex-col gap-1 mb-4 md:mb-6">
-                <div className="flex items-center gap-3 text-cream/60 text-xs md:text-sm">
-                  <Clock className="w-5 h-5 flex-shrink-0" />
-                  <span>Lun - Sab: 10:00 - 19:00</span>
-                </div>
-                <div className="flex items-center gap-3 text-cream/50 text-xs ml-8">
-                  <span>Domenica su appuntamento</span>
-                </div>
+              <div className="flex items-center gap-3 text-cream/60 text-xs md:text-sm mb-4 md:mb-6">
+                <Clock className="w-5 h-5 flex-shrink-0" />
+                <span>Lun - Dom: 10:00 - 19:00</span>
               </div>
 
               {/* CTA */}
