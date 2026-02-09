@@ -1,119 +1,41 @@
 
 
-## Piano: Pagina Grazie + Aggiornamento Orari
+## Piano: Aggiornamento Footer e Garanzie
 
 ### Riepilogo
 
-Creeremo una nuova pagina di ringraziamento `/grazie-store` e aggiorneremo gli orari e gli indirizzi nelle 3 sezioni modulo contatti esistenti.
+Due modifiche semplici:
+1. Aggiornare gli orari nel footer
+2. Cambiare la garanzia "a Vita" in "Garanzia Assistenza"
 
 ---
 
-### 1. Nuova Pagina: `/grazie-store`
+### 1. Aggiornamento BeMadeFooter.tsx
 
-Creeremo `src/pages/GrazieStore.tsx` con:
+**Riga 91** - Cambiare orari:
 
-**Struttura della pagina:**
-- Header BeMade (coerente con il resto del sito)
-- Sezione principale di ringraziamento con:
-  - Messaggio di ringraziamento chiaro
-  - Conferma che un consulente li contatterà nelle prossime ore
-- CTA "Vienici a trovare in Negozio" con:
-  - Indirizzi completi dei 2 showroom
-  - Mappa Google integrata
-  - Orari: **Lun-Dom 10:00-19:00** (tutti i giorni incluso sabato e domenica)
-- Footer BeMade
-
-**Contenuto previsto:**
-```text
-Grazie per la tua richiesta!
-Un nostro consulente ti contatterà nelle prossime ore.
+| Prima | Dopo |
+|-------|------|
+| `Lun - Sab: 9:00 - 19:00` | `Lun - Dom: 10:00 - 19:00` |
 
 ---
 
-Vienici a Trovare in Negozio
+### 2. Aggiornamento GuaranteesSection.tsx
 
-MEDA
-Via Marco Polo, 37 - 20821 Meda (MB)
+**Righe 9-12** - Modificare la prima garanzia:
 
-ARCORE
-Via Felice Matteucci, 50 - 20862 Arcore (MB)
-
-Siamo aperti tutti i giorni: Lun-Dom 10:00-19:00
-```
-
----
-
-### 2. Aggiornamento CTAFormSection.tsx (Divani)
-
-Nella sezione "I Nostri Showroom":
-- Aggiungere gli indirizzi sotto i nomi degli showroom
-- Cambiare orario da `Lun-Sab 9:00-19:00` a `Lun-Dom 10:00-19:00`
-
-**Prima:**
-```text
-MEDA - Il cuore del design brianzolo
-ARCORE - Showroom ampliato
-Lun-Sab 9:00-19:00
-```
-
-**Dopo:**
-```text
-MEDA - Via Marco Polo, 37
-ARCORE - Via Felice Matteucci, 50
-Lun-Dom 10:00-19:00
-```
+| Campo | Prima | Dopo |
+|-------|-------|------|
+| `title` | Garanzia a Vita | Garanzia Assistenza |
+| `description` | I nostri divani sono garantiti a vita. Non 2 anni. Non 5. Non 20. A VITA. Se succede qualcosa, interveniamo noi. Sempre. Gratuitamente. | Se trovi difetti, interveniamo subito per sostituire il tuo divano. |
+| `highlight` | A VITA | ASSISTENZA |
 
 ---
 
-### 3. Aggiornamento LettiCTAFormSection.tsx (Letti)
+### File da Modificare
 
-Stesse modifiche della sezione divani:
-- Aggiungere indirizzi
-- Orario: `Lun-Dom 10:00-19:00`
-
----
-
-### 4. Aggiornamento ShowroomMapSection.tsx
-
-Cambiare gli orari nelle card degli showroom:
-- Da: `Lun - Sab: 10:00 - 19:00` + `Domenica su appuntamento`
-- A: `Lun - Dom: 10:00 - 19:00` (rimuovere nota domenica)
-
----
-
-### 5. Routing (App.tsx)
-
-Aggiungere la nuova route:
-```tsx
-<Route path="/grazie-store" element={<GrazieStore />} />
-```
-
----
-
-### File da Modificare/Creare
-
-| File | Azione |
-|------|--------|
-| `src/pages/GrazieStore.tsx` | NUOVO - Pagina di ringraziamento |
-| `src/App.tsx` | Aggiungere route `/grazie-store` |
-| `src/components/bemade/CTAFormSection.tsx` | Aggiornare indirizzi e orari |
-| `src/components/letti/LettiCTAFormSection.tsx` | Aggiornare indirizzi e orari |
-| `src/components/bemade/ShowroomMapSection.tsx` | Aggiornare orari |
-
----
-
-### Dettagli Tecnici
-
-**Pagina GrazieStore:**
-- Utilizza componenti esistenti (Header, Footer, LuminescentBackground)
-- Mappa Google embed identica a ShowroomMapSection
-- Design coerente con il brand (colori, font, stile)
-- SEO: meta noindex per evitare indicizzazione pagina di conferma
-
-**Orari aggiornati (ovunque):**
-- `Lun-Dom 10:00-19:00`
-
-**Indirizzi da mostrare:**
-- MEDA: Via Marco Polo, 37 - 20821 Meda (MB)
-- ARCORE: Via Felice Matteucci, 50 - 20862 Arcore (MB)
+| File | Modifica |
+|------|----------|
+| `src/components/bemade/BeMadeFooter.tsx` | Orari da `Lun - Sab: 9:00 - 19:00` a `Lun - Dom: 10:00 - 19:00` |
+| `src/components/bemade/GuaranteesSection.tsx` | Garanzia "a Vita" → "Assistenza" con nuovo testo |
 
