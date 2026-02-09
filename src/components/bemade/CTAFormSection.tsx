@@ -81,11 +81,11 @@ const CTAFormSection = () => {
               <div className="grid grid-cols-2 gap-3 md:gap-4">
                 <div className="bg-card/50 border border-border rounded-lg p-3 md:p-4">
                   <p className="text-cream font-medium text-sm md:text-base">MEDA</p>
-                  <p className="text-cream/60 text-xs md:text-sm">Il cuore del design brianzolo</p>
+                  <p className="text-cream/60 text-xs md:text-sm">Via Marco Polo, 37</p>
                 </div>
                 <div className="bg-card/50 border border-border rounded-lg p-3 md:p-4">
                   <p className="text-cream font-medium text-sm md:text-base">ARCORE</p>
-                  <p className="text-cream/60 text-xs md:text-sm">Showroom ampliato</p>
+                  <p className="text-cream/60 text-xs md:text-sm">Via Felice Matteucci, 50</p>
                 </div>
               </div>
             </div>
@@ -93,7 +93,7 @@ const CTAFormSection = () => {
             {/* Operating hours */}
             <div className="mt-4 md:mt-6 flex items-center gap-2 text-cream/60 text-sm">
               <Clock className="w-4 h-4" />
-              <span>Lun-Sab 9:00-19:00</span>
+              <span>Lun-Dom 10:00-19:00</span>
             </div>
           </div>
 
