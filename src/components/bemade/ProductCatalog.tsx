@@ -11,6 +11,14 @@ import legendImg from "@/assets/divani/legend.jpg";
 import dylanImg from "@/assets/divani/dylan.jpg";
 import diagoImg from "@/assets/divani/diago.jpg";
 import harvardImg from "@/assets/divani/harvard.png";
+import glamourImg from "@/assets/divani/glamour.jpg";
+import gaudiImg from "@/assets/divani/gaudi.jpg";
+import princetonImg from "@/assets/divani/princeton.jpg";
+import lumiaImg from "@/assets/divani/lumia.jpg";
+import jolieImg from "@/assets/divani/jolie.jpg";
+import venereImg from "@/assets/divani/venere.jpg";
+import victoriaImg from "@/assets/divani/victoria.jpg";
+import diagoNewImg from "@/assets/divani/diago-new.jpg";
 
 interface Product {
   name: string;
@@ -130,8 +138,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "DIAGO",
-      image: diagoImg,
-      gallery: [diagoImg, diagoImg, diagoImg],
+      image: diagoNewImg,
+      gallery: [diagoNewImg, diagoNewImg, diagoNewImg],
       tagline: "Pelle Pieno Fiore Color Cognac",
       forWho: "Ama il lusso autentico e le forme organiche avvolgenti",
       icon: Sofa,
@@ -174,8 +182,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "VENERE",
-      image: infinityImg,
-      gallery: [infinityImg, infinityImg, infinityImg],
+      image: venereImg,
+      gallery: [venereImg, venereImg, venereImg],
       tagline: "Eleganza Delicata e Contemporanea",
       forWho: "Apprezza il design pulito con colori attuali e linee essenziali",
       icon: Heart,
@@ -196,8 +204,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "JOLIE",
-      image: loganImg,
-      gallery: [loganImg, loganImg, loganImg],
+      image: jolieImg,
+      gallery: [jolieImg, jolieImg, jolieImg],
       tagline: "Componibilità dalle Mille Anime",
       forWho: "Cerca versatilità assoluta tra configurazione lineare e angolare",
       icon: Settings2,
@@ -218,8 +226,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "LUMIA",
-      image: legendImg,
-      gallery: [legendImg, legendImg, legendImg],
+      image: lumiaImg,
+      gallery: [lumiaImg, lumiaImg, lumiaImg],
       tagline: "Design Unico e Comfort Senza Pari",
       forWho: "Desidera personalizzazione totale con design distintivo",
       icon: Sparkles,
@@ -240,8 +248,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "PRINCETON",
-      image: dylanImg,
-      gallery: [dylanImg, dylanImg, dylanImg],
+      image: princetonImg,
+      gallery: [princetonImg, princetonImg, princetonImg],
       tagline: "Lusso Discreto nei Dettagli",
       forWho: "Apprezza il lusso raffinato e minimalista",
       icon: Heart,
@@ -262,8 +270,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "GAUDÌ",
-      image: diagoImg,
-      gallery: [diagoImg, diagoImg, diagoImg],
+      image: gaudiImg,
+      gallery: [gaudiImg, gaudiImg, gaudiImg],
       tagline: "Tradizione Incontra Design Contemporaneo",
       forWho: "Ama l'artigianalità brianzola con tocco contemporaneo",
       icon: Sofa,
@@ -284,8 +292,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "GLAMOUR",
-      image: harvardImg,
-      gallery: [harvardImg, harvardImg, harvardImg],
+      image: glamourImg,
+      gallery: [glamourImg, glamourImg, glamourImg],
       tagline: "Eleganza con Sistema Relax Integrato",
       forWho: "Vuole eleganza sofisticata con poggiatesta e sedute estraibili",
       icon: Armchair,
@@ -372,8 +380,8 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
     },
     {
       name: "VICTORIA",
-      image: dylanImg,
-      gallery: [dylanImg, dylanImg, dylanImg],
+      image: victoriaImg,
+      gallery: [victoriaImg, victoriaImg, victoriaImg],
       tagline: "Schienale Avvolgente con Cuscini",
       forWho: "Desidera comfort ergonomico con schienale avvolgente",
       icon: Heart,
