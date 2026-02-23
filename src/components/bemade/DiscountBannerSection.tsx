@@ -49,7 +49,7 @@ const DiscountBannerSection = ({ onOpenContact }: DiscountBannerSectionProps) =>
   ];
 
   const benefits = [
-    { icon: Truck, text: "Consegna e montaggio inclusi" },
+    { icon: Truck, text: "Consegna e montaggio inclusi*" },
     { icon: Shield, text: "Garanzia 10 anni" },
     { icon: CreditCard, text: "Pagamento personalizzato" },
     { icon: Droplets, text: "Tessuti antimacchia inclusi" },
@@ -181,6 +181,9 @@ const DiscountBannerSection = ({ onOpenContact }: DiscountBannerSectionProps) =>
               </div>
             ))}
           </div>
+          <p className="text-xs text-cream/40 mt-4">
+            * Montaggio gratuito fino al 1° piano. Supplemento a partire dal 2° piano.
+          </p>
         </div>
       </div>
     </section>

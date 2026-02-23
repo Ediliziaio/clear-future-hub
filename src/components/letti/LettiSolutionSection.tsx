@@ -160,6 +160,11 @@ const LettiSolutionSection = () => {
                     </li>
                   ))}
                 </ul>
+                {usp.icon === Truck && (
+                  <p className="text-xs text-cream/40 mt-3">
+                    * Montaggio gratuito fino al 1° piano. Supplemento a partire dal 2° piano.
+                  </p>
+                )}
               </div>
             ))}
           </div>
