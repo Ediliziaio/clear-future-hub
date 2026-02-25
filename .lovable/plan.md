@@ -1,67 +1,63 @@
 
 
-## Analisi: Caricamento Lento della Prima Sezione
+## Piano: Popup di Uscita con Blocca Prezzo e Modulo Contatti
 
-### Problemi Identificati
+### Cosa Fare
 
-Ho analizzato il codice e identificato diverse cause di lentezza nel caricamento iniziale:
+Creare un nuovo componente `ExitIntentPopup` che appare quando l'utente muove il mouse verso l'alto della pagina (exit intent). Il popup conterra:
+- Una frase persuasiva sul "blocca prezzo" (es. "Stai per perdere il prezzo bloccato!")
+- Il modulo contatti LeadConnector (stesso iframe usato nella CTAFormSection)
+- Pulsante di chiusura
+- Logica per mostrarlo una sola volta per sessione
 
-#### 1. LuminescentBackground troppo pesante
-Il componente `LuminescentBackground.tsx` renderizza **oltre 20 elementi animati** in modo permanente (orbs, particles, stars, mist layers, line sweeps) con blur pesanti (`blur-[120px]`, `blur-[150px]`, `blur-[100px]`). I filtri CSS `blur` su elementi grandi sono estremamente costosi per la GPU, specialmente su dispositivi mobile o PC meno potenti.
+### Nuovo File
 
-#### 2. YouTube thumbnail caricata da dominio esterno
-L'hero carica `https://img.youtube.com/vi/-AmLHlk-Pq4/maxresdefault.jpg` — un'immagine esterna che richiede DNS lookup + download, rallentando il rendering above-the-fold.
+**`src/components/bemade/ExitIntentPopup.tsx`**
 
-#### 3. Script di terze parti bloccanti
-In `index.html` ci sono 4 script esterni che competono per la banda:
-- Google Tag Manager (via stp.bemade.shop)
-- Meta Pixel (connect.facebook.net)
-- Cookiebot (consent.cookiebot.com)
-- GoHighLevel tracking (link.msgsndr.com)
+Componente con:
+- **Rilevamento exit intent**: evento `mouseleave` sul `document.documentElement` quando il mouse esce dalla parte superiore della pagina (`e.clientY <= 0`)
+- **Stato sessione**: usa `sessionStorage` per non mostrarlo piu di una volta per sessione
+- **UI**: Dialog/overlay full-screen con sfondo scuro, card centrale contenente:
+  - Titolo: "Aspetta! Il Prezzo Bloccato Sta Per Scadere"
+  - Sottotitolo: "Prenota ora la tua visita gratuita e blocca lo sconto del 50% prima che scada"
+  - Iframe LeadConnector (stesso form `ltshID1edv7EC9ElGsEq`)
+  - Pulsante X per chiudere
+- **Stile**: coerente col design esistente (bg-card, border-border, text-cream, accenti primary)
 
-#### 4. Animazioni CSS con delay
-Ogni elemento nell'hero ha `transition-all duration-700` con delay crescenti (100ms, 200ms, 300ms, 400ms, 500ms). L'ultimo elemento appare solo dopo ~1.2 secondi.
+### Modifica Esistente
 
----
-
-### Piano di Ottimizzazione
-
-#### 1. Semplificare drasticamente LuminescentBackground (impatto maggiore)
-Ridurre da 20+ elementi animati a 3-4 orbs principali. Rimuovere completamente particles, stars, line-sweeps e mist layers. Ridurre i valori di blur.
-
-**File**: `src/components/bemade/LuminescentBackground.tsx`
-
-#### 2. Hero: mostrare contenuto immediatamente
-Per il primo componente visibile (BeMadeHero), il contenuto dovrebbe apparire subito senza aspettare IntersectionObserver. Impostare `isInView` inizialmente a `true` per l'hero, o rendere gli elementi visibili di default e usare le animazioni solo per sezioni sotto la fold.
-
-**File**: `src/components/bemade/BeMadeHero.tsx`
-
-#### 3. Lazy-load della thumbnail YouTube
-Aggiungere `loading="lazy"` all'immagine thumbnail e usare una risoluzione inferiore (`hqdefault.jpg` invece di `maxresdefault.jpg`).
-
-**File**: `src/components/bemade/BeMadeHero.tsx`
-
-#### 4. Ridurre i delay delle animazioni nell'hero
-Comprimere i delay da 0-500ms a 0-200ms per rendere tutto visibile piu rapidamente.
-
-**File**: `src/components/bemade/BeMadeHero.tsx`
-
----
+**`src/pages/Index.tsx`**
+- Importare e aggiungere `<ExitIntentPopup />` dentro il div principale
 
 ### Dettaglio Tecnico
 
-#### LuminescentBackground — Da 20+ elementi a 4:
-Mantenere solo 2 orbs grandi (bordeaux e teal) e l'overlay gradient. Rimuovere particles, stars, mist, line-sweeps. Ridurre blur da 120-150px a 80-100px.
+```text
+┌─────────────────────────────────┐
+│  X                              │
+│                                 │
+│  ⏰ Aspetta! Il Prezzo          │
+│  Bloccato Sta Per Scadere       │
+│                                 │
+│  Prenota ora e blocca lo        │
+│  sconto del 50%                 │
+│                                 │
+│  ┌───────────────────────────┐  │
+│  │  [LeadConnector Form]     │  │
+│  │  iframe                   │  │
+│  └───────────────────────────┘  │
+│                                 │
+└─────────────────────────────────┘
+```
 
-#### BeMadeHero — Visibilita immediata:
-Cambiare lo stato iniziale di `useInView` per l'hero passando un'opzione che parte gia visibile, oppure hardcodare `isInView = true` per il primo render e lasciare le animazioni solo come transizioni CSS.
+- Exit intent detection: `mouseleave` su `documentElement` con check `clientY <= 0`
+- Mostra solo 1 volta per sessione via `sessionStorage.setItem('exitPopupShown', 'true')`
+- Non mostrare nei primi 5 secondi di navigazione (evitare falsi positivi)
+- Su mobile il popup non viene attivato (exit intent non funziona su touch)
 
----
+### File da Modificare/Creare
 
-### File da Modificare
-
-| File | Modifica |
-|------|----------|
-| `src/components/bemade/LuminescentBackground.tsx` | Ridurre a 3-4 orbs, rimuovere particles/stars/mist/lines |
-| `src/components/bemade/BeMadeHero.tsx` | Contenuto visibile subito, thumbnail piu leggera, delay ridotti |
+| File | Azione |
+|------|--------|
+| `src/components/bemade/ExitIntentPopup.tsx` | Creare nuovo componente |
+| `src/pages/Index.tsx` | Aggiungere `<ExitIntentPopup />` |
 
