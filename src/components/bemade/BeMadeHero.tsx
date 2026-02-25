@@ -8,7 +8,8 @@ interface BeMadeHeroProps {
 }
 
 const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
-  const { ref, isInView } = useInView({ threshold: 0.1 });
+  const { ref } = useInView({ threshold: 0.1 });
+  const isInView = true; // Hero content visible immediately for performance
   const [isVideoPlaying, setIsVideoPlaying] = useState(false);
 
   const scrollToContent = () => {
@@ -65,7 +66,7 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
 
           {/* Pre-headline */}
           <p 
-            className={`text-secondary font-body text-xs md:text-base uppercase tracking-[0.2em] md:tracking-[0.3em] mb-4 md:mb-6 transition-all duration-700 delay-100 ${
+            className={`text-secondary font-body text-xs md:text-base uppercase tracking-[0.2em] md:tracking-[0.3em] mb-4 md:mb-6 transition-all duration-500 delay-75 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
@@ -74,7 +75,7 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
 
           {/* Main Headline */}
           <h1 
-            className={`font-heading text-3xl md:text-5xl lg:text-6xl xl:text-7xl text-cream leading-tight mb-4 md:mb-6 transition-all duration-700 delay-100 ${
+            className={`font-heading text-3xl md:text-5xl lg:text-6xl xl:text-7xl text-cream leading-tight mb-4 md:mb-6 transition-all duration-500 delay-75 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
@@ -85,7 +86,7 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
 
           {/* Sub-headline */}
           <p 
-            className={`text-base md:text-xl text-cream/80 mb-4 transition-all duration-700 delay-200 ${
+            className={`text-base md:text-xl text-cream/80 mb-4 transition-all duration-500 delay-100 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
@@ -94,7 +95,7 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
 
           {/* Hero Video */}
           <div 
-            className={`relative max-w-3xl mx-auto mb-6 md:mb-8 transition-all duration-700 delay-250 ${
+            className={`relative max-w-3xl mx-auto mb-6 md:mb-8 transition-all duration-500 delay-100 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
@@ -106,7 +107,8 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
                 >
                   {/* Video Thumbnail */}
                   <img 
-                    src={`https://img.youtube.com/vi/-AmLHlk-Pq4/maxresdefault.jpg`}
+                    src="https://img.youtube.com/vi/-AmLHlk-Pq4/hqdefault.jpg"
+                    loading="lazy"
                     alt="Video BeMade"
                     className="w-full h-full object-cover"
                   />
@@ -133,7 +135,7 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
 
           {/* Description */}
           <p 
-            className={`text-sm md:text-lg text-cream/60 max-w-2xl mx-auto mb-8 md:mb-10 transition-all duration-700 delay-300 ${
+            className={`text-sm md:text-lg text-cream/60 max-w-2xl mx-auto mb-8 md:mb-10 transition-all duration-500 delay-150 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
@@ -143,7 +145,7 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
 
           {/* CTA */}
           <div 
-            className={`flex flex-col gap-3 md:flex-row md:items-center md:justify-center md:gap-4 transition-all duration-700 delay-400 ${
+            className={`flex flex-col gap-3 md:flex-row md:items-center md:justify-center md:gap-4 transition-all duration-500 delay-150 ${
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
@@ -168,7 +170,7 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
         {/* Scroll indicator */}
         <button 
           onClick={scrollToContent}
-          className={`absolute bottom-6 md:bottom-10 left-1/2 -translate-x-1/2 text-cream/50 hover:text-cream transition-all duration-700 delay-500 min-w-[44px] min-h-[44px] flex items-center justify-center ${
+          className={`absolute bottom-6 md:bottom-10 left-1/2 -translate-x-1/2 text-cream/50 hover:text-cream transition-all duration-500 delay-200 min-w-[44px] min-h-[44px] flex items-center justify-center ${
             isInView ? "opacity-100" : "opacity-0"
           }`}
           aria-label="Scorri verso il basso"
