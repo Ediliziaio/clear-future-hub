@@ -1,49 +1,60 @@
 
 
-## Piano: Aggiungere nota asterisco sul montaggio
+## Analisi: Caricamento Lento della Prima Sezione
 
-### Cosa Fare
+### Problemi Identificati
 
-In tutte le sezioni dove appare "Consegna e montaggio inclusi", aggiungere un asterisco (*) con nota in piccolo che specifica: il montaggio e' gratuito fino al 1 piano, con supplemento dal 2 piano in su.
+Ho analizzato il codice e identificato diverse cause di lentezza nel caricamento iniziale:
 
----
+#### 1. LuminescentBackground troppo pesante
+Il componente `LuminescentBackground.tsx` renderizza **oltre 20 elementi animati** in modo permanente (orbs, particles, stars, mist layers, line sweeps) con blur pesanti (`blur-[120px]`, `blur-[150px]`, `blur-[100px]`). I filtri CSS `blur` su elementi grandi sono estremamente costosi per la GPU, specialmente su dispositivi mobile o PC meno potenti.
 
-### Modifiche
+#### 2. YouTube thumbnail caricata da dominio esterno
+L'hero carica `https://img.youtube.com/vi/-AmLHlk-Pq4/maxresdefault.jpg` — un'immagine esterna che richiede DNS lookup + download, rallentando il rendering above-the-fold.
 
-#### 1. `src/components/bemade/DiscountBannerSection.tsx`
+#### 3. Script di terze parti bloccanti
+In `index.html` ci sono 4 script esterni che competono per la banda:
+- Google Tag Manager (via stp.bemade.shop)
+- Meta Pixel (connect.facebook.net)
+- Cookiebot (consent.cookiebot.com)
+- GoHighLevel tracking (link.msgsndr.com)
 
-- Cambiare il testo del benefit da `"Consegna e montaggio inclusi"` a `"Consegna e montaggio inclusi*"`
-- Aggiungere sotto la griglia dei benefit una riga di testo piccolo:
-  `* Montaggio gratuito fino al 1° piano. Supplemento a partire dal 2° piano.`
-
-#### 2. `src/components/letti/LettiDiscountBanner.tsx`
-
-- Stessa modifica: aggiungere asterisco al testo e nota in piccolo sotto la griglia.
-
-#### 3. `src/components/bemade/SolutionSection.tsx`
-
-- Nel card "CONSEGNA E INSTALLAZIONE PREMIUM", aggiungere nella descrizione o come nota piccola sotto gli highlights:
-  `* Montaggio gratuito fino al 1° piano. Supplemento a partire dal 2° piano.`
-
-#### 4. `src/components/letti/LettiSolutionSection.tsx`
-
-- Stessa modifica per il card "CONSEGNA E MONTAGGIO PREMIUM".
+#### 4. Animazioni CSS con delay
+Ogni elemento nell'hero ha `transition-all duration-700` con delay crescenti (100ms, 200ms, 300ms, 400ms, 500ms). L'ultimo elemento appare solo dopo ~1.2 secondi.
 
 ---
 
-### Dettaglio Visivo
+### Piano di Ottimizzazione
 
-La nota apparira' come testo piccolo, semi-trasparente, sotto le sezioni interessate:
+#### 1. Semplificare drasticamente LuminescentBackground (impatto maggiore)
+Ridurre da 20+ elementi animati a 3-4 orbs principali. Rimuovere completamente particles, stars, line-sweeps e mist layers. Ridurre i valori di blur.
 
-```text
-Consegna e montaggio inclusi*
+**File**: `src/components/bemade/LuminescentBackground.tsx`
 
-[... contenuto sezione ...]
+#### 2. Hero: mostrare contenuto immediatamente
+Per il primo componente visibile (BeMadeHero), il contenuto dovrebbe apparire subito senza aspettare IntersectionObserver. Impostare `isInView` inizialmente a `true` per l'hero, o rendere gli elementi visibili di default e usare le animazioni solo per sezioni sotto la fold.
 
-* Montaggio gratuito fino al 1° piano. Supplemento a partire dal 2° piano.
-```
+**File**: `src/components/bemade/BeMadeHero.tsx`
 
-Stile: `text-xs text-cream/40` (nelle sezioni scure) o `text-xs text-muted-foreground` (nelle sezioni chiare).
+#### 3. Lazy-load della thumbnail YouTube
+Aggiungere `loading="lazy"` all'immagine thumbnail e usare una risoluzione inferiore (`hqdefault.jpg` invece di `maxresdefault.jpg`).
+
+**File**: `src/components/bemade/BeMadeHero.tsx`
+
+#### 4. Ridurre i delay delle animazioni nell'hero
+Comprimere i delay da 0-500ms a 0-200ms per rendere tutto visibile piu rapidamente.
+
+**File**: `src/components/bemade/BeMadeHero.tsx`
+
+---
+
+### Dettaglio Tecnico
+
+#### LuminescentBackground — Da 20+ elementi a 4:
+Mantenere solo 2 orbs grandi (bordeaux e teal) e l'overlay gradient. Rimuovere particles, stars, mist, line-sweeps. Ridurre blur da 120-150px a 80-100px.
+
+#### BeMadeHero — Visibilita immediata:
+Cambiare lo stato iniziale di `useInView` per l'hero passando un'opzione che parte gia visibile, oppure hardcodare `isInView = true` per il primo render e lasciare le animazioni solo come transizioni CSS.
 
 ---
 
@@ -51,8 +62,6 @@ Stile: `text-xs text-cream/40` (nelle sezioni scure) o `text-xs text-muted-foreg
 
 | File | Modifica |
 |------|----------|
-| `src/components/bemade/DiscountBannerSection.tsx` | Asterisco + nota piccola |
-| `src/components/letti/LettiDiscountBanner.tsx` | Asterisco + nota piccola |
-| `src/components/bemade/SolutionSection.tsx` | Nota piccola nel card consegna |
-| `src/components/letti/LettiSolutionSection.tsx` | Nota piccola nel card consegna |
+| `src/components/bemade/LuminescentBackground.tsx` | Ridurre a 3-4 orbs, rimuovere particles/stars/mist/lines |
+| `src/components/bemade/BeMadeHero.tsx` | Contenuto visibile subito, thumbnail piu leggera, delay ridotti |
 
