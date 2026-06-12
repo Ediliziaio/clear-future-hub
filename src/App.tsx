@@ -8,6 +8,9 @@ import Index from "./pages/Index";
 import StoreGoogle from "./pages/StoreGoogle";
 import LettiMaterassi from "./pages/LettiMaterassi";
 import GrazieStore from "./pages/GrazieStore";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import CookiePolicy from "./pages/CookiePolicy";
+import Condizioni from "./pages/Condizioni";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -24,6 +27,9 @@ const App = () => (
             <Route path="/store-google" element={<StoreGoogle />} />
             <Route path="/letti-materassi" element={<LettiMaterassi />} />
             <Route path="/grazie-store" element={<GrazieStore />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/cookie-policy" element={<CookiePolicy />} />
+            <Route path="/condizioni" element={<Condizioni />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>
