@@ -1,63 +1,59 @@
-
-
-## Piano: Popup di Uscita con Blocca Prezzo e Modulo Contatti
+## Piano: Pagine Legali (Privacy, Cookie, Condizioni)
 
 ### Cosa Fare
 
-Creare un nuovo componente `ExitIntentPopup` che appare quando l'utente muove il mouse verso l'alto della pagina (exit intent). Il popup conterra:
-- Una frase persuasiva sul "blocca prezzo" (es. "Stai per perdere il prezzo bloccato!")
-- Il modulo contatti LeadConnector (stesso iframe usato nella CTAFormSection)
-- Pulsante di chiusura
-- Logica per mostrarlo una sola volta per sessione
+Creare 3 pagine legali raggiungibili dal footer (`/privacy-policy`, `/cookie-policy`, `/condizioni`) usando il contenuto fornito dall'utente, migliorato e formattato in modo leggibile, con il design system esistente (bg-background, text-cream, primary bordeaux).
 
-### Nuovo File
+### Dati del Titolare
 
-**`src/components/bemade/ExitIntentPopup.tsx`**
+- **Ragione sociale**: BeMade S.r.l.
+- **P.IVA**: 12261400969
+- **Sede legale**: Via Marco Polo 37, 20821 Meda (MB)
+- **Email**: info@bemade.it
+- **Telefono**: +39 0362 1583295
+- **Data aggiornamento**: 12 giugno 2026
 
-Componente con:
-- **Rilevamento exit intent**: evento `mouseleave` sul `document.documentElement` quando il mouse esce dalla parte superiore della pagina (`e.clientY <= 0`)
-- **Stato sessione**: usa `sessionStorage` per non mostrarlo piu di una volta per sessione
-- **UI**: Dialog/overlay full-screen con sfondo scuro, card centrale contenente:
-  - Titolo: "Aspetta! Il Prezzo Bloccato Sta Per Scadere"
-  - Sottotitolo: "Prenota ora la tua visita gratuita e blocca lo sconto del 50% prima che scada"
-  - Iframe LeadConnector (stesso form `ltshID1edv7EC9ElGsEq`)
-  - Pulsante X per chiudere
-- **Stile**: coerente col design esistente (bg-card, border-border, text-cream, accenti primary)
+### Nuovi File
 
-### Modifica Esistente
+**1. `src/components/legal/LegalLayout.tsx`** — layout condiviso con header (logo BeMade + back link), container `prose` con tipografia leggibile e footer riusato.
 
-**`src/pages/Index.tsx`**
-- Importare e aggiungere `<ExitIntentPopup />` dentro il div principale
+**2. `src/pages/PrivacyPolicy.tsx`** — Contenuto fornito riorganizzato in sezioni numerate con `<h2>`/`<h3>`, paragrafi e liste puntate. Include tutte le sezioni: Titolare, Tipologia dati, Finalità (A-D), Call center, Profilazione, Modalità, Comunicazione, Trasferimento extra UE, Conservazione, Diritti, Reclamo, Consenso, Checkbox consigliate. Migliorie editoriali: frasi più scorrevoli, terminologia uniforme, rimozione ripetizioni, struttura più chiara.
 
-### Dettaglio Tecnico
+**3. `src/pages/CookiePolicy.tsx`** — Cookie policy coerente: cookie tecnici (necessari), analitici (GTM/GA4), marketing (Meta Pixel, Google Ads), gestione consenso via Cookiebot (già presente in index.html con CBID `4cea84bc-...`), istruzioni per modificare le preferenze (link `javascript:Cookiebot.renew()`), elenco fornitori terzi (Google, Meta, Microsoft), durate indicative, riferimenti normativi (GDPR + Direttiva ePrivacy + Provv. Garante 10/06/2021).
 
-```text
-┌─────────────────────────────────┐
-│  X                              │
-│                                 │
-│  ⏰ Aspetta! Il Prezzo          │
-│  Bloccato Sta Per Scadere       │
-│                                 │
-│  Prenota ora e blocca lo        │
-│  sconto del 50%                 │
-│                                 │
-│  ┌───────────────────────────┐  │
-│  │  [LeadConnector Form]     │  │
-│  │  iframe                   │  │
-│  └───────────────────────────┘  │
-│                                 │
-└─────────────────────────────────┘
+**4. `src/pages/Condizioni.tsx`** — Condizioni Generali di Vendita/Utilizzo essenziali coerenti col business BeMade: oggetto, prodotti su misura, preventivi e ordini, prezzi e pagamenti, consegna e montaggio (gratuiti fino al 1° piano, supplemento dai piani superiori — coerente con la nota già nel sito), diritto di recesso (esclusioni per beni su misura ex art. 59 Codice Consumo), garanzia legale di conformità (24 mesi), reclami, foro competente (Monza), modifiche.
+
+### Modifiche
+
+**`src/App.tsx`** — Aggiungere 3 nuove `<Route>`:
+```tsx
+<Route path="/privacy-policy" element={<PrivacyPolicy />} />
+<Route path="/cookie-policy" element={<CookiePolicy />} />
+<Route path="/condizioni" element={<Condizioni />} />
 ```
 
-- Exit intent detection: `mouseleave` su `documentElement` con check `clientY <= 0`
-- Mostra solo 1 volta per sessione via `sessionStorage.setItem('exitPopupShown', 'true')`
-- Non mostrare nei primi 5 secondi di navigazione (evitare falsi positivi)
-- Su mobile il popup non viene attivato (exit intent non funziona su touch)
+**`src/components/bemade/BeMadeFooter.tsx`** — Sostituire i tre `href="#"` con `<Link>` di react-router verso `/privacy-policy`, `/cookie-policy`, `/condizioni`. Aggiungere riga "BeMade S.r.l. — P.IVA 12261400969 — Sede legale: Via Marco Polo 37, 20821 Meda (MB)" nel bottom bar.
 
-### File da Modificare/Creare
+### Dettaglio UI
+
+- Sfondo `bg-background`, container `max-w-4xl mx-auto px-4 py-12 md:py-20`
+- Tipografia: `<h1>` grande gradient bordeaux, `<h2>` cream uppercase tracking, `<h3>` cream, body `text-cream/80 leading-relaxed`
+- Liste con bullet `text-primary`
+- Card riepilogo Titolare in alto con `bg-card border border-border rounded-lg p-6`
+- SEO via `<Helmet>`: title specifico per pagina + meta description + `noindex` opzionale? → indexabili, sono pagine legali standard
+- Link "← Torna alla home" in alto
+
+### Pubblicazione
+
+Dopo la build pubblicare il sito così le pagine vanno live (la metadata del sito è già rilevante: titolo e description corretti, OG presenti).
+
+### File
 
 | File | Azione |
 |------|--------|
-| `src/components/bemade/ExitIntentPopup.tsx` | Creare nuovo componente |
-| `src/pages/Index.tsx` | Aggiungere `<ExitIntentPopup />` |
-
+| `src/components/legal/LegalLayout.tsx` | Creare |
+| `src/pages/PrivacyPolicy.tsx` | Creare |
+| `src/pages/CookiePolicy.tsx` | Creare |
+| `src/pages/Condizioni.tsx` | Creare |
+| `src/App.tsx` | Aggiungere 3 route |
+| `src/components/bemade/BeMadeFooter.tsx` | Link reali + dati societari |

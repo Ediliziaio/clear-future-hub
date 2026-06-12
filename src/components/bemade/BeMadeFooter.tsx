@@ -1,4 +1,5 @@
 import { MapPin, Phone, Mail, Clock, MessageSquare } from "lucide-react";
+import { Link } from "react-router-dom";
 import bemadeLogo from "@/assets/bemade-logo.png";
 
 const BeMadeFooter = () => {
@@ -121,19 +122,20 @@ const BeMadeFooter = () => {
         {/* Bottom bar */}
         <div className="border-t border-border mt-6 md:mt-8 pt-6 md:pt-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-            <p className="text-xs text-cream/50 text-center md:text-left">
-              © {new Date().getFullYear()} BeMade Divani Artigianali. Tutti i diritti riservati.
-            </p>
+            <div className="text-xs text-cream/50 text-center md:text-left space-y-1">
+              <p>© {new Date().getFullYear()} BeMade S.r.l. — Tutti i diritti riservati.</p>
+              <p>P.IVA 12261400969 — Sede legale: Via Marco Polo 37, 20821 Meda (MB)</p>
+            </div>
             <div className="flex items-center gap-4 md:gap-6">
-              <a href="#" className="text-xs text-cream/50 hover:text-cream transition-colors min-h-[44px] flex items-center">
+              <Link to="/privacy-policy" className="text-xs text-cream/50 hover:text-cream transition-colors min-h-[44px] flex items-center">
                 Privacy Policy
-              </a>
-              <a href="#" className="text-xs text-cream/50 hover:text-cream transition-colors min-h-[44px] flex items-center">
+              </Link>
+              <Link to="/cookie-policy" className="text-xs text-cream/50 hover:text-cream transition-colors min-h-[44px] flex items-center">
                 Cookie Policy
-              </a>
-              <a href="#" className="text-xs text-cream/50 hover:text-cream transition-colors min-h-[44px] flex items-center">
+              </Link>
+              <Link to="/condizioni" className="text-xs text-cream/50 hover:text-cream transition-colors min-h-[44px] flex items-center">
                 Condizioni
-              </a>
+              </Link>
             </div>
           </div>
         </div>
