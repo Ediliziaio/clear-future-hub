@@ -1,8 +1,9 @@
 import { Helmet } from "react-helmet-async";
-import UrgencyBanner from "@/components/bemade/UrgencyBanner";
+import StoreGoogleUrgencyBanner from "@/components/bemade/StoreGoogleUrgencyBanner";
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeHero from "@/components/bemade/BeMadeHero";
-import DiscountBannerSection from "@/components/bemade/DiscountBannerSection";
+import StoreGoogleDiscountBanner from "@/components/bemade/StoreGoogleDiscountBanner";
+import StoreGoogleExitPopup from "@/components/bemade/StoreGoogleExitPopup";
 import IntroSection from "@/components/bemade/IntroSection";
 import ProblemSection from "@/components/bemade/ProblemSection";
 import FactorySection from "@/components/bemade/FactorySection";
@@ -32,7 +33,7 @@ const StoreGoogle = () => {
         <title>BeMade | Divani Artigianali Made in Brianza — Fabbrica Diretta</title>
         <meta 
           name="description" 
-          content="Divani artigianali su misura Made in Brianza. Direttamente dalla fabbrica, zero intermediari. +500 recensioni Google 4.8 stelle. Showroom a Meda e Arcore. Sconto 50% fino a fine mese." 
+          content="Divani artigianali Made in Brianza: sconti fino al 70% sui modelli in Pronta Consegna, validi solo fino a fine mese. Showroom a Meda e Arcore. +500 recensioni Google 4.8 stelle." 
         />
         <meta name="keywords" content="divani artigianali, divani su misura, divani Brianza, divani Meda, divani Arcore, divani Made in Italy, fabbrica divani, produttori divani" />
         <link rel="canonical" href="https://www.bemade.it/store-google" />
@@ -43,12 +44,12 @@ const StoreGoogle = () => {
 
       <div className="min-h-screen bg-background relative">
         <LuminescentBackground />
-        <UrgencyBanner />
+        <StoreGoogleUrgencyBanner />
         <BeMadeHeader onOpenContact={scrollToForm} />
         
         <main>
           <BeMadeHero onOpenContact={scrollToForm} />
-          <DiscountBannerSection onOpenContact={scrollToForm} />
+          <StoreGoogleDiscountBanner onOpenContact={scrollToForm} />
           <IntroSection />
           <ProblemSection />
           <FactorySection />
@@ -67,6 +68,7 @@ const StoreGoogle = () => {
         <BeMadeFooter />
         <FloatingCTA />
         <MobileScrollBar />
+        <StoreGoogleExitPopup />
       </div>
     </>
   );
