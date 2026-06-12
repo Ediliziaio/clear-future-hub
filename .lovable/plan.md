@@ -1,59 +1,45 @@
-## Piano: Pagine Legali (Privacy, Cookie, Condizioni)
+## Piano: Migliorare /store-google per più lead
 
-### Cosa Fare
+### Obiettivo
+Aumentare la conversione della landing `/store-google` con un'offerta più aggressiva e specifica: **"Sconti fino al -70% sui Pronta Consegna — valido fino a fine mese. Blocca ora il tuo Coupon Sconto"**.
 
-Creare 3 pagine legali raggiungibili dal footer (`/privacy-policy`, `/cookie-policy`, `/condizioni`) usando il contenuto fornito dall'utente, migliorato e formattato in modo leggibile, con il design system esistente (bg-background, text-cream, primary bordeaux).
+### Cosa cambia
 
-### Dati del Titolare
+1. **Nuovo componente** `src/components/bemade/StoreGoogleExitPopup.tsx`
+   - Stessa logica dell'`ExitIntentPopup` esistente (desktop-only, exit-intent `clientY<=0`, mostrato 1 volta per sessione via `sessionStorage`, ritardo 5s, iframe LeadConnector `ltshID1edv7EC9ElGsEq`).
+   - Copy aggiornato:
+     - Badge in alto: "Solo Pronta Consegna — Fino a Fine Mese"
+     - Headline: **"Sconti fino al -70% sui Pronta Consegna"**
+     - Sotto-headline: **"Blocca ora il Tuo Coupon Sconto"** + breve riga su consegna immediata + scadenza fine mese.
+   - Chiave sessionStorage separata: `storeGoogleExitPopupShown` (così non collide con quello della home).
 
-- **Ragione sociale**: BeMade S.r.l.
-- **P.IVA**: 12261400969
-- **Sede legale**: Via Marco Polo 37, 20821 Meda (MB)
-- **Email**: info@bemade.it
-- **Telefono**: +39 0362 1583295
-- **Data aggiornamento**: 12 giugno 2026
+2. **Aggiungere il popup a `src/pages/StoreGoogle.tsx`**
+   - Import e `<StoreGoogleExitPopup />` in fondo, prima della chiusura del div.
 
-### Nuovi File
+3. **Aggiornare urgency banner SOLO per /store-google**
+   - Creare `src/components/bemade/StoreGoogleUrgencyBanner.tsx` (copia di `UrgencyBanner` con copy "-70% sui Pronta Consegna scade tra X giorni!" mobile e versione estesa desktop).
+   - In `StoreGoogle.tsx` sostituire `UrgencyBanner` con il nuovo.
 
-**1. `src/components/legal/LegalLayout.tsx`** — layout condiviso con header (logo BeMade + back link), container `prose` con tipografia leggibile e footer riusato.
+4. **Aggiornare DiscountBannerSection SOLO per /store-google**
+   - Per non rompere la home, creare `src/components/bemade/StoreGoogleDiscountBanner.tsx` copia del `DiscountBannerSection` con:
+     - Headline: "PRONTA CONSEGNA" + "-70%"
+     - Sub-headline: "Solo su modelli selezionati disponibili in magazzino — Blocca ora il tuo Coupon Sconto prima che scada."
+     - CTA: "Blocca il Tuo Coupon -70%"
+   - Sostituire in `StoreGoogle.tsx`.
 
-**2. `src/pages/PrivacyPolicy.tsx`** — Contenuto fornito riorganizzato in sezioni numerate con `<h2>`/`<h3>`, paragrafi e liste puntate. Include tutte le sezioni: Titolare, Tipologia dati, Finalità (A-D), Call center, Profilazione, Modalità, Comunicazione, Trasferimento extra UE, Conservazione, Diritti, Reclamo, Consenso, Checkbox consigliate. Migliorie editoriali: frasi più scorrevoli, terminologia uniforme, rimozione ripetizioni, struttura più chiara.
+5. **Aggiornare meta description** in `StoreGoogle.tsx`:
+   - "...Sconti fino al 70% sui divani in Pronta Consegna, validi solo fino a fine mese. Showroom a Meda e Arcore."
 
-**3. `src/pages/CookiePolicy.tsx`** — Cookie policy coerente: cookie tecnici (necessari), analitici (GTM/GA4), marketing (Meta Pixel, Google Ads), gestione consenso via Cookiebot (già presente in index.html con CBID `4cea84bc-...`), istruzioni per modificare le preferenze (link `javascript:Cookiebot.renew()`), elenco fornitori terzi (Google, Meta, Microsoft), durate indicative, riferimenti normativi (GDPR + Direttiva ePrivacy + Provv. Garante 10/06/2021).
-
-**4. `src/pages/Condizioni.tsx`** — Condizioni Generali di Vendita/Utilizzo essenziali coerenti col business BeMade: oggetto, prodotti su misura, preventivi e ordini, prezzi e pagamenti, consegna e montaggio (gratuiti fino al 1° piano, supplemento dai piani superiori — coerente con la nota già nel sito), diritto di recesso (esclusioni per beni su misura ex art. 59 Codice Consumo), garanzia legale di conformità (24 mesi), reclami, foro competente (Monza), modifiche.
-
-### Modifiche
-
-**`src/App.tsx`** — Aggiungere 3 nuove `<Route>`:
-```tsx
-<Route path="/privacy-policy" element={<PrivacyPolicy />} />
-<Route path="/cookie-policy" element={<CookiePolicy />} />
-<Route path="/condizioni" element={<Condizioni />} />
-```
-
-**`src/components/bemade/BeMadeFooter.tsx`** — Sostituire i tre `href="#"` con `<Link>` di react-router verso `/privacy-policy`, `/cookie-policy`, `/condizioni`. Aggiungere riga "BeMade S.r.l. — P.IVA 12261400969 — Sede legale: Via Marco Polo 37, 20821 Meda (MB)" nel bottom bar.
-
-### Dettaglio UI
-
-- Sfondo `bg-background`, container `max-w-4xl mx-auto px-4 py-12 md:py-20`
-- Tipografia: `<h1>` grande gradient bordeaux, `<h2>` cream uppercase tracking, `<h3>` cream, body `text-cream/80 leading-relaxed`
-- Liste con bullet `text-primary`
-- Card riepilogo Titolare in alto con `bg-card border border-border rounded-lg p-6`
-- SEO via `<Helmet>`: title specifico per pagina + meta description + `noindex` opzionale? → indexabili, sono pagine legali standard
-- Link "← Torna alla home" in alto
-
-### Pubblicazione
-
-Dopo la build pubblicare il sito così le pagine vanno live (la metadata del sito è già rilevante: titolo e description corretti, OG presenti).
-
-### File
+### File coinvolti
 
 | File | Azione |
 |------|--------|
-| `src/components/legal/LegalLayout.tsx` | Creare |
-| `src/pages/PrivacyPolicy.tsx` | Creare |
-| `src/pages/CookiePolicy.tsx` | Creare |
-| `src/pages/Condizioni.tsx` | Creare |
-| `src/App.tsx` | Aggiungere 3 route |
-| `src/components/bemade/BeMadeFooter.tsx` | Link reali + dati societari |
+| `src/components/bemade/StoreGoogleExitPopup.tsx` | Creare |
+| `src/components/bemade/StoreGoogleUrgencyBanner.tsx` | Creare |
+| `src/components/bemade/StoreGoogleDiscountBanner.tsx` | Creare |
+| `src/pages/StoreGoogle.tsx` | Modificare (import + sostituzioni + meta) |
+
+### Note tecniche
+- Nessun prezzo mostrato (solo % sconto), in linea con le regole del progetto.
+- Popup desktop-only, nessun trigger su mobile (touch).
+- Nessuna modifica alla home `/` né a `/letti-materassi`.
