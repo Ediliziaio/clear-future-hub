@@ -128,7 +128,7 @@ const StoreGoogleDiscountBanner = ({ onOpenContact }: StoreGoogleDiscountBannerP
               className="bg-secondary hover:bg-teal-light text-background text-lg md:text-xl px-10 md:px-14 py-6 md:py-7 font-bold uppercase tracking-wide shadow-teal glow-teal transition-all hover:scale-105"
             >
               <Tag className="w-5 h-5 mr-2" />
-              Blocca il Tuo Coupon -70%
+              Blocca Ora l'Offerta -70%
             </Button>
           </div>
 

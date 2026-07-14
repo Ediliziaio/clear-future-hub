@@ -1,8 +1,9 @@
 import { Helmet } from "react-helmet-async";
-import UrgencyBanner from "@/components/bemade/UrgencyBanner";
+import StoreGoogleUrgencyBanner from "@/components/bemade/StoreGoogleUrgencyBanner";
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeHero from "@/components/bemade/BeMadeHero";
-import DiscountBannerSection from "@/components/bemade/DiscountBannerSection";
+import StoreGoogleDiscountBanner from "@/components/bemade/StoreGoogleDiscountBanner";
+import StoreGoogleExitPopup from "@/components/bemade/StoreGoogleExitPopup";
 import IntroSection from "@/components/bemade/IntroSection";
 import ProblemSection from "@/components/bemade/ProblemSection";
 import FactorySection from "@/components/bemade/FactorySection";
@@ -20,7 +21,7 @@ import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import FloatingCTA from "@/components/bemade/FloatingCTA";
 import LuminescentBackground from "@/components/bemade/LuminescentBackground";
 import MobileScrollBar from "@/components/bemade/MobileScrollBar";
-import ExitIntentPopup from "@/components/bemade/ExitIntentPopup";
+
 
 const DemandgenGoogle = () => {
   const scrollToForm = () => {
@@ -44,12 +45,12 @@ const DemandgenGoogle = () => {
 
       <div className="min-h-screen bg-background relative">
         <LuminescentBackground />
-        <UrgencyBanner />
+        <StoreGoogleUrgencyBanner />
         <BeMadeHeader onOpenContact={scrollToForm} />
 
         <main>
           <BeMadeHero onOpenContact={scrollToForm} />
-          <DiscountBannerSection onOpenContact={scrollToForm} />
+          <StoreGoogleDiscountBanner onOpenContact={scrollToForm} />
           <IntroSection />
           <ProblemSection />
           <FactorySection />
@@ -68,7 +69,7 @@ const DemandgenGoogle = () => {
         <BeMadeFooter />
         <FloatingCTA />
         <MobileScrollBar />
-        <ExitIntentPopup />
+        <StoreGoogleExitPopup />
       </div>
     </>
   );
