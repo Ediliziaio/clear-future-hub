@@ -1,8 +1,9 @@
 import { Helmet } from "react-helmet-async";
-import UrgencyBanner from "@/components/bemade/UrgencyBanner";
+import StoreGoogleUrgencyBanner from "@/components/bemade/StoreGoogleUrgencyBanner";
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeHero from "@/components/bemade/BeMadeHero";
-import DiscountBannerSection from "@/components/bemade/DiscountBannerSection";
+import StoreGoogleDiscountBanner from "@/components/bemade/StoreGoogleDiscountBanner";
+import StoreGoogleExitPopup from "@/components/bemade/StoreGoogleExitPopup";
 import IntroSection from "@/components/bemade/IntroSection";
 import ProblemSection from "@/components/bemade/ProblemSection";
 import FactorySection from "@/components/bemade/FactorySection";
