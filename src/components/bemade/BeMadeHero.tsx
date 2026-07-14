@@ -5,9 +5,12 @@ import { useState } from "react";
 
 interface BeMadeHeroProps {
   onOpenContact: () => void;
+  headline?: React.ReactNode;
+  subHeadline?: React.ReactNode;
+  ctaLabel?: string;
 }
 
-const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
+const BeMadeHero = ({ onOpenContact, headline, subHeadline, ctaLabel }: BeMadeHeroProps) => {
   const { ref } = useInView({ threshold: 0.1 });
   const isInView = true; // Hero content visible immediately for performance
   const [isVideoPlaying, setIsVideoPlaying] = useState(false);
@@ -79,9 +82,13 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            Il Divano Che i Tuoi Ospiti Non Smetteranno di{" "}
-            <span className="text-primary">Toccare, Ammirare</span> e...{" "}
-            <span className="italic">Invidiarti</span>
+            {headline ?? (
+              <>
+                Il Divano Che i Tuoi Ospiti Non Smetteranno di{" "}
+                <span className="text-primary">Toccare, Ammirare</span> e...{" "}
+                <span className="italic">Invidiarti</span>
+              </>
+            )}
           </h1>
 
           {/* Sub-headline */}
@@ -90,7 +97,7 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            (E Che Questo Mese Puoi Portarti a Casa con uno Sconto Fino al 50%)
+            {subHeadline ?? "(E Che Questo Mese Puoi Portarti a Casa con uno Sconto Fino al 50%)"}
           </p>
 
           {/* Hero Video */}
@@ -154,7 +161,7 @@ const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
               size="lg"
               className="w-full md:w-auto bg-primary hover:bg-bordeaux-light text-cream text-base md:text-lg px-8 md:px-10 py-6 glow-bordeaux min-h-[52px]"
             >
-              Prenota la Tua Visita Gratuita
+              {ctaLabel ?? "Prenota la Tua Visita Gratuita"}
             </Button>
             <Button 
               variant="outline"
