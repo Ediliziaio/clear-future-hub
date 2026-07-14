@@ -161,7 +161,7 @@ const BeMadeHero = ({ onOpenContact, headline, subHeadline, ctaLabel }: BeMadeHe
               size="lg"
               className="w-full md:w-auto bg-primary hover:bg-bordeaux-light text-cream text-base md:text-lg px-8 md:px-10 py-6 glow-bordeaux min-h-[52px]"
             >
-              Prenota la Tua Visita Gratuita
+              {ctaLabel ?? "Prenota la Tua Visita Gratuita"}
             </Button>
             <Button 
               variant="outline"
