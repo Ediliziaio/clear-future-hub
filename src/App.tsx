@@ -26,7 +26,6 @@ const App = () => (
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/store-google" element={<StoreGoogle />} />
-            <Route path="/demandgen-Google" element={<DemandgenGoogle />} />
             <Route path="/demandgen-google" element={<DemandgenGoogle />} />
             <Route path="/letti-materassi" element={<LettiMaterassi />} />
             <Route path="/grazie-store" element={<GrazieStore />} />
