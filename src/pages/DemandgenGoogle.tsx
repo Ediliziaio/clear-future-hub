@@ -49,7 +49,17 @@ const DemandgenGoogle = () => {
         <BeMadeHeader onOpenContact={scrollToForm} />
 
         <main>
-          <BeMadeHero onOpenContact={scrollToForm} />
+          <BeMadeHero
+            onOpenContact={scrollToForm}
+            headline={
+              <>
+                Sconti Fino al <span className="text-primary">-70%</span> sui Divani in{" "}
+                <span className="italic">Pronta Consegna</span>
+              </>
+            }
+            subHeadline="Blocca Ora l'Offerta — Solo Fino a Fine Mese"
+            ctaLabel="Blocca Ora l'Offerta -70%"
+          />
           <StoreGoogleDiscountBanner onOpenContact={scrollToForm} />
           <IntroSection />
           <ProblemSection />
