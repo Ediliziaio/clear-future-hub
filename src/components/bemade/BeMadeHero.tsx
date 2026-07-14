@@ -97,7 +97,7 @@ const BeMadeHero = ({ onOpenContact, headline, subHeadline, ctaLabel }: BeMadeHe
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            (E Che Questo Mese Puoi Portarti a Casa con uno Sconto Fino al 50%)
+            {subHeadline ?? "(E Che Questo Mese Puoi Portarti a Casa con uno Sconto Fino al 50%)"}
           </p>
 
           {/* Hero Video */}
