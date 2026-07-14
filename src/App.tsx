@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import Index from "./pages/Index";
 import StoreGoogle from "./pages/StoreGoogle";
+import DemandgenGoogle from "./pages/DemandgenGoogle";
 import LettiMaterassi from "./pages/LettiMaterassi";
 import GrazieStore from "./pages/GrazieStore";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
