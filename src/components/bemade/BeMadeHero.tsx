@@ -82,9 +82,13 @@ const BeMadeHero = ({ onOpenContact, headline, subHeadline, ctaLabel }: BeMadeHe
               isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            Il Divano Che i Tuoi Ospiti Non Smetteranno di{" "}
-            <span className="text-primary">Toccare, Ammirare</span> e...{" "}
-            <span className="italic">Invidiarti</span>
+            {headline ?? (
+              <>
+                Il Divano Che i Tuoi Ospiti Non Smetteranno di{" "}
+                <span className="text-primary">Toccare, Ammirare</span> e...{" "}
+                <span className="italic">Invidiarti</span>
+              </>
+            )}
           </h1>
 
           {/* Sub-headline */}
