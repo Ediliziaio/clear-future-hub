@@ -45,12 +45,12 @@ const DemandgenGoogle = () => {
 
       <div className="min-h-screen bg-background relative">
         <LuminescentBackground />
-        <UrgencyBanner />
+        <StoreGoogleUrgencyBanner />
         <BeMadeHeader onOpenContact={scrollToForm} />
 
         <main>
           <BeMadeHero onOpenContact={scrollToForm} />
-          <DiscountBannerSection onOpenContact={scrollToForm} />
+          <StoreGoogleDiscountBanner onOpenContact={scrollToForm} />
           <IntroSection />
           <ProblemSection />
           <FactorySection />
