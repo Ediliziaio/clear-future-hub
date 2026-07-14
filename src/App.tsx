@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import Index from "./pages/Index";
 import StoreGoogle from "./pages/StoreGoogle";
+import DemandgenGoogle from "./pages/DemandgenGoogle";
 import LettiMaterassi from "./pages/LettiMaterassi";
 import GrazieStore from "./pages/GrazieStore";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
@@ -25,6 +26,8 @@ const App = () => (
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/store-google" element={<StoreGoogle />} />
+            <Route path="/demandgen-Google" element={<DemandgenGoogle />} />
+            <Route path="/demandgen-google" element={<DemandgenGoogle />} />
             <Route path="/letti-materassi" element={<LettiMaterassi />} />
             <Route path="/grazie-store" element={<GrazieStore />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
