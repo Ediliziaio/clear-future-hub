@@ -21,7 +21,7 @@ import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import FloatingCTA from "@/components/bemade/FloatingCTA";
 import LuminescentBackground from "@/components/bemade/LuminescentBackground";
 import MobileScrollBar from "@/components/bemade/MobileScrollBar";
-import ExitIntentPopup from "@/components/bemade/ExitIntentPopup";
+
 
 const DemandgenGoogle = () => {
   const scrollToForm = () => {
