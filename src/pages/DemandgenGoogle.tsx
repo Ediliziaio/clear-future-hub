@@ -69,7 +69,7 @@ const DemandgenGoogle = () => {
         <BeMadeFooter />
         <FloatingCTA />
         <MobileScrollBar />
-        <ExitIntentPopup />
+        <StoreGoogleExitPopup />
       </div>
     </>
   );
