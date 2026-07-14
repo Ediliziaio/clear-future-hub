@@ -5,9 +5,12 @@ import { useState } from "react";
 
 interface BeMadeHeroProps {
   onOpenContact: () => void;
+  headline?: React.ReactNode;
+  subHeadline?: React.ReactNode;
+  ctaLabel?: string;
 }
 
-const BeMadeHero = ({ onOpenContact }: BeMadeHeroProps) => {
+const BeMadeHero = ({ onOpenContact, headline, subHeadline, ctaLabel }: BeMadeHeroProps) => {
   const { ref } = useInView({ threshold: 0.1 });
   const isInView = true; // Hero content visible immediately for performance
   const [isVideoPlaying, setIsVideoPlaying] = useState(false);
