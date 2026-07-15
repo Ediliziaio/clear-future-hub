@@ -3,7 +3,7 @@ import StoreGoogleUrgencyBanner from "@/components/bemade/StoreGoogleUrgencyBann
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeHero from "@/components/bemade/BeMadeHero";
 import StoreGoogleDiscountBanner from "@/components/bemade/StoreGoogleDiscountBanner";
-import StoreGoogleExitPopup from "@/components/bemade/StoreGoogleExitPopup";
+import InlineContactForm from "@/components/bemade/InlineContactForm";
 import IntroSection from "@/components/bemade/IntroSection";
 import ProblemSection from "@/components/bemade/ProblemSection";
 import FactorySection from "@/components/bemade/FactorySection";
