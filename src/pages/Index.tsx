@@ -1,8 +1,9 @@
 import { Helmet } from "react-helmet-async";
-import UrgencyBanner from "@/components/bemade/UrgencyBanner";
+import StoreGoogleUrgencyBanner from "@/components/bemade/StoreGoogleUrgencyBanner";
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeHero from "@/components/bemade/BeMadeHero";
-import DiscountBannerSection from "@/components/bemade/DiscountBannerSection";
+import StoreGoogleDiscountBanner from "@/components/bemade/StoreGoogleDiscountBanner";
+import InlineContactForm from "@/components/bemade/InlineContactForm";
 import IntroSection from "@/components/bemade/IntroSection";
 import ProblemSection from "@/components/bemade/ProblemSection";
 import FactorySection from "@/components/bemade/FactorySection";
@@ -22,6 +23,7 @@ import LuminescentBackground from "@/components/bemade/LuminescentBackground";
 import MobileScrollBar from "@/components/bemade/MobileScrollBar";
 import ExitIntentPopup from "@/components/bemade/ExitIntentPopup";
 
+
 const Index = () => {
   const scrollToForm = () => {
     document.getElementById("showroom")?.scrollIntoView({ behavior: "smooth" });
@@ -33,7 +35,7 @@ const Index = () => {
         <title>BeMade | Divani Artigianali Made in Brianza — Fabbrica Diretta</title>
         <meta 
           name="description" 
-          content="Divani artigianali su misura Made in Brianza. Direttamente dalla fabbrica, zero intermediari. +500 recensioni Google 4.8 stelle. Showroom a Meda e Arcore. Sconto 50% fino a fine mese." 
+          content="Divani artigianali su misura Made in Brianza. Sconti fino al -70% sui divani in Pronta Consegna, solo fino a fine mese. Showroom a Meda e Arcore." 
         />
         <meta name="keywords" content="divani artigianali, divani su misura, divani Brianza, divani Meda, divani Arcore, divani Made in Italy, fabbrica divani, produttori divani" />
         <link rel="canonical" href="https://www.bemade.it" />
@@ -44,20 +46,36 @@ const Index = () => {
 
       <div className="min-h-screen bg-background relative">
         <LuminescentBackground />
-        <UrgencyBanner />
+        <StoreGoogleUrgencyBanner />
         <BeMadeHeader onOpenContact={scrollToForm} />
         
         <main>
-          <BeMadeHero onOpenContact={scrollToForm} />
-          <DiscountBannerSection onOpenContact={scrollToForm} />
+          <BeMadeHero
+            onOpenContact={scrollToForm}
+            headline={
+              <>
+                Sconti Fino al <span className="text-primary">-70%</span> sui Divani in{" "}
+                <span className="italic">Pronta Consegna</span>
+              </>
+            }
+            subHeadline="Blocca Ora l'Offerta — Solo Fino a Fine Mese"
+            ctaLabel="Blocca Ora l'Offerta -70%"
+          />
+          <StoreGoogleDiscountBanner onOpenContact={scrollToForm} />
           <IntroSection />
           <ProblemSection />
           <FactorySection />
+          <InlineContactForm />
           <ProductionGallerySection />
           <SolutionSection />
           <ProcessSection />
           <OfferSection onOpenContact={scrollToForm} />
           <StatisticsSection />
+          <InlineContactForm
+            title="Blocca il Tuo Coupon -70% Ora"
+            subtitle="Lascia i tuoi contatti: ti richiamiamo per bloccare lo sconto sui divani in Pronta Consegna."
+            variant="muted"
+          />
           <ProductCatalog onOpenContact={scrollToForm} />
           <TestimonialsSection />
           <GuaranteesSection />
