@@ -65,11 +65,17 @@ const Index = () => {
           <IntroSection />
           <ProblemSection />
           <FactorySection />
+          <InlineContactForm />
           <ProductionGallerySection />
           <SolutionSection />
           <ProcessSection />
           <OfferSection onOpenContact={scrollToForm} />
           <StatisticsSection />
+          <InlineContactForm
+            title="Blocca il Tuo Coupon -70% Ora"
+            subtitle="Lascia i tuoi contatti: ti richiamiamo per bloccare lo sconto sui divani in Pronta Consegna."
+            variant="muted"
+          />
           <ProductCatalog onOpenContact={scrollToForm} />
           <TestimonialsSection />
           <GuaranteesSection />
