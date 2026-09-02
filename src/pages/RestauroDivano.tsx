@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
-import { ArrowDown, Sofa, Sparkles, ShieldCheck } from "lucide-react";
+import { ArrowDown, Sofa, Sparkles, ShieldCheck, Wrench } from "lucide-react";
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import InlineContactForm from "@/components/bemade/InlineContactForm";
