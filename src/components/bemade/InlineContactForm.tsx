@@ -7,6 +7,11 @@ interface InlineContactFormProps {
   subtitle?: string;
   variant?: "default" | "muted";
   badge?: ReactNode;
+  formSrc?: string;
+  formId?: string;
+  formName?: string;
+  formHeight?: string;
+  layoutIframeId?: string;
 }
 
 const InlineContactForm = ({
@@ -14,6 +19,11 @@ const InlineContactForm = ({
   subtitle = "Compila il modulo: un consulente ti richiama per bloccare lo sconto sui divani in Pronta Consegna.",
   variant = "default",
   badge,
+  formSrc = "https://api.leadconnectorhq.com/widget/form/ltshID1edv7EC9ElGsEq",
+  formId = "ltshID1edv7EC9ElGsEq",
+  formName = "Modulo Contatto Store",
+  formHeight = "478",
+  layoutIframeId,
 }: InlineContactFormProps) => {
   const uid = useId().replace(/:/g, "");
   const iframeId = `inline-form-${uid}`;
