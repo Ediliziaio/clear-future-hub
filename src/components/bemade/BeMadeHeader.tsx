@@ -127,7 +127,7 @@ const BeMadeHeader = ({
                 }}
                 className="mt-4 bg-primary hover:bg-bordeaux-light text-cream font-body min-h-[48px]"
               >
-                Prenota Visita
+                {ctaLabel}
               </Button>
             </div>
           </nav>
