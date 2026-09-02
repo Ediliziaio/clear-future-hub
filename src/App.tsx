@@ -29,7 +29,7 @@ const App = () => (
             <Route path="/store-google" element={<StoreGoogle />} />
             <Route path="/demandgen-google" element={<DemandgenGoogle />} />
             <Route path="/letti-materassi" element={<LettiMaterassi />} />
-            <Route path="/restauro-divano" element={<RestauroDivano />} />
+            <Route path="/restauro-google" element={<RestauroDivano />} />
             <Route path="/grazie-store" element={<GrazieStore />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/cookie-policy" element={<CookiePolicy />} />
