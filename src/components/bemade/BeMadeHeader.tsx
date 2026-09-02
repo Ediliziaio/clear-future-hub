@@ -3,11 +3,29 @@ import { Button } from "@/components/ui/button";
 import { Menu, X, Star } from "lucide-react";
 import bemadeLogo from "@/assets/bemade-logo.png";
 
-interface BeMadeHeaderProps {
-  onOpenContact: () => void;
+interface NavItem {
+  label: string;
+  id: string;
 }
 
-const BeMadeHeader = ({ onOpenContact }: BeMadeHeaderProps) => {
+interface BeMadeHeaderProps {
+  onOpenContact: () => void;
+  navItems?: NavItem[];
+  ctaLabel?: string;
+}
+
+const DEFAULT_NAV: NavItem[] = [
+  { label: "Collezione", id: "collezione" },
+  { label: "Chi Siamo", id: "chi-siamo" },
+  { label: "Showroom", id: "showroom" },
+  { label: "Testimonianze", id: "testimonianze" },
+];
+
+const BeMadeHeader = ({
+  onOpenContact,
+  navItems = DEFAULT_NAV,
+  ctaLabel = "Prenota Visita",
+}: BeMadeHeaderProps) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -58,35 +76,20 @@ const BeMadeHeader = ({ onOpenContact }: BeMadeHeaderProps) => {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-6 lg:gap-8">
-            <button 
-              onClick={() => scrollToSection("collezione")}
-              className="text-sm text-cream/70 hover:text-cream transition-colors font-body"
-            >
-              Collezione
-            </button>
-            <button 
-              onClick={() => scrollToSection("chi-siamo")}
-              className="text-sm text-cream/70 hover:text-cream transition-colors font-body"
-            >
-              Chi Siamo
-            </button>
-            <button 
-              onClick={() => scrollToSection("showroom")}
-              className="text-sm text-cream/70 hover:text-cream transition-colors font-body"
-            >
-              Showroom
-            </button>
-            <button 
-              onClick={() => scrollToSection("testimonianze")}
-              className="text-sm text-cream/70 hover:text-cream transition-colors font-body"
-            >
-              Testimonianze
-            </button>
+            {navItems.map((item) => (
+              <button
+                key={item.id}
+                onClick={() => scrollToSection(item.id)}
+                className="text-sm text-cream/70 hover:text-cream transition-colors font-body"
+              >
+                {item.label}
+              </button>
+            ))}
             <Button 
               onClick={onOpenContact}
               className="bg-primary hover:bg-bordeaux-light text-cream font-body"
             >
-              Prenota Visita
+              {ctaLabel}
             </Button>
           </nav>
 
@@ -108,30 +111,15 @@ const BeMadeHeader = ({ onOpenContact }: BeMadeHeaderProps) => {
         {isMobileMenuOpen && (
           <nav className="md:hidden py-6 border-t border-border animate-fade-in bg-background/95 backdrop-blur-md">
             <div className="flex flex-col gap-1">
-              <button 
-                onClick={() => scrollToSection("collezione")}
-                className="text-left text-cream/70 hover:text-cream hover:bg-card/50 transition-colors font-body py-3 px-2 rounded-lg min-h-[48px]"
-              >
-                Collezione
-              </button>
-              <button 
-                onClick={() => scrollToSection("chi-siamo")}
-                className="text-left text-cream/70 hover:text-cream hover:bg-card/50 transition-colors font-body py-3 px-2 rounded-lg min-h-[48px]"
-              >
-                Chi Siamo
-              </button>
-              <button 
-                onClick={() => scrollToSection("showroom")}
-                className="text-left text-cream/70 hover:text-cream hover:bg-card/50 transition-colors font-body py-3 px-2 rounded-lg min-h-[48px]"
-              >
-                Showroom
-              </button>
-              <button 
-                onClick={() => scrollToSection("testimonianze")}
-                className="text-left text-cream/70 hover:text-cream hover:bg-card/50 transition-colors font-body py-3 px-2 rounded-lg min-h-[48px]"
-              >
-                Testimonianze
-              </button>
+              {navItems.map((item) => (
+                <button
+                  key={item.id}
+                  onClick={() => scrollToSection(item.id)}
+                  className="text-left text-cream/70 hover:text-cream hover:bg-card/50 transition-colors font-body py-3 px-2 rounded-lg min-h-[48px]"
+                >
+                  {item.label}
+                </button>
+              ))}
               <Button
                 onClick={() => {
                   setIsMobileMenuOpen(false);
