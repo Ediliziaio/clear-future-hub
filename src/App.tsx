@@ -8,6 +8,7 @@ import Index from "./pages/Index";
 import StoreGoogle from "./pages/StoreGoogle";
 import DemandgenGoogle from "./pages/DemandgenGoogle";
 import LettiMaterassi from "./pages/LettiMaterassi";
+import RestauroDivano from "./pages/RestauroDivano";
 import GrazieStore from "./pages/GrazieStore";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import CookiePolicy from "./pages/CookiePolicy";
@@ -28,6 +29,7 @@ const App = () => (
             <Route path="/store-google" element={<StoreGoogle />} />
             <Route path="/demandgen-google" element={<DemandgenGoogle />} />
             <Route path="/letti-materassi" element={<LettiMaterassi />} />
+            <Route path="/restauro-divano" element={<RestauroDivano />} />
             <Route path="/grazie-store" element={<GrazieStore />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/cookie-policy" element={<CookiePolicy />} />
