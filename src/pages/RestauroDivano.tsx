@@ -170,6 +170,14 @@ const RestauroDivano = () => {
           <InlineContactForm
             title="Richiedi un Preventivo Gratuito"
             subtitle="Compila il modulo: un consulente ti ricontatta per valutare il tuo divano e proporti la soluzione migliore."
+            badge={
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary/15 border border-secondary/30 mb-4">
+                <Wrench className="w-4 h-4 text-secondary" />
+                <span className="text-xs md:text-sm text-secondary font-medium uppercase tracking-wider">
+                  Restauro Divani — Made in Brianza
+                </span>
+              </div>
+            }
           />
         </main>
 
