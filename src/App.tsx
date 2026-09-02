@@ -8,6 +8,7 @@ import Index from "./pages/Index";
 import StoreGoogle from "./pages/StoreGoogle";
 import DemandgenGoogle from "./pages/DemandgenGoogle";
 import LettiMaterassi from "./pages/LettiMaterassi";
+import RestauroDivano from "./pages/RestauroDivano";
 import GrazieStore from "./pages/GrazieStore";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import CookiePolicy from "./pages/CookiePolicy";
