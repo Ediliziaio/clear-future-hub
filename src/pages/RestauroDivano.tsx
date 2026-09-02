@@ -104,7 +104,7 @@ const RestauroDivano = () => {
                   <div className="order-1 lg:order-2">
                     <div className="relative rounded-2xl overflow-hidden border-2 border-primary/30 shadow-2xl">
                       <img
-                        src={restauroHeroAsset.url}
+                        src="/restauro-hero.png"
                         alt="Restauro divano prima e dopo: il tuo divano merita una seconda vita"
                         className="w-full h-auto object-cover"
                         loading="eager"
