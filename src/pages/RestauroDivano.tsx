@@ -4,7 +4,6 @@ import { ArrowDown, Sofa, Sparkles, ShieldCheck } from "lucide-react";
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import InlineContactForm from "@/components/bemade/InlineContactForm";
-import restauroHeroAsset from "@/assets/restauro-hero.png.asset.json";
 
 const RestauroDivano = () => {
   const scrollToForm = () => {
