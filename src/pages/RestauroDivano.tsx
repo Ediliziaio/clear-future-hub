@@ -43,11 +43,18 @@ const RestauroDivano = () => {
           name="keywords"
           content="restauro divani, rinnovo divano, tappezzeria divani, divano di pregio, restauro divani Brianza, cambiare rivestimento divano"
         />
-        <link rel="canonical" href="https://www.bemade.it/restauro-google" />
+        <link rel="canonical" href="https://www.bemade.shop/restauro-google" />
       </Helmet>
 
       <div className="min-h-screen bg-background relative">
-        <BeMadeHeader onOpenContact={scrollToForm} />
+        <BeMadeHeader
+          onOpenContact={scrollToForm}
+          navItems={[
+            { label: "Vantaggi", id: "vantaggi" },
+            { label: "Preventivo", id: "showroom" },
+          ]}
+          ctaLabel="Preventivo Gratuito"
+        />
 
         <main>
           {/* Hero */}
