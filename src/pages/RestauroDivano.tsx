@@ -67,7 +67,7 @@ const RestauroDivano = () => {
               <div className="max-w-5xl mx-auto">
                 <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
                   {/* Copy */}
-                  <div className="order-2 lg:order-1 text-center lg:text-left">
+                  <div className="order-1 text-center lg:text-left">
                     <p className="text-secondary font-body text-xs md:text-sm uppercase tracking-[0.2em] md:tracking-[0.3em] mb-4">
                       Artigianato Made in Brianza
                     </p>
@@ -108,7 +108,7 @@ const RestauroDivano = () => {
                   </div>
 
                   {/* Image */}
-                  <div className="order-1 lg:order-2">
+                  <div className="order-2">
                     <div className="relative rounded-2xl overflow-hidden border-2 border-primary/30 shadow-2xl">
                       <img
                         src="/restauro-hero.png"
