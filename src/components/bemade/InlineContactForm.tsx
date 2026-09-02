@@ -26,7 +26,7 @@ const InlineContactForm = ({
   layoutIframeId,
 }: InlineContactFormProps) => {
   const uid = useId().replace(/:/g, "");
-  const iframeId = `inline-form-${uid}`;
+  const iframeId = layoutIframeId ?? `inline-form-${uid}`;
 
   useEffect(() => {
     const script = document.createElement("script");
@@ -63,8 +63,8 @@ const InlineContactForm = ({
 
         <div className="max-w-2xl mx-auto bg-card/50 border border-border rounded-xl md:rounded-2xl p-5 md:p-8">
           <iframe
-            src="https://api.leadconnectorhq.com/widget/form/ltshID1edv7EC9ElGsEq"
-            style={{ width: "100%", height: "478px", border: "none", borderRadius: "4px" }}
+            src={formSrc}
+            style={{ width: "100%", height: `${formHeight}px`, border: "none", borderRadius: "4px" }}
             id={iframeId}
             data-layout='{"id":"INLINE"}'
             data-trigger-type="alwaysShow"
@@ -73,11 +73,11 @@ const InlineContactForm = ({
             data-activation-value=""
             data-deactivation-type="neverDeactivate"
             data-deactivation-value=""
-            data-form-name="Modulo Contatto Store"
-            data-height="478"
+            data-form-name={formName}
+            data-height={formHeight}
             data-layout-iframe-id={iframeId}
-            data-form-id="ltshID1edv7EC9ElGsEq"
-            title="Modulo Contatto Store"
+            data-form-id={formId}
+            title={formName}
           />
         </div>
       </div>
