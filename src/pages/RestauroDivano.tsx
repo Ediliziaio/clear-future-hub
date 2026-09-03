@@ -48,6 +48,61 @@ const RestauroDivano = () => {
     },
   ];
 
+  const steps = [
+    {
+      icon: ClipboardCheck,
+      title: "Valutazione Gratuita",
+      description:
+        "Invia foto o richiedi un sopralluogo: valutiamo lo stato del divano e ti inviamo un preventivo trasparente.",
+    },
+    {
+      icon: Truck,
+      title: "Ritiro e Divano di Cortesia",
+      description:
+        "Ritiriamo il tuo divano a domicilio e, se serve, ti lasciamo un divano di cortesia per non restare senza salotto.",
+    },
+    {
+      icon: Wrench,
+      title: "Restauro Artigianale",
+      description:
+        "I nostri maestri tappezzieri smontano, sostituiscono imbottiture e rivestimenti secondo le tue scelte.",
+    },
+    {
+      icon: Home,
+      title: "Consegna e Installazione",
+      description:
+        "Ti consegniamo il divano restaurato a casa e lo posizioniamo dove preferisci. Pronto per essere vissuto.",
+    },
+  ];
+
+  const faqs = [
+    {
+      question: "Quanto costa restaurare un divano?",
+      answer:
+        "Dipende dalle dimensioni, dai materiali scelti e dalle riparazioni necessarie. Ti inviamo un preventivo gratuito e senza impegno dopo una prima valutazione.",
+    },
+    {
+      question: "Quanto tempo richiede il restauro?",
+      answer:
+        "In genere tra 3 e 6 settimane. Ti comunichiamo i tempi precisi in fase di preventivo e ti aggiorniamo durante i lavori.",
+    },
+    {
+      question: "Ritirate il divano a domicilio?",
+      answer:
+        "Sì, effettuiamo il ritiro in tutta Italia. Se hai bisogno, ti forniamo un divano di cortesia per tutta la dura del restauro.",
+    },
+    {
+      question: "Che materiali posso scegliere?",
+      answer:
+        "Tessuti tecnici, velluti, lino, cotone, pelle e similpelle di alta qualità. Tutti certificati e disponibili in centinaia di colori e texture.",
+    },
+    {
+      question: "È coperto da garanzia?",
+      answer:
+        "Sì: 5 anni su strutture, imbottiture e tessuti. Lavoriamo solo con materiali certificati per garantirti un risultato duraturo.",
+    },
+  ];
+
   return (
     <>
       <Helmet>
