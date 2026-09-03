@@ -75,6 +75,19 @@ const RestauroDivano = () => {
                       Restaura il Tuo Vecchio{" "}
                       <span className="text-primary">Divano di Pregio</span>
                     </h1>
+
+                    {/* Image on mobile: right below the title */}
+                    <div className="lg:hidden mb-6">
+                      <div className="relative rounded-2xl overflow-hidden border-2 border-primary/30 shadow-2xl">
+                        <img
+                          src="/restauro-hero.png"
+                          alt="Restauro divano prima e dopo: il tuo divano merita una seconda vita"
+                          className="w-full h-auto object-cover"
+                          loading="eager"
+                        />
+                      </div>
+                    </div>
+
                     <p className="text-base md:text-xl text-cream/80 mb-6">
                       Il tuo divano merita una seconda vita. Rinnoviamo
                       rivestimenti, imbottiture e meccanismi con la stessa cura
@@ -107,8 +120,8 @@ const RestauroDivano = () => {
                     </div>
                   </div>
 
-                  {/* Image */}
-                  <div className="order-2">
+                  {/* Image on desktop */}
+                  <div className="order-2 hidden lg:block">
                     <div className="relative rounded-2xl overflow-hidden border-2 border-primary/30 shadow-2xl">
                       <img
                         src="/restauro-hero.png"
@@ -118,6 +131,7 @@ const RestauroDivano = () => {
                       />
                     </div>
                   </div>
+
                 </div>
               </div>
             </div>
