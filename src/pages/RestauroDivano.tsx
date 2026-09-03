@@ -261,6 +261,82 @@ const RestauroDivano = () => {
             </div>
           </section>
 
+          {/* Process */}
+          <section id="processo" className="py-16 md:py-24 bg-background relative">
+            <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
+            <div className="container mx-auto px-4 relative z-10">
+              <div className="max-w-3xl mx-auto text-center mb-12">
+                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary/15 border border-secondary/30 mb-4">
+                  <Truck className="w-4 h-4 text-secondary" />
+                  <span className="text-xs md:text-sm text-secondary font-medium uppercase tracking-wider">
+                    Ritiro e Divano di Cortesia Inclusi
+                  </span>
+                </div>
+                <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl text-cream mb-5">
+                  Come Funziona il <span className="text-primary">Restauro</span>
+                </h2>
+                <p className="text-base md:text-lg text-cream/70">
+                  Un percorso semplice e senza pensieri: dalla valutazione alla consegna, ci occupiamo di tutto noi.
+                </p>
+              </div>
+
+              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+                {steps.map((step, index) => (
+                  <div
+                    key={index}
+                    className="bg-card/60 border border-border rounded-xl md:rounded-2xl p-6 md:p-8 text-center hover:border-primary/40 transition-colors"
+                  >
+                    <div className="w-14 h-14 mx-auto mb-5 rounded-full bg-primary/15 flex items-center justify-center">
+                      <step.icon className="w-7 h-7 text-primary" />
+                    </div>
+                    <h3 className="font-heading text-xl text-cream mb-3">
+                      {step.title}
+                    </h3>
+                    <p className="text-cream/70 text-sm md:text-base leading-relaxed">
+                      {step.description}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+
+          {/* FAQ */}
+          <section id="faq" className="py-16 md:py-24 bg-card/30 relative">
+            <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
+            <div className="container mx-auto px-4 relative z-10">
+              <div className="max-w-3xl mx-auto">
+                <div className="text-center mb-12">
+                  <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary/15 border border-secondary/30 mb-4">
+                    <HelpCircle className="w-4 h-4 text-secondary" />
+                    <span className="text-xs md:text-sm text-secondary font-medium uppercase tracking-wider">
+                      Domande Frequenti
+                    </span>
+                  </div>
+                  <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl text-cream mb-5">
+                    Hai dei <span className="text-primary">Dubbi</span>?
+                  </h2>
+                  <p className="text-base md:text-lg text-cream/70">
+                    Ecco le risposte alle domande più frequenti sul restauro del tuo divano.
+                  </p>
+                </div>
+
+                <Accordion type="single" collapsible className="w-full">
+                  {faqs.map((faq, index) => (
+                    <AccordionItem key={index} value={`item-${index}`} className="border-b border-border">
+                      <AccordionTrigger className="text-cream hover:text-primary text-left font-heading text-lg md:text-xl">
+                        {faq.question}
+                      </AccordionTrigger>
+                      <AccordionContent className="text-cream/70 text-sm md:text-base leading-relaxed">
+                        {faq.answer}
+                      </AccordionContent>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
+              </div>
+            </div>
+          </section>
+
           {/* Contact Form */}
           <InlineContactForm
             title="Richiedi un Preventivo Gratuito"
