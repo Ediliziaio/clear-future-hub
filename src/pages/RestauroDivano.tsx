@@ -123,6 +123,8 @@ const RestauroDivano = () => {
           onOpenContact={scrollToForm}
           navItems={[
             { label: "Vantaggi", id: "vantaggi" },
+            { label: "Come Funziona", id: "processo" },
+            { label: "FAQ", id: "faq" },
             { label: "Preventivo", id: "showroom" },
           ]}
           ctaLabel="Preventivo Gratuito"
