@@ -33,17 +33,6 @@ const StoreGoogleExitPopup = () => {
     };
   }, []);
 
-  useEffect(() => {
-    if (!isOpen) return;
-    const script = document.createElement("script");
-    script.src = "https://link.msgsndr.com/js/form_embed.js";
-    script.async = true;
-    document.body.appendChild(script);
-    return () => {
-      document.body.removeChild(script);
-    };
-  }, [isOpen]);
-
   if (!isOpen) return null;
 
   return (
@@ -80,23 +69,7 @@ const StoreGoogleExitPopup = () => {
           </p>
         </div>
 
-        <iframe
-          src="https://api.leadconnectorhq.com/widget/form/ltshID1edv7EC9ElGsEq"
-          style={{ width: "100%", height: "478px", border: "none", borderRadius: "4px" }}
-          id="store-google-exit-popup-ltshID1edv7EC9ElGsEq"
-          data-layout='{"id":"INLINE"}'
-          data-trigger-type="alwaysShow"
-          data-trigger-value=""
-          data-activation-type="alwaysActivated"
-          data-activation-value=""
-          data-deactivation-type="neverDeactivate"
-          data-deactivation-value=""
-          data-form-name="Modulo Contatto Store"
-          data-height="478"
-          data-layout-iframe-id="store-google-exit-popup-ltshID1edv7EC9ElGsEq"
-          data-form-id="ltshID1edv7EC9ElGsEq"
-          title="Modulo Contatto Store"
-        />
+        <EicForm slug="bemade-nuovo" title="BeMade — Nuovo" />
       </div>
     </div>
   );
