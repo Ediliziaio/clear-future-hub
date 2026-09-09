@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
 import { X, Tag, Truck } from "lucide-react";
+import EicForm from "@/components/bemade/EicForm";
 
 const StoreGoogleExitPopup = () => {
   const [isOpen, setIsOpen] = useState(false);
