@@ -1,21 +1,10 @@
-import { useEffect } from "react";
 import { useInView } from "@/hooks/useInView";
 import { CheckCircle2, MapPin, Clock, Phone, MessageSquare } from "lucide-react";
+import EicForm from "@/components/bemade/EicForm";
 
 const CTAFormSection = () => {
   const { ref, isInView } = useInView({ threshold: 0.1 });
 
-  // Load LeadConnector form script
-  useEffect(() => {
-    const script = document.createElement('script');
-    script.src = 'https://link.msgsndr.com/js/form_embed.js';
-    script.async = true;
-    document.body.appendChild(script);
-    
-    return () => {
-      document.body.removeChild(script);
-    };
-  }, []);
 
   const benefits = [
     "Ricevi conferma immediata via email/WhatsApp",
