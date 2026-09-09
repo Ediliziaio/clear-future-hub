@@ -1,17 +1,14 @@
-import { useEffect, useId } from "react";
 import { Tag } from "lucide-react";
 import type { ReactNode } from "react";
+import EicForm from "@/components/bemade/EicForm";
 
 interface InlineContactFormProps {
   title?: string;
   subtitle?: string;
   variant?: "default" | "muted";
   badge?: ReactNode;
-  formSrc?: string;
-  formId?: string;
-  formName?: string;
-  formHeight?: string;
-  layoutIframeId?: string;
+  formSlug?: "bemade-nuovo" | "bemade-restauro";
+  formTitle?: string;
 }
 
 const InlineContactForm = ({
@@ -19,25 +16,9 @@ const InlineContactForm = ({
   subtitle = "Compila il modulo: un consulente ti richiama per bloccare lo sconto sui divani in Pronta Consegna.",
   variant = "default",
   badge,
-  formSrc = "https://api.leadconnectorhq.com/widget/form/ltshID1edv7EC9ElGsEq",
-  formId = "ltshID1edv7EC9ElGsEq",
-  formName = "Modulo Contatto Store",
-  formHeight = "478",
-  layoutIframeId,
+  formSlug = "bemade-nuovo",
+  formTitle = "BeMade — Nuovo",
 }: InlineContactFormProps) => {
-  const uid = useId().replace(/:/g, "");
-  const iframeId = layoutIframeId ?? `inline-form-${uid}`;
-
-  useEffect(() => {
-    const script = document.createElement("script");
-    script.src = "https://link.msgsndr.com/js/form_embed.js";
-    script.async = true;
-    document.body.appendChild(script);
-    return () => {
-      document.body.removeChild(script);
-    };
-  }, []);
-
   return (
     <section
       id="showroom"
@@ -62,23 +43,7 @@ const InlineContactForm = ({
         </div>
 
         <div className="max-w-2xl mx-auto bg-card/50 border border-border rounded-xl md:rounded-2xl p-5 md:p-8">
-          <iframe
-            src={formSrc}
-            style={{ width: "100%", height: `${formHeight}px`, border: "none", borderRadius: "4px" }}
-            id={iframeId}
-            data-layout='{"id":"INLINE"}'
-            data-trigger-type="alwaysShow"
-            data-trigger-value=""
-            data-activation-type="alwaysActivated"
-            data-activation-value=""
-            data-deactivation-type="neverDeactivate"
-            data-deactivation-value=""
-            data-form-name={formName}
-            data-height={formHeight}
-            data-layout-iframe-id={iframeId}
-            data-form-id={formId}
-            title={formName}
-          />
+          <EicForm slug={formSlug} title={formTitle} />
         </div>
       </div>
     </section>
