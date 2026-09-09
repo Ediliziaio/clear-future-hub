@@ -341,11 +341,8 @@ const RestauroDivano = () => {
           <InlineContactForm
             title="Richiedi un Preventivo Gratuito"
             subtitle="Compila il modulo: un consulente ti ricontatta per valutare il tuo divano e proporti la soluzione migliore."
-            formSrc="https://api.leadconnectorhq.com/widget/form/I5VawLuotcmW68k7KvCC"
-            formId="I5VawLuotcmW68k7KvCC"
-            formName="Modulo Contatto Restauro Google"
-            formHeight="480"
-            layoutIframeId="inline-I5VawLuotcmW68k7KvCC"
+            formSlug="bemade-restauro"
+            formTitle="BeMade — Restauro"
             badge={
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary/15 border border-secondary/30 mb-4">
                 <Wrench className="w-4 h-4 text-secondary" />
