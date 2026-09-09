@@ -36,17 +36,8 @@ const ExitIntentPopup = () => {
     };
   }, []);
 
-  // Load form script when popup opens
-  useEffect(() => {
-    if (!isOpen) return;
-    const script = document.createElement("script");
-    script.src = "https://link.msgsndr.com/js/form_embed.js";
-    script.async = true;
-    document.body.appendChild(script);
-    return () => {
-      document.body.removeChild(script);
-    };
-  }, [isOpen]);
+
+
 
   if (!isOpen) return null;
 
