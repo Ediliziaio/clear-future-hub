@@ -47,32 +47,12 @@ const EicForm = ({ slug, title }: EicFormProps) => {
     iframe.loading = "lazy";
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
     iframe.style.cssText =
-      "width:100%;min-height:560px;border:0;max-width:640px;margin:0 auto;display:block;border-radius:12px;overflow:hidden;background:#ffffff;";
-
-    let heightApplied = false;
-    const onMessage = (event: MessageEvent) => {
-      if (heightApplied) return;
-      if (event.source !== iframe.contentWindow) return;
-      if (event.origin !== "https://app.ediliziaincloud.com") return;
-      const data = event.data || {};
-      if (data.type !== "eic-lead-form-height" || data.slug !== slug) return;
-      const reported = Number(data.height || 0) + 16;
-      // Accetta solo la prima altezza valida comunicata dal modulo:
-      // i messaggi successivi misurano il viewport dell'iframe stesso
-      // e farebbero crescere l'altezza all'infinito, creando spazio vuoto.
-      if (reported < 400 || reported > 1000) return;
-      heightApplied = true;
-      iframe.style.minHeight = "0";
-      iframe.style.height = Math.max(560, reported) + "px";
-      window.removeEventListener("message", onMessage);
-    };
-    window.addEventListener("message", onMessage);
+      "width:100%;height:560px;border:0;max-width:640px;margin:0 auto;display:block;border-radius:12px;overflow:hidden;background:#ffffff;";
 
     mount.innerHTML = "";
     mount.appendChild(iframe);
 
     return () => {
-      window.removeEventListener("message", onMessage);
       mount.innerHTML = "";
     };
   }, [slug, title]);
