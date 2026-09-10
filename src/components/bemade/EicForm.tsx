@@ -55,9 +55,9 @@ const EicForm = ({ slug, title }: EicFormProps) => {
       const data = event.data || {};
       if (data.type !== "eic-lead-form-height" || data.slug !== slug) return;
       const reported = Number(data.height || 0) + 16;
-      // Ignora valori anomali: il modulo non supera mai ~1200px reali,
+      // Ignora valori anomali: il modulo non supera mai ~1000px reali,
       // così evitiamo grandi spazi vuoti durante il caricamento.
-      if (reported < 400 || reported > 1200) return;
+      if (reported < 400 || reported > 1000) return;
       const height = Math.max(560, reported);
       iframe.style.height = height + "px";
     };
