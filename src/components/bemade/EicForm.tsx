@@ -47,15 +47,19 @@ const EicForm = ({ slug, title }: EicFormProps) => {
     iframe.loading = "lazy";
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
     iframe.style.cssText =
-      "width:100%;min-height:560px;border:0;max-width:640px;margin:0 auto;display:block;border-radius:12px;overflow:hidden;";
+      "width:100%;min-height:560px;border:0;max-width:640px;margin:0 auto;display:block;border-radius:12px;overflow:hidden;background:#ffffff;";
 
     const onMessage = (event: MessageEvent) => {
       if (event.source !== iframe.contentWindow) return;
       if (event.origin !== "https://app.ediliziaincloud.com") return;
       const data = event.data || {};
       if (data.type !== "eic-lead-form-height" || data.slug !== slug) return;
-      const height = Math.max(560, Math.min(2600, Number(data.height || 0) + 16));
-      if (height) iframe.style.height = height + "px";
+      const reported = Number(data.height || 0) + 16;
+      // Ignora valori anomali: il modulo non supera mai ~1200px reali,
+      // così evitiamo grandi spazi vuoti durante il caricamento.
+      if (reported < 400 || reported > 1200) return;
+      const height = Math.max(560, reported);
+      iframe.style.height = height + "px";
     };
     window.addEventListener("message", onMessage);
 
