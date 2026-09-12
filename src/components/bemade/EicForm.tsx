@@ -58,6 +58,7 @@ const EicForm = ({ slug, title }: EicFormProps) => {
     mount.innerHTML = "";
     mount.appendChild(iframe);
 
+    let heightApplied = false;
     const onMessage = (event: MessageEvent) => {
       if (event.source !== iframe.contentWindow) return;
       if (event.origin !== "https://app.ediliziaincloud.com") return;
