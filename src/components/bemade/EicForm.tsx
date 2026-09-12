@@ -65,8 +65,15 @@ const EicForm = ({ slug, title }: EicFormProps) => {
       if (data.slug !== slug) return;
 
       if (data.type === "eic-lead-form-height") {
+        // Applichiamo solo la prima altezza valida: messaggi successivi
+        // possono crescere in loop (l'iframe si rimisura da solo) creando
+        // grandi spazi vuoti.
+        if (heightApplied) return;
         const h = Math.max(620, Math.min(2600, Number(data.height || 0) + 16));
-        if (h) iframe.style.height = h + "px";
+        if (h) {
+          iframe.style.height = h + "px";
+          heightApplied = true;
+        }
         return;
       }
 
