@@ -21,6 +21,12 @@ const TRACKING_PARAMS = [
   "li_fat_id",
 ];
 
+declare global {
+  interface Window {
+    dataLayer?: Record<string, unknown>[];
+  }
+}
+
 const EicForm = ({ slug, title }: EicFormProps) => {
   const mountRef = useRef<HTMLDivElement>(null);
 
@@ -47,12 +53,56 @@ const EicForm = ({ slug, title }: EicFormProps) => {
     iframe.loading = "lazy";
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
     iframe.style.cssText =
-      "width:100%;height:560px;border:0;max-width:640px;margin:0 auto;display:block;border-radius:12px;overflow:hidden;background:#ffffff;";
+      "width:100%;min-height:620px;border:0;max-width:640px;margin:0 auto;display:block;border-radius:12px;overflow:hidden;";
 
     mount.innerHTML = "";
     mount.appendChild(iframe);
 
+    let heightApplied = false;
+    const onMessage = (event: MessageEvent) => {
+      if (event.source !== iframe.contentWindow) return;
+      if (event.origin !== "https://app.ediliziaincloud.com") return;
+      const data = event.data || {};
+      if (data.slug !== slug) return;
+
+      if (data.type === "eic-lead-form-height") {
+        // Applichiamo solo la prima altezza valida: messaggi successivi
+        // possono crescere in loop (l'iframe si rimisura da solo) creando
+        // grandi spazi vuoti.
+        if (heightApplied) return;
+        const h = Math.max(620, Math.min(2600, Number(data.height || 0) + 16));
+        if (h) {
+          iframe.style.height = h + "px";
+          heightApplied = true;
+        }
+        return;
+      }
+
+      if (data.type === "eic-lead-form-submit") {
+        try {
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({
+            event: "eic_form_submit",
+            form_slug: data.slug,
+            form_id: data.form_id || null,
+            contact_id: data.contact_id || null,
+          });
+        } catch (e) {
+          // ignore
+        }
+        try {
+          mount.dispatchEvent(
+            new CustomEvent("eic:form-submit", { bubbles: true, detail: data })
+          );
+        } catch (e) {
+          // ignore
+        }
+      }
+    };
+    window.addEventListener("message", onMessage);
+
     return () => {
+      window.removeEventListener("message", onMessage);
       mount.innerHTML = "";
     };
   }, [slug, title]);
