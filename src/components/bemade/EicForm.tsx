@@ -21,6 +21,14 @@ const TRACKING_PARAMS = [
   "li_fat_id",
 ];
 
+// The embedded page reports its own viewport height again after every resize,
+// adding 16px each time. Following those messages creates an endless growth
+// loop and the large empty areas visible around the form.
+const FORM_HEIGHTS: Record<EicFormProps["slug"], number> = {
+  "bemade-nuovo": 520,
+  "bemade-restauro": 520,
+};
+
 declare global {
   interface Window {
     dataLayer?: Record<string, unknown>[];
@@ -53,7 +61,7 @@ const EicForm = ({ slug, title }: EicFormProps) => {
     iframe.loading = "lazy";
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
     iframe.style.cssText =
-      "width:100%;min-height:620px;border:0;max-width:640px;margin:0 auto;display:block;border-radius:12px;overflow:hidden;";
+      `width:100%;height:${FORM_HEIGHTS[slug]}px;border:0;max-width:640px;margin:0 auto;display:block;border-radius:12px;overflow:hidden;`;
 
     mount.innerHTML = "";
     mount.appendChild(iframe);
@@ -65,8 +73,8 @@ const EicForm = ({ slug, title }: EicFormProps) => {
       if (data.slug !== slug) return;
 
       if (data.type === "eic-lead-form-height") {
-        const height = Math.max(620, Math.min(2600, Number(data.height || 0) + 16));
-        if (height) iframe.style.height = height + "px";
+        // Intentionally keep the compact fixed height. The provider's height
+        // observer measures the iframe viewport rather than the form content.
         return;
       }
 
@@ -104,7 +112,7 @@ const EicForm = ({ slug, title }: EicFormProps) => {
     };
   }, [slug, title]);
 
-  return <div ref={mountRef} />;
+  return <div ref={mountRef} className="overflow-hidden" />;
 };
 
 export default EicForm;
