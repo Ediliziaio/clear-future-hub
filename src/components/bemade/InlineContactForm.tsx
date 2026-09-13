@@ -17,7 +17,7 @@ const InlineContactForm = ({
   variant = "default",
   badge,
   formSlug = "bemade-nuovo",
-  formTitle = "BeMade — Nuovo",
+  formTitle = "Prenota la Tua Visita Gratuita",
 }: InlineContactFormProps) => {
   return (
     <section

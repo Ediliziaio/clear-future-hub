@@ -77,7 +77,7 @@ const ExitIntentPopup = () => {
         </div>
 
         {/* Form */}
-        <EicForm slug="bemade-nuovo" title="BeMade — Nuovo" />
+        <EicForm slug="bemade-nuovo" title="Prenota la Tua Visita Gratuita" />
 
       </div>
     </div>
