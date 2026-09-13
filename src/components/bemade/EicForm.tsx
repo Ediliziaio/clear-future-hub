@@ -58,7 +58,6 @@ const EicForm = ({ slug, title }: EicFormProps) => {
     mount.innerHTML = "";
     mount.appendChild(iframe);
 
-    let heightApplied = false;
     const onMessage = (event: MessageEvent) => {
       if (event.source !== iframe.contentWindow) return;
       if (event.origin !== "https://app.ediliziaincloud.com") return;
@@ -66,15 +65,8 @@ const EicForm = ({ slug, title }: EicFormProps) => {
       if (data.slug !== slug) return;
 
       if (data.type === "eic-lead-form-height") {
-        // Applichiamo solo la prima altezza valida: messaggi successivi
-        // possono crescere in loop (l'iframe si rimisura da solo) creando
-        // grandi spazi vuoti.
-        if (heightApplied) return;
-        const h = Math.max(620, Math.min(2600, Number(data.height || 0) + 16));
-        if (h) {
-          iframe.style.height = h + "px";
-          heightApplied = true;
-        }
+        const height = Math.max(620, Math.min(2600, Number(data.height || 0) + 16));
+        if (height) iframe.style.height = height + "px";
         return;
       }
 
@@ -86,6 +78,11 @@ const EicForm = ({ slug, title }: EicFormProps) => {
             form_slug: data.slug,
             form_id: data.form_id || null,
             contact_id: data.contact_id || null,
+            email: data.email || null,
+            phone: data.phone || null,
+            phone_e164: data.phone_e164 || null,
+            first_name: data.first_name || null,
+            last_name: data.last_name || null,
           });
         } catch (e) {
           // ignore
