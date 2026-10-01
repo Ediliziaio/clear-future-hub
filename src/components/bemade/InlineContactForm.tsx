@@ -12,8 +12,8 @@ interface InlineContactFormProps {
 }
 
 const InlineContactForm = ({
-  title = "Blocca Ora l'Offerta -70%",
-  subtitle = "Compila il modulo: un consulente ti richiama per bloccare lo sconto sui divani in Pronta Consegna.",
+  title = "Blocca Ora l'Offerta -50%",
+  subtitle = "Compila il modulo: un consulente ti richiama per bloccare lo sconto sui modelli selezionati.",
   variant = "default",
   badge,
   formSlug = "bemade-nuovo",
@@ -34,7 +34,7 @@ const InlineContactForm = ({
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/15 border border-primary/30 mb-4">
               <Tag className="w-4 h-4 text-primary" />
               <span className="text-xs md:text-sm text-primary font-medium uppercase tracking-wider">
-                Pronta Consegna — Fino a Fine Mese
+                Sconto fino al 50% — Fino a Fine Mese
               </span>
             </div>
           )}

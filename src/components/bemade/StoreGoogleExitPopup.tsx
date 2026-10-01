@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from "react";
-import { X, Tag, Truck } from "lucide-react";
+import { X, Tag, Gift } from "lucide-react";
 import EicForm from "@/components/bemade/EicForm";
 
 const StoreGoogleExitPopup = () => {
@@ -53,12 +53,11 @@ const StoreGoogleExitPopup = () => {
 
         <div className="text-center mb-6">
           <div className="inline-flex items-center gap-2 bg-primary/20 border border-primary/30 rounded-full px-4 py-1.5 mb-4">
-            <Truck className="w-4 h-4 text-primary" />
-            <span className="text-primary text-sm font-medium">Solo Pronta Consegna — Fino a Fine Mese</span>
+            <Gift className="w-4 h-4 text-primary" />
+            <span className="text-primary text-sm font-medium">Offerta Speciale — Fino a Fine Mese</span>
           </div>
           <h2 className="font-heading text-xl md:text-2xl text-cream mb-2">
-            Sconti fino al <span className="text-primary">-70%</span> sui{" "}
-            <span className="text-primary">Pronta Consegna</span>
+            Sconti fino al <span className="text-primary">-50%</span> sui divani selezionati
           </h2>
           <p className="text-cream/80 text-sm md:text-base font-semibold mb-1 flex items-center justify-center gap-2">
             <Tag className="w-4 h-4 text-secondary" />

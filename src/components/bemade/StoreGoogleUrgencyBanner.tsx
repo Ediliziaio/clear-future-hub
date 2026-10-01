@@ -15,10 +15,10 @@ const StoreGoogleUrgencyBanner = () => {
         <AlertTriangle className="w-4 h-4 text-cream animate-pulse flex-shrink-0" />
         <p className="text-xs md:text-sm font-medium text-cream">
           <span className="md:hidden">
-            <span className="font-bold">⚡ -70%</span> Pronta Consegna — <span className="font-bold">{daysRemaining}gg!</span>
+            <span className="font-bold">⚡ -50%</span> sui Divani — <span className="font-bold">{daysRemaining}gg!</span>
           </span>
           <span className="hidden md:inline">
-            <span className="font-bold">ATTENZIONE:</span> Sconti fino al <span className="font-bold">-70%</span> sui divani in PRONTA CONSEGNA — l'offerta scade tra
+            <span className="font-bold">ATTENZIONE:</span> Sconti fino al <span className="font-bold">-50%</span> sui divani selezionati — l'offerta scade tra
             <span className="font-bold"> {daysRemaining} GIORNI</span>. Blocca ora il tuo Coupon Sconto.
           </span>
         </p>

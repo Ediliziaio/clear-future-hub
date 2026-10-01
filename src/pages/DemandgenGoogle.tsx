@@ -53,12 +53,11 @@ const DemandgenGoogle = () => {
             onOpenContact={scrollToForm}
             headline={
               <>
-                Sconti Fino al <span className="text-primary">-70%</span> sui Divani in{" "}
-                <span className="italic">Pronta Consegna</span>
+                Sconti Fino al <span className="text-primary">-50%</span> sui Divani
               </>
             }
             subHeadline="Blocca Ora l'Offerta — Solo Fino a Fine Mese"
-            ctaLabel="Blocca Ora l'Offerta -70%"
+            ctaLabel="Blocca Ora l'Offerta -50%"
           />
           <StoreGoogleDiscountBanner onOpenContact={scrollToForm} />
           <IntroSection />
@@ -71,8 +70,8 @@ const DemandgenGoogle = () => {
           <OfferSection onOpenContact={scrollToForm} />
           <StatisticsSection />
           <InlineContactForm
-            title="Blocca il Tuo Coupon -70% Ora"
-            subtitle="Lascia i tuoi contatti: ti richiamiamo per bloccare lo sconto sui divani in Pronta Consegna."
+            title="Blocca il Tuo Coupon -50% Ora"
+            subtitle="Lascia i tuoi contatti: ti richiamiamo per bloccare lo sconto sui modelli selezionati."
             variant="muted"
           />
           <ProductCatalog onOpenContact={scrollToForm} />
