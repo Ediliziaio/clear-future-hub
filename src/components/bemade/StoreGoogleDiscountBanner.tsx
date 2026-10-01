@@ -66,7 +66,7 @@ const StoreGoogleDiscountBanner = ({ onOpenContact }: StoreGoogleDiscountBannerP
             }`}>
             <Gift className="w-4 h-4 text-secondary" />
             <span className="text-sm text-secondary font-medium uppercase tracking-wider">
-              Pronta Consegna — Solo Questo Mese
+              Offerta Speciale — Solo Questo Mese
             </span>
             <Sparkles className="w-4 h-4 text-secondary" />
           </div>
@@ -77,12 +77,12 @@ const StoreGoogleDiscountBanner = ({ onOpenContact }: StoreGoogleDiscountBannerP
             <div className="flex items-center justify-center gap-3 mb-2">
               <Star className="w-6 h-6 md:w-8 md:h-8 text-secondary" />
               <h2 className="font-heading text-3xl md:text-5xl lg:text-6xl text-cream font-bold">
-                PRONTA CONSEGNA
+                DIVANI SELEZIONATI
               </h2>
               <Star className="w-6 h-6 md:w-8 md:h-8 text-secondary" />
             </div>
             <p className="font-heading text-5xl md:text-7xl lg:text-8xl text-secondary font-bold">
-              FINO AL -70%
+              FINO AL -50%
             </p>
           </div>
 
@@ -128,7 +128,7 @@ const StoreGoogleDiscountBanner = ({ onOpenContact }: StoreGoogleDiscountBannerP
               className="bg-secondary hover:bg-teal-light text-background text-lg md:text-xl px-10 md:px-14 py-6 md:py-7 font-bold uppercase tracking-wide shadow-teal glow-teal transition-all hover:scale-105"
             >
               <Tag className="w-5 h-5 mr-2" />
-              Blocca Ora l'Offerta -70%
+              Blocca Ora l'Offerta -50%
             </Button>
           </div>
 
