@@ -13,7 +13,6 @@ import {
 } from "lucide-react";
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeFooter from "@/components/bemade/BeMadeFooter";
-import EicForm from "@/components/bemade/EicForm";
 import { Button } from "@/components/ui/button";
 import infinityImg from "@/assets/divani/infinity.jpg";
 
@@ -137,7 +136,7 @@ const ShowroomArcore = () => {
                     </p>
                   </div>
 
-                  <EicForm slug="bemade-nuovo" title="Prenota la Tua Visita Gratuita — Showroom Arcore" />
+                  <iframe title="Prenotazione appuntamento" src="https://app.ediliziaincloud.com/prenota/arcore" width="100%" height="760" style={{ border: 0, borderRadius: 12, overflow: "hidden" }} loading="lazy" />
 
                   <div className="mt-4 flex items-center justify-center gap-2 border-t border-border pt-4 text-xs text-cream/60">
                     <Clock className="h-4 w-4 text-secondary" aria-hidden="true" />
