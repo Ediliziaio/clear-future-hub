@@ -10,6 +10,7 @@ import DemandgenGoogle from "./pages/DemandgenGoogle";
 import LettiMaterassi from "./pages/LettiMaterassi";
 import RestauroDivano from "./pages/RestauroDivano";
 import ShowroomArcore from "./pages/ShowroomArcore";
+import Showroom from "./pages/Showroom";
 import GrazieStore from "./pages/GrazieStore";
 import GrazieRestauro from "./pages/GrazieRestauro";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
@@ -33,6 +34,8 @@ const App = () => (
             <Route path="/letti-materassi" element={<LettiMaterassi />} />
             <Route path="/restauro-google" element={<RestauroDivano />} />
             <Route path="/showroom-arcore" element={<ShowroomArcore />} />
+            <Route path="/showroom-meda" element={<ShowroomArcore showroom="meda" />} />
+            <Route path="/showroom" element={<Showroom />} />
             <Route path="/grazie-store" element={<GrazieStore />} />
             <Route path="/grazie-restauro" element={<GrazieRestauro />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />

@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { Link } from "react-router-dom";
 import {
   ArrowRight,
   CalendarCheck,
@@ -15,10 +16,7 @@ import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import { Button } from "@/components/ui/button";
 import infinityImg from "@/assets/divani/infinity.jpg";
-
-const APPOINTMENT_CTA = "Fissa il Tuo Appuntamento in Showroom ad Arcore";
-const ARCORE_MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=BeMade+Via+Felice+Matteucci+50+Arcore+MB";
+import { showrooms, type ShowroomId } from "@/lib/showrooms";
 
 const visitBenefits = [
   "Consulenza gratuita e senza impegno",
@@ -26,7 +24,9 @@ const visitBenefits = [
   "Garanzia 10 anni sulla struttura",
 ];
 
-const ShowroomArcore = () => {
+const ShowroomArcore = ({ showroom = "arcore" }: { showroom?: ShowroomId }) => {
+  const location = showrooms[showroom];
+  const appointmentCta = `Fissa il Tuo Appuntamento in Showroom ${location.preposition}`;
   const scrollToForm = () => {
     document.getElementById("showroom")?.scrollIntoView({
       behavior: "smooth",
@@ -37,12 +37,12 @@ const ShowroomArcore = () => {
   return (
     <>
       <Helmet>
-        <title>Divani ad Arcore con Sconti fino al 50% | BeMade</title>
+        <title>{`Divani ${location.preposition} con Sconti fino al 50% | BeMade`}</title>
         <meta
           name="description"
-          content="Fissa il tuo appuntamento nello showroom BeMade di Arcore. Divani artigianali Made in Brianza con sconti fino al 50% sui modelli selezionati, solo fino a fine mese."
+          content={`Fissa il tuo appuntamento nello showroom BeMade di ${location.name}. Divani artigianali Made in Brianza con sconti fino al 50% sui modelli selezionati, solo fino a fine mese.`}
         />
-        <link rel="canonical" href="https://www.bemade.shop/showroom-arcore" />
+        <link rel="canonical" href={`https://www.bemade.shop${location.path}`} />
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground">
@@ -59,7 +59,7 @@ const ShowroomArcore = () => {
           navItems={[
             { label: "Offerta", id: "offerta" },
             { label: "Vantaggi", id: "vantaggi" },
-            { label: "Showroom Arcore", id: "dove-siamo" },
+            { label: `Showroom ${location.name}`, id: "dove-siamo" },
           ]}
         />
 
@@ -73,7 +73,7 @@ const ShowroomArcore = () => {
                 <div>
                   <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-secondary/30 bg-secondary/10 px-3 py-1.5 text-xs font-medium uppercase tracking-wider text-secondary md:text-sm">
                     <MapPin className="h-4 w-4" aria-hidden="true" />
-                    Showroom BeMade · Arcore
+                    Showroom BeMade · {location.name}
                   </div>
 
                   <h1 className="font-heading text-4xl leading-[1.05] text-cream md:text-5xl lg:text-6xl">
@@ -81,7 +81,7 @@ const ShowroomArcore = () => {
                   </h1>
 
                   <p className="mt-5 max-w-xl text-lg leading-relaxed text-cream/80 md:text-xl">
-                    Vieni a provarli ad Arcore: un consulente ti aiuta a scegliere modello, misure e rivestimento, senza impegno.
+                    Vieni a provarli {location.preposition}: un consulente ti aiuta a scegliere modello, misure e rivestimento, senza impegno.
                   </p>
 
                   <div className="relative mt-6 overflow-hidden rounded-2xl border border-border bg-card">
@@ -116,7 +116,7 @@ const ShowroomArcore = () => {
                     className="mt-7 h-auto min-h-14 w-full whitespace-normal bg-primary px-5 py-4 text-center text-base font-semibold leading-snug text-cream hover:bg-bordeaux-light md:w-auto md:text-lg"
                   >
                     <CalendarCheck className="mr-2 h-5 w-5 shrink-0" aria-hidden="true" />
-                    {APPOINTMENT_CTA}
+                    {appointmentCta}
                   </Button>
                   <p className="mt-3 text-xs text-cream/55 md:text-sm">
                     Appuntamento gratuito · Nessun obbligo di acquisto
@@ -132,11 +132,26 @@ const ShowroomArcore = () => {
                       Fissa il Tuo Appuntamento
                     </h2>
                     <p className="mt-2 text-sm leading-relaxed text-cream/65">
-                      Lascia i tuoi dati: ti ricontattiamo per concordare giorno e orario della visita ad Arcore.
+                      {location.calendarUrl
+                        ? `Scegli giorno e orario per la tua visita ${location.preposition}.`
+                        : `Contattaci per concordare giorno e orario della visita ${location.preposition}.`}
                     </p>
                   </div>
 
-                  <iframe title="Prenotazione appuntamento" src="https://app.ediliziaincloud.com/prenota/arcore" width="100%" height="760" style={{ border: 0, borderRadius: 12, overflow: "hidden" }} loading="lazy" />
+                  {location.calendarUrl ? (
+                    <iframe title="Prenotazione appuntamento" src={location.calendarUrl} width="100%" height="760" className="overflow-hidden rounded-lg border-0" loading="lazy" />
+                  ) : (
+                    <div className="py-6 text-center">
+                      <p className="mb-5 text-sm text-muted-foreground">Prenota la tua visita gratuita chiamando lo showroom.</p>
+                      <Button asChild size="lg" className="w-full">
+                        <a href={location.phone}><Phone aria-hidden="true" />Chiama {location.name}</a>
+                      </Button>
+                    </div>
+                  )}
+
+                  <Button asChild variant="link" className="mt-3 w-full text-foreground">
+                    <Link to="/showroom">Scegli un altro showroom <ArrowRight aria-hidden="true" /></Link>
+                  </Button>
 
                   <div className="mt-4 flex items-center justify-center gap-2 border-t border-border pt-4 text-xs text-cream/60">
                     <Clock className="h-4 w-4 text-secondary" aria-hidden="true" />
@@ -152,12 +167,12 @@ const ShowroomArcore = () => {
               <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-3">
                 <div className="rounded-xl border border-border bg-background/60 p-5">
                   <MapPin className="mb-3 h-6 w-6 text-primary" aria-hidden="true" />
-                  <h2 className="font-heading text-xl text-cream">Showroom Arcore</h2>
+                  <h2 className="font-heading text-xl text-cream">Showroom {location.name}</h2>
                   <p className="mt-2 text-sm leading-relaxed text-cream/65">
-                    Via Felice Matteucci, 50<br />20862 Arcore (MB)
+                    {location.address}<br />{location.city}
                   </p>
                   <a
-                    href={ARCORE_MAPS_URL}
+                    href={location.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-3 inline-flex min-h-11 items-center gap-1 text-sm font-medium text-secondary hover:text-teal-light"
@@ -190,14 +205,14 @@ const ShowroomArcore = () => {
                   className="h-auto min-h-14 w-full whitespace-normal bg-primary px-6 py-4 text-base font-semibold text-cream hover:bg-bordeaux-light sm:w-auto"
                 >
                   <CalendarCheck className="mr-2 h-5 w-5 shrink-0" aria-hidden="true" />
-                  {APPOINTMENT_CTA}
+                  {appointmentCta}
                 </Button>
                 <a
-                  href="tel:+393400567815"
+                  href={location.phone}
                   className="inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-md border border-border px-6 py-3 text-base text-cream transition-colors hover:border-secondary/50 hover:bg-secondary/10 sm:w-auto"
                 >
                   <Phone className="h-5 w-5 text-secondary" aria-hidden="true" />
-                  Chiama Arcore
+                  Chiama {location.name}
                 </a>
               </div>
             </div>
