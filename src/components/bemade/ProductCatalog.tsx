@@ -46,9 +46,13 @@ interface Product {
 
 interface ProductCatalogProps {
   onOpenContact: () => void;
+  heading?: string;
+  eyebrow?: string;
+  bookingSectionId?: string;
+  contactLabel?: string;
 }
 
-const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
+const ProductCatalog = ({ onOpenContact, heading, eyebrow = "La Collezione 2025", bookingSectionId = "showroom", contactLabel = "Richiedi Preventivo" }: ProductCatalogProps) => {
   const { ref, isInView } = useInView({ threshold: 0.05 });
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
@@ -515,15 +519,14 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
                 isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
             >
-              La Collezione 2025
+              {eyebrow}
             </p>
             <h2 
               className={`font-heading text-2xl md:text-4xl lg:text-5xl text-cream mb-4 md:mb-6 transition-all duration-700 delay-100 ${
                 isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
             >
-            20 Capolavori Per 20 Modi Diversi di{" "}
-              <span className="text-primary">Vivere il Relax</span>
+              {heading ?? <>20 Capolavori Per 20 Modi Diversi di{" "}<span className="text-primary">Vivere il Relax</span></>}
             </h2>
             <p 
               className={`text-base md:text-lg text-cream/60 transition-all duration-700 delay-200 ${
@@ -754,14 +757,14 @@ const ProductCatalog = ({ onOpenContact }: ProductCatalogProps) => {
                     className="w-full md:flex-1 bg-primary hover:bg-bordeaux-light text-cream glow-bordeaux min-h-[52px]"
                   >
                     <Phone className="w-4 h-4 mr-2" />
-                    Richiedi Preventivo
+                    {contactLabel}
                   </Button>
                   <Button 
                     variant="outline"
                     size="lg"
                     onClick={() => {
                       closeProductModal();
-                      document.getElementById("showroom")?.scrollIntoView({ behavior: "smooth" });
+                      document.getElementById(bookingSectionId)?.scrollIntoView({ behavior: "smooth" });
                     }}
                     className="w-full md:flex-1 border-secondary/30 text-cream hover:bg-secondary/10 min-h-[52px]"
                   >
