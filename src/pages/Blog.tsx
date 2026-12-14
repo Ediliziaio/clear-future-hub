@@ -159,7 +159,7 @@ const Blog = () => {
               <div className="relative h-56 md:h-full overflow-hidden">
                 <img
                   src={featured.image}
-                  alt={featured.title}
+                  alt={featured.imageAlt ?? featured.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <Badge className="absolute top-4 left-4 bg-primary text-primary-foreground border-transparent">
@@ -209,7 +209,7 @@ const Blog = () => {
                   <div className="relative h-48 overflow-hidden">
                     <img
                       src={article.image}
-                      alt={article.title}
+                      alt={article.imageAlt ?? article.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"
                     />
