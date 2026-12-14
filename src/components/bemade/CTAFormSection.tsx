@@ -118,7 +118,7 @@ const CTAFormSection = () => {
               <span>+39 0362-1583295</span>
             </a>
             <a 
-              href="https://wa.me/393400567815"
+              href="https://wa.me/393773060029"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-secondary/10 border border-secondary/30 rounded-full px-6 py-3 text-cream hover:bg-secondary/20 transition-colors min-h-[48px]"

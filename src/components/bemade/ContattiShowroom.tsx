@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { showrooms } from "@/lib/showrooms";
 
-const WHATSAPP_URL = "https://wa.me/393400567815";
+const WHATSAPP_URL = "https://wa.me/393773060029";
 const EMAIL = "info@bemade.it";
 
 interface ContattiShowroomProps {

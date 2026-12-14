@@ -54,7 +54,7 @@ const BlogCTA = ({
                   Chiama
                 </a>
                 <a
-                  href="https://wa.me/393400567815"
+                  href="https://wa.me/393773060029"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 bg-card border border-border hover:border-secondary/40 text-cream font-body font-medium rounded-full px-4 py-3 transition-colors min-h-[48px]"

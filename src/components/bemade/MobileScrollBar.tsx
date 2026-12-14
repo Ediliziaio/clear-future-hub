@@ -51,7 +51,7 @@ const MobileScrollBar = ({ discountPercent = 50 }: MobileScrollBarProps) => {
 
             {/* WhatsApp */}
             <a
-              href="https://wa.me/393400567815"
+              href="https://wa.me/393773060029"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center w-10 h-10 rounded-full bg-secondary hover:bg-secondary/80 transition-colors"

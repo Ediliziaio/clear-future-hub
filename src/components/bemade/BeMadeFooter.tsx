@@ -136,7 +136,7 @@ const BeMadeFooter = () => {
                 <span>Chiama</span>
               </a>
               <a 
-                href="https://wa.me/393400567815"
+                href="https://wa.me/393773060029"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 md:flex-none inline-flex items-center justify-center gap-2 bg-secondary/10 border border-secondary/30 rounded-full px-4 py-2.5 text-cream text-sm hover:bg-secondary/20 transition-colors min-h-[44px]"

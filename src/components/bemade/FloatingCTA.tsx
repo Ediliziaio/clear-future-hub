@@ -35,7 +35,7 @@ const FloatingCTA = () => {
 
           {/* WhatsApp */}
           <a
-            href="https://wa.me/393400567815"
+            href="https://wa.me/393773060029"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 md:gap-3 bg-card border border-border rounded-full pl-3 md:pl-4 pr-4 md:pr-5 py-2.5 md:py-3 text-cream shadow-lg hover:border-secondary/50 transition-all min-h-[48px]"
