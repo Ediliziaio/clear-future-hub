@@ -19,7 +19,7 @@ export const showrooms = {
     city: "20821 Meda (MB)",
     phone: "tel:+3903621583295",
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=BeMade+Via+Marco+Polo+37+Meda+MB",
-    calendarUrl: null,
+    calendarUrl: "https://app.ediliziaincloud.com/prenota/meda",
   },
 } as const;
 
