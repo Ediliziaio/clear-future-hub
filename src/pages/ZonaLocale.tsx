@@ -47,7 +47,7 @@ const ZonaLocale = () => {
     { voce: "Azienda", valore: "BeMade — divani artigianali su misura, produzione diretta" },
     { voce: "Showroom più vicino", valore: `${showroom.name}, ${showroom.address}, ${showroom.city}` },
     { voce: `Distanza da ${zona.nome}`, valore: `${zona.tempo} in auto` },
-    { voce: "Orari", valore: `Tutti i giorni, ${showroomOffers.opensAt}–${showroomOffers.closesAt}` },
+    { voce: "Orari", valore: `Aperto tutti i giorni — ${showroom.hours.join("; ")}` },
     { voce: "Telefono", valore: showroom.phone.replace("tel:", "") },
     { voce: "Consegna e montaggio", valore: `${zona.nome} e tutta la Lombardia` },
   ];
@@ -260,10 +260,17 @@ const ZonaLocale = () => {
                         {zona.tempo} da {zona.nome}
                       </span>
                     </div>
-                    <div className="flex items-center gap-3 text-sm text-cream/70">
-                      <Clock className="h-5 w-5 flex-shrink-0 text-secondary" aria-hidden="true" />
+                    <div className="flex items-start gap-3 text-sm text-cream/70">
+                      <Clock
+                        className="mt-0.5 h-5 w-5 flex-shrink-0 text-secondary"
+                        aria-hidden="true"
+                      />
                       <span>
-                        Tutti i giorni {showroomOffers.opensAt}–{showroomOffers.closesAt}
+                        {showroom.hours.map((riga) => (
+                          <span key={riga} className="block">
+                            {riga}
+                          </span>
+                        ))}
                       </span>
                     </div>
                   </div>

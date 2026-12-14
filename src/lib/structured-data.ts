@@ -7,19 +7,28 @@ const GEO: Record<ShowroomId, { lat: number; lng: number; cap: string; comune: s
   arcore: { lat: 45.6275, lng: 9.32, cap: "20862", comune: "Arcore" },
 };
 
-const orariApertura = {
+const INFRASETTIMANALI = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+const WEEKEND = ["Saturday", "Sunday"];
+
+const fascia = (dayOfWeek: string[], opens: string, closes: string) => ({
   "@type": "OpeningHoursSpecification",
-  dayOfWeek: [
-    "Monday",
-    "Tuesday",
-    "Wednesday",
-    "Thursday",
-    "Friday",
-    "Saturday",
-    "Sunday",
+  dayOfWeek,
+  opens,
+  closes,
+});
+
+/**
+ * Gli orari differiscono fra i due showroom: Meda osserva la pausa pranzo
+ * infrasettimanale, Arcore e aperto a orario continuato. Devono restare
+ * allineati a `showrooms[id].hours`.
+ */
+const orariApertura: Record<ShowroomId, ReturnType<typeof fascia>[]> = {
+  arcore: [fascia([...INFRASETTIMANALI, ...WEEKEND], "10:00", "19:00")],
+  meda: [
+    fascia(INFRASETTIMANALI, "09:00", "12:30"),
+    fascia(INFRASETTIMANALI, "14:00", "19:00"),
+    fascia(WEEKEND, "10:00", "19:00"),
   ],
-  opens: "10:00",
-  closes: "19:00",
 };
 
 /** Province lombarde in cui consegniamo e montiamo. */
@@ -66,7 +75,7 @@ export const showroomSchema = (id: ShowroomId) => {
       latitude: geo.lat,
       longitude: geo.lng,
     },
-    openingHoursSpecification: orariApertura,
+    openingHoursSpecification: orariApertura[id],
     areaServed: areaServita,
     hasMap: showroom.mapsUrl,
     parentOrganization: { "@id": `${SITE_URL}#organizzazione` },

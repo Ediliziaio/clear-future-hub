@@ -169,10 +169,17 @@ const DivaniSuMisura = () => {
                           <p className="text-xs text-cream/60">{showroom.city}</p>
                         </div>
                       </div>
-                      <div className="flex items-center gap-3 mb-5 text-sm text-cream/70">
-                        <Clock className="h-5 w-5 flex-shrink-0 text-secondary" aria-hidden="true" />
+                      <div className="flex items-start gap-3 mb-5 text-sm text-cream/70">
+                        <Clock
+                          className="mt-0.5 h-5 w-5 flex-shrink-0 text-secondary"
+                          aria-hidden="true"
+                        />
                         <span>
-                          Tutti i giorni {showroomOffers.opensAt}–{showroomOffers.closesAt}
+                          {showroom.hours.map((riga) => (
+                            <span key={riga} className="block">
+                              {riga}
+                            </span>
+                          ))}
                         </span>
                       </div>
                       <div className="flex flex-col gap-3">

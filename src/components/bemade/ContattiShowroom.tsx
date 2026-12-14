@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { showrooms } from "@/lib/showrooms";
-import { showroomOffers } from "@/lib/showroom-offers";
 
 const WHATSAPP_URL = "https://wa.me/393400567815";
 const EMAIL = "info@bemade.it";
@@ -50,9 +49,18 @@ const ContattiShowroom = ({ preposizione }: ContattiShowroomProps) => (
                   <Phone className="h-5 w-5 flex-shrink-0 text-primary" aria-hidden="true" />
                   {showroom.phone.replace("tel:", "")}
                 </a>
-                <span className="flex items-center gap-3 text-sm text-cream/70">
-                  <Clock className="h-5 w-5 flex-shrink-0 text-secondary" aria-hidden="true" />
-                  Tutti i giorni {showroomOffers.opensAt}–{showroomOffers.closesAt}
+                <span className="flex items-start gap-3 text-sm text-cream/70">
+                  <Clock
+                    className="mt-0.5 h-5 w-5 flex-shrink-0 text-secondary"
+                    aria-hidden="true"
+                  />
+                  <span>
+                    {showroom.hours.map((riga) => (
+                      <span key={riga} className="block">
+                        {riga}
+                      </span>
+                    ))}
+                  </span>
                 </span>
               </address>
 

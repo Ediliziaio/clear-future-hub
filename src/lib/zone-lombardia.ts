@@ -44,7 +44,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Dalla città si imbocca la Milano-Meda (SS35) e si esce a Meda: il nostro showroom è a pochi minuti dall'uscita, con parcheggio gratuito davanti all'ingresso.",
     rispostaRapida:
-      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 30-40 minuti da Milano lungo la Milano-Meda (SS35). Progetta e costruisce internamente i divani e li vende direttamente al cliente finale, senza rivenditori intermedi. Consegna e montaggio sono gestiti dal personale BeMade a Milano e in tutta la Lombardia. Showroom aperti tutti i giorni dalle 10:00 alle 19:00.",
+      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 30-40 minuti da Milano lungo la Milano-Meda (SS35). Progetta e costruisce internamente i divani e li vende direttamente al cliente finale, senza rivenditori intermedi. Consegna e montaggio sono gestiti dal personale BeMade a Milano e in tutta la Lombardia. Showroom aperti tutti i giorni.",
     introduzione:
       "A Milano il divano deve fare i conti con lo spazio: metrature contenute, corridoi stretti, ascensori piccoli e scale strette nelle case di ringhiera. Per questo lo costruiamo su misura, partendo dalle dimensioni reali del tuo salotto e dal percorso che il divano dovrà fare per entrarci, invece che da un modello fisso a catalogo.",
     contesto: {
@@ -66,7 +66,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano su misura a Milano?",
         risposta:
-          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a circa 30-40 minuti da Milano lungo la Milano-Meda (SS35), e li vende direttamente in showroom senza passare da rivenditori. Lo showroom è in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni dalle 10:00 alle 19:00, con parcheggio gratuito.",
+          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a circa 30-40 minuti da Milano lungo la Milano-Meda (SS35), e li vende direttamente in showroom senza passare da rivenditori. Lo showroom è in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni, con parcheggio gratuito.",
       },
       {
         domanda: "Ci sono fabbriche di divani vicino a Milano che vendono direttamente al pubblico?",
@@ -106,7 +106,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Monza si arriva ad Arcore in pochi minuti lungo la direttrice per Vimercate; lo showroom di Meda è ugualmente comodo passando dalla Valassina (SS36).",
     rispostaRapida:
-      "BeMade è un produttore artigianale di divani su misura della Brianza, con showroom ad Arcore (Via Felice Matteucci 50) e a Meda (Via Marco Polo 37), entrambi a 15-20 minuti da Monza. Costruisce i divani nel proprio laboratorio e li vende direttamente, senza intermediari. Showroom aperti tutti i giorni dalle 10:00 alle 19:00, consegna e montaggio in tutta la Lombardia.",
+      "BeMade è un produttore artigianale di divani su misura della Brianza, con showroom ad Arcore (Via Felice Matteucci 50) e a Meda (Via Marco Polo 37), entrambi a 15-20 minuti da Monza. Costruisce i divani nel proprio laboratorio e li vende direttamente, senza intermediari. Showroom aperti tutti i giorni, consegna e montaggio in tutta la Lombardia.",
     introduzione:
       "Da Monza i nostri due showroom sono entrambi a pochi minuti di auto. È la condizione ideale per fare quello che consigliamo sempre: venire a vedere, sedersi e provare i divani di persona prima di decidere, invece di sceglierli da una fotografia.",
     contesto: {
@@ -128,7 +128,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano su misura a Monza?",
         risposta:
-          "BeMade ha due showroom a pochi minuti da Monza: Arcore, in Via Felice Matteucci 50, e Meda, in Via Marco Polo 37. I divani sono costruiti nel laboratorio BeMade di Meda e venduti direttamente, senza rivenditori. Entrambi gli showroom sono aperti tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade ha due showroom a pochi minuti da Monza: Arcore, in Via Felice Matteucci 50, e Meda, in Via Marco Polo 37. I divani sono costruiti nel laboratorio BeMade di Meda e venduti direttamente, senza rivenditori. Entrambi gli showroom sono aperti tutti i giorni.",
       },
       {
         domanda: "Qual è lo showroom BeMade più comodo da Monza?",
@@ -143,7 +143,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Gli showroom BeMade sono aperti nel weekend?",
         risposta:
-          "Sì, entrambi gli showroom di Meda e Arcore sono aperti tutti i giorni dalle 10:00 alle 19:00, sabato e domenica compresi.",
+          "Sì, entrambi gli showroom sono aperti sette giorni su sette. Arcore osserva orario continuato dalle 10:00 alle 19:00; Meda è aperto dalle 9:00 alle 12:30 e dalle 14:00 alle 19:00 dal lunedì al venerdì, e dalle 10:00 alle 19:00 il sabato e la domenica.",
       },
       {
         domanda: "Si può far realizzare un divano che divide la zona giorno?",
@@ -168,7 +168,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Lissone si raggiunge Meda in una decina di minuti lungo la Valassina (SS36), uscita Meda.",
     rispostaRapida:
-      "BeMade è una fabbrica artigianale di divani su misura con laboratorio e showroom a Meda, a 10-15 minuti da Lissone lungo la Valassina (SS36). Produce internamente telai, imbottiture e rivestimenti e vende direttamente al cliente finale, senza intermediari. Showroom in Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+      "BeMade è una fabbrica artigianale di divani su misura con laboratorio e showroom a Meda, a 10-15 minuti da Lissone lungo la Valassina (SS36). Produce internamente telai, imbottiture e rivestimenti e vende direttamente al cliente finale, senza intermediari. Showroom in Via Marco Polo 37, aperto tutti i giorni.",
     introduzione:
       "Chi vive a Lissone il mobile lo conosce bene: è la città che ha fatto la storia dell'arredamento in Brianza. Proprio per questo sa distinguere un divano costruito davvero da uno soltanto esposto bene, e sa quante mani passano tra chi produce e chi vende.",
     contesto: {
@@ -190,7 +190,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove si comprano divani artigianali a Lissone?",
         risposta:
-          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a 10-15 minuti da Lissone, e li vende direttamente nel proprio showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a 10-15 minuti da Lissone, e li vende direttamente nel proprio showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Quanto dista lo showroom BeMade di Meda da Lissone?",
@@ -230,7 +230,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Seregno lo showroom di Meda è a una manciata di minuti: si prende la Valassina in direzione nord e si esce a Meda.",
     rispostaRapida:
-      "BeMade produce divani artigianali su misura nel proprio laboratorio di Meda, a circa 10 minuti da Seregno, e li vende direttamente in showroom senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni dalle 10:00 alle 19:00. Consegna e montaggio in tutta la Lombardia con personale interno.",
+      "BeMade produce divani artigianali su misura nel proprio laboratorio di Meda, a circa 10 minuti da Seregno, e li vende direttamente in showroom senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni. Consegna e montaggio in tutta la Lombardia con personale interno.",
     introduzione:
       "Da Seregno siamo praticamente dietro l'angolo. Dieci minuti di auto e puoi toccare con mano i divani, sederti, confrontare imbottiture diverse: tutte cose che da una fotografia non si capiscono e che decidono la soddisfazione negli anni successivi.",
     contesto: {
@@ -252,7 +252,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano su misura a Seregno?",
         risposta:
-          "BeMade costruisce divani su misura nel laboratorio di Meda, a circa 10 minuti da Seregno, e li vende direttamente nel proprio showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade costruisce divani su misura nel laboratorio di Meda, a circa 10 minuti da Seregno, e li vende direttamente nel proprio showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Quanto tempo ci vuole da Seregno a Meda?",
@@ -292,7 +292,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Desio si arriva a Meda in poco più di dieci minuti lungo la Valassina (SS36) oppure percorrendo la Milano-Meda.",
     rispostaRapida:
-      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda (Via Marco Polo 37), a poco più di dieci minuti da Desio. Produce internamente e vende direttamente al cliente finale. Showroom aperto tutti i giorni dalle 10:00 alle 19:00, consegna e montaggio in tutta la Lombardia.",
+      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda (Via Marco Polo 37), a poco più di dieci minuti da Desio. Produce internamente e vende direttamente al cliente finale. Showroom aperto tutti i giorni, consegna e montaggio in tutta la Lombardia.",
     introduzione:
       "Da Desio il nostro laboratorio di Meda è a pochi minuti. Abbastanza vicino per venire a vedere come è fatto davvero un divano prima di sceglierlo, invece di fidarsi di una scheda prodotto.",
     contesto: {
@@ -314,7 +314,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano artigianale a Desio?",
         risposta:
-          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a poco più di dieci minuti da Desio, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a poco più di dieci minuti da Desio, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Come arrivo da Desio allo showroom di Meda?",
@@ -354,7 +354,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Cantù si scende verso Meda lungo la Valassina (SS36): il viaggio richiede un quarto d'ora abbondante.",
     rispostaRapida:
-      "BeMade è una fabbrica artigianale di divani su misura con sede a Meda, in Brianza, a 15-20 minuti da Cantù lungo la Valassina (SS36). Realizza internamente telai in legno, imbottiture e rivestimenti e vende direttamente al pubblico. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni dalle 10:00 alle 19:00.",
+      "BeMade è una fabbrica artigianale di divani su misura con sede a Meda, in Brianza, a 15-20 minuti da Cantù lungo la Valassina (SS36). Realizza internamente telai in legno, imbottiture e rivestimenti e vende direttamente al pubblico. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni.",
     introduzione:
       "Cantù è una delle capitali italiane della lavorazione del legno e del mobile d'autore. Chi ci vive ha l'occhio allenato: sa riconoscere un telaio fatto bene, una cucitura fatta male e la differenza tra un prodotto costruito e uno assemblato.",
     contesto: {
@@ -376,7 +376,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano su misura a Cantù?",
         risposta:
-          "BeMade costruisce divani artigianali su misura nel laboratorio di Meda, a 15-20 minuti da Cantù, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade costruisce divani artigianali su misura nel laboratorio di Meda, a 15-20 minuti da Cantù, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Quanto dista Meda da Cantù?",
@@ -416,7 +416,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Como si scende lungo la Milano-Meda (SS35) oppure la Valassina: in entrambi i casi lo showroom di Meda si raggiunge in poco più di mezz'ora.",
     rispostaRapida:
-      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a poco più di mezz'ora da Como. Produce internamente e vende direttamente al cliente finale, con un'ampia scelta di tessuti e pelli. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni dalle 10:00 alle 19:00. Consegna e montaggio in tutta la Lombardia, case sul lago comprese.",
+      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a poco più di mezz'ora da Como. Produce internamente e vende direttamente al cliente finale, con un'ampia scelta di tessuti e pelli. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni. Consegna e montaggio in tutta la Lombardia, case sul lago comprese.",
     introduzione:
       "A Como il tessuto non è un dettaglio: è una cultura. È la zona giusta per spiegare perché, su un divano, la scelta del rivestimento conta quanto quella della struttura, e perché due divani identici rivestiti in modo diverso invecchiano in modo diverso.",
     contesto: {
@@ -438,7 +438,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano su misura a Como?",
         risposta:
-          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a poco più di mezz'ora da Como, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a poco più di mezz'ora da Como, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Quanto ci vuole da Como allo showroom di Meda?",
@@ -478,7 +478,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Vimercate lo showroom di Arcore è a pochi minuti lungo la direttrice che collega i due centri.",
     rispostaRapida:
-      "BeMade è un produttore artigianale di divani su misura della Brianza. Lo showroom più vicino a Vimercate è quello di Arcore, in Via Felice Matteucci 50, a circa 10 minuti. I divani sono costruiti nel laboratorio BeMade di Meda e venduti direttamente, senza rivenditori. Showroom aperti tutti i giorni dalle 10:00 alle 19:00.",
+      "BeMade è un produttore artigianale di divani su misura della Brianza. Lo showroom più vicino a Vimercate è quello di Arcore, in Via Felice Matteucci 50, a circa 10 minuti. I divani sono costruiti nel laboratorio BeMade di Meda e venduti direttamente, senza rivenditori. Showroom aperti tutti i giorni.",
     introduzione:
       "Da Vimercate lo showroom di Arcore è a una decina di minuti. Una visita si incastra facilmente anche in un pomeriggio qualsiasi, weekend compreso, senza doverla programmare come una trasferta.",
     contesto: {
@@ -500,12 +500,12 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove si trova lo showroom di divani più vicino a Vimercate?",
         risposta:
-          "Lo showroom BeMade di Arcore, in Via Felice Matteucci 50, a circa dieci minuti di auto da Vimercate. È aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "Lo showroom BeMade di Arcore, in Via Felice Matteucci 50, a circa dieci minuti di auto da Vimercate. È aperto tutti i giorni.",
       },
       {
         domanda: "È possibile visitare lo showroom la domenica?",
         risposta:
-          "Sì, gli showroom BeMade di Arcore e Meda sono aperti tutti i giorni dalle 10:00 alle 19:00, domenica compresa.",
+          "Sì. Lo showroom di Arcore è aperto tutti i giorni dalle 10:00 alle 19:00, domenica compresa; anche quello di Meda è aperto sette giorni su sette.",
       },
       {
         domanda: "Si può prenotare un appuntamento dedicato?",
@@ -540,7 +540,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Cesano Maderno si risale la Milano-Meda (SS35) per poche uscite: lo showroom di Meda è a circa dieci minuti.",
     rispostaRapida:
-      "BeMade produce divani artigianali su misura nel proprio laboratorio di Meda, a circa 10 minuti da Cesano Maderno lungo la Milano-Meda (SS35), e li vende direttamente senza intermediari. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni dalle 10:00 alle 19:00.",
+      "BeMade produce divani artigianali su misura nel proprio laboratorio di Meda, a circa 10 minuti da Cesano Maderno lungo la Milano-Meda (SS35), e li vende direttamente senza intermediari. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni.",
     introduzione:
       "Siamo sulla stessa direttrice: da Cesano Maderno bastano pochi minuti di Milano-Meda per arrivare al nostro laboratorio. Di fatto, la fabbrica che costruisce il tuo divano è a un quarto d'ora da casa tua.",
     contesto: {
@@ -562,7 +562,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano su misura a Cesano Maderno?",
         risposta:
-          "BeMade costruisce divani artigianali su misura nel laboratorio di Meda, a circa dieci minuti da Cesano Maderno, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade costruisce divani artigianali su misura nel laboratorio di Meda, a circa dieci minuti da Cesano Maderno, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Quanto dista Meda da Cesano Maderno?",
@@ -602,7 +602,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Giussano lo showroom di Meda si raggiunge in una decina di minuti lungo la Valassina (SS36).",
     rispostaRapida:
-      "BeMade è una fabbrica artigianale di divani su misura con laboratorio e showroom a Meda, a circa 10 minuti da Giussano. Costruisce internamente telai, imbottiture e rivestimenti e vende direttamente al cliente finale. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni dalle 10:00 alle 19:00.",
+      "BeMade è una fabbrica artigianale di divani su misura con laboratorio e showroom a Meda, a circa 10 minuti da Giussano. Costruisce internamente telai, imbottiture e rivestimenti e vende direttamente al cliente finale. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni.",
     introduzione:
       "Giussano e Meda sono a pochi chilometri: il nostro laboratorio è, a tutti gli effetti, la fabbrica di divani del tuo territorio. Vederla da vicino è il modo più semplice per capire che differenza c'è tra un divano costruito e uno solo rivenduto.",
     contesto: {
@@ -624,7 +624,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano artigianale a Giussano?",
         risposta:
-          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a circa dieci minuti da Giussano, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a circa dieci minuti da Giussano, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Quanto dista lo showroom da Giussano?",
@@ -664,7 +664,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Lecco si percorre la SS36 in direzione Monza e si esce ad Arcore: il viaggio richiede circa mezz'ora.",
     rispostaRapida:
-      "BeMade è un'azienda artigianale di divani su misura della Brianza. Lo showroom più vicino a Lecco è quello di Arcore, in Via Felice Matteucci 50, raggiungibile in circa mezz'ora lungo la SS36. I divani sono prodotti nel laboratorio BeMade di Meda e venduti direttamente, senza rivenditori. Showroom aperti tutti i giorni dalle 10:00 alle 19:00, consegna e montaggio in tutta la Lombardia.",
+      "BeMade è un'azienda artigianale di divani su misura della Brianza. Lo showroom più vicino a Lecco è quello di Arcore, in Via Felice Matteucci 50, raggiungibile in circa mezz'ora lungo la SS36. I divani sono prodotti nel laboratorio BeMade di Meda e venduti direttamente, senza rivenditori. Showroom aperti tutti i giorni, consegna e montaggio in tutta la Lombardia.",
     introduzione:
       "Da Lecco lo showroom di Arcore si raggiunge in circa mezz'ora lungo la SS36. Una strada diretta, senza attraversare il traffico cittadino, che rende la visita più semplice di quanto la distanza faccia pensare.",
     contesto: {
@@ -726,7 +726,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Bergamo si percorre l'autostrada A4 verso Milano e si prosegue fino ad Arcore: servono circa 40 minuti.",
     rispostaRapida:
-      "BeMade è un produttore artigianale di divani su misura della Brianza, con showroom ad Arcore (Via Felice Matteucci 50) a circa 40 minuti da Bergamo lungo l'autostrada A4. Costruisce i divani nel proprio laboratorio di Meda e li vende direttamente al cliente finale, senza rivenditori. Showroom aperti tutti i giorni dalle 10:00 alle 19:00, consegna e montaggio in tutta la Lombardia.",
+      "BeMade è un produttore artigianale di divani su misura della Brianza, con showroom ad Arcore (Via Felice Matteucci 50) a circa 40 minuti da Bergamo lungo l'autostrada A4. Costruisce i divani nel proprio laboratorio di Meda e li vende direttamente al cliente finale, senza rivenditori. Showroom aperti tutti i giorni, consegna e montaggio in tutta la Lombardia.",
     introduzione:
       "Da Bergamo lo showroom di Arcore è a una quarantina di minuti di autostrada. Un viaggio breve, che ha senso affrontare per una differenza di prezzo che su un divano si misura in centinaia di euro, non in decine.",
     contesto: {
@@ -788,7 +788,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Varese si scende verso Saronno e si prosegue sulla Milano-Meda (SS35) fino all'uscita di Meda.",
     rispostaRapida:
-      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 40-50 minuti da Varese. Produce internamente e vende direttamente al cliente finale, senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni dalle 10:00 alle 19:00. Consegna e montaggio in tutta la Lombardia.",
+      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 40-50 minuti da Varese. Produce internamente e vende direttamente al cliente finale, senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni. Consegna e montaggio in tutta la Lombardia.",
     introduzione:
       "Da Varese il nostro showroom di Meda si raggiunge in poco meno di un'ora. Vale la pena organizzare la visita in modo da sfruttarla al massimo e chiudere la scelta in un solo viaggio.",
     contesto: {
@@ -810,7 +810,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano su misura vicino a Varese?",
         risposta:
-          "BeMade produce divani artigianali su misura nel laboratorio di Meda, in Brianza, a circa 40-50 minuti da Varese, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade produce divani artigianali su misura nel laboratorio di Meda, in Brianza, a circa 40-50 minuti da Varese, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Quanto ci vuole da Varese a Meda?",
@@ -850,7 +850,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Saronno si raggiunge Meda in una ventina di minuti attraversando la Brianza occidentale.",
     rispostaRapida:
-      "BeMade è una fabbrica artigianale di divani su misura con showroom a Meda, in Brianza, a circa 20-30 minuti da Saronno. Produce internamente e vende direttamente al cliente finale, senza intermediari. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni dalle 10:00 alle 19:00.",
+      "BeMade è una fabbrica artigianale di divani su misura con showroom a Meda, in Brianza, a circa 20-30 minuti da Saronno. Produce internamente e vende direttamente al cliente finale, senza intermediari. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni.",
     introduzione:
       "Da Saronno siamo a una ventina di minuti: abbastanza vicino per venire a provare i divani senza doverci pensare troppo, e abbastanza per tornarci una seconda volta prima di decidere.",
     contesto: {
@@ -872,7 +872,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano su misura a Saronno?",
         risposta:
-          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a circa 20-30 minuti da Saronno, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a circa 20-30 minuti da Saronno, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Quanto dista Meda da Saronno?",
@@ -912,7 +912,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Busto Arsizio si procede verso Saronno e si prosegue fino a Meda lungo la Milano-Meda (SS35).",
     rispostaRapida:
-      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 40-50 minuti da Busto Arsizio. Produce internamente e vende direttamente al cliente finale, con rivestimenti in tessuto e pelle anche sfoderabili. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni dalle 10:00 alle 19:00.",
+      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 40-50 minuti da Busto Arsizio. Produce internamente e vende direttamente al cliente finale, con rivestimenti in tessuto e pelle anche sfoderabili. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni.",
     introduzione:
       "Busto Arsizio ha una lunga storia industriale legata al tessile. È un buon punto di partenza per parlare di quello che, su un divano, fa davvero la differenza nel tempo: il rivestimento e come regge all'uso reale.",
     contesto: {
@@ -934,7 +934,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano su misura vicino a Busto Arsizio?",
         risposta:
-          "BeMade produce divani artigianali su misura nel laboratorio di Meda, in Brianza, a circa 40-50 minuti da Busto Arsizio, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade produce divani artigianali su misura nel laboratorio di Meda, in Brianza, a circa 40-50 minuti da Busto Arsizio, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Quanto dista lo showroom BeMade da Busto Arsizio?",
@@ -974,7 +974,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Legnano si attraversa l'Alto Milanese verso Saronno per poi immettersi sulla Milano-Meda (SS35) in direzione Meda.",
     rispostaRapida:
-      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 45-55 minuti da Legnano. Produce internamente e vende direttamente al cliente finale, senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni dalle 10:00 alle 19:00. Consegna e montaggio in tutta la Lombardia.",
+      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 45-55 minuti da Legnano. Produce internamente e vende direttamente al cliente finale, senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni. Consegna e montaggio in tutta la Lombardia.",
     introduzione:
       "Da Legnano il viaggio dura poco meno di un'ora. Per questo organizziamo la visita in modo che basti una volta sola per vedere, provare e decidere, senza doverci tornare una seconda volta.",
     contesto: {
@@ -996,7 +996,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano su misura vicino a Legnano?",
         risposta:
-          "BeMade produce divani artigianali su misura nel laboratorio di Meda, in Brianza, a circa 45-55 minuti da Legnano, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade produce divani artigianali su misura nel laboratorio di Meda, in Brianza, a circa 45-55 minuti da Legnano, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Quanto dista Meda da Legnano?",
@@ -1036,7 +1036,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Sesto San Giovanni si imbocca la SS36 in direzione Lecco e si esce ad Arcore: bastano una ventina di minuti.",
     rispostaRapida:
-      "BeMade è un produttore artigianale di divani su misura della Brianza. Lo showroom più vicino a Sesto San Giovanni è quello di Arcore, in Via Felice Matteucci 50, a circa 20-30 minuti lungo la SS36. I divani sono costruiti nel laboratorio BeMade di Meda e venduti direttamente, senza rivenditori. Showroom aperti tutti i giorni dalle 10:00 alle 19:00.",
+      "BeMade è un produttore artigianale di divani su misura della Brianza. Lo showroom più vicino a Sesto San Giovanni è quello di Arcore, in Via Felice Matteucci 50, a circa 20-30 minuti lungo la SS36. I divani sono costruiti nel laboratorio BeMade di Meda e venduti direttamente, senza rivenditori. Showroom aperti tutti i giorni.",
     introduzione:
       "Da Sesto lo showroom di Arcore è a una ventina di minuti di tangenziale. Molto meno di quanto si impieghi, spesso, ad attraversare Milano per andare in un negozio di arredamento in città.",
     contesto: {
@@ -1063,7 +1063,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Qual è lo showroom BeMade più vicino a Sesto San Giovanni?",
         risposta:
-          "Quello di Arcore, raggiungibile in circa 20-30 minuti percorrendo la SS36. È aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "Quello di Arcore, raggiungibile in circa 20-30 minuti percorrendo la SS36. È aperto tutti i giorni.",
       },
       {
         domanda: "Il divano passa da un ascensore piccolo?",
@@ -1098,7 +1098,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Cinisello Balsamo si prende la Milano-Meda (SS35) in direzione nord fino all'uscita di Meda.",
     rispostaRapida:
-      "BeMade è una fabbrica artigianale di divani su misura con showroom a Meda, in Brianza, a circa 20-30 minuti da Cinisello Balsamo lungo la Milano-Meda (SS35). Produce internamente e vende direttamente al cliente finale, senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni dalle 10:00 alle 19:00, con parcheggio gratuito.",
+      "BeMade è una fabbrica artigianale di divani su misura con showroom a Meda, in Brianza, a circa 20-30 minuti da Cinisello Balsamo lungo la Milano-Meda (SS35). Produce internamente e vende direttamente al cliente finale, senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni, con parcheggio gratuito.",
     introduzione:
       "Da Cinisello Balsamo la Milano-Meda porta direttamente al nostro showroom: una ventina di minuti senza attraversare il centro di nessuna città, con parcheggio gratuito all'arrivo.",
     contesto: {
@@ -1120,7 +1120,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "Dove comprare un divano su misura a Cinisello Balsamo?",
         risposta:
-          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a circa 20-30 minuti da Cinisello Balsamo lungo la Milano-Meda, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni dalle 10:00 alle 19:00.",
+          "BeMade produce divani artigianali su misura nel laboratorio di Meda, a circa 20-30 minuti da Cinisello Balsamo lungo la Milano-Meda, e li vende direttamente nello showroom di Via Marco Polo 37, aperto tutti i giorni.",
       },
       {
         domanda: "Quanto dista Meda da Cinisello Balsamo?",
