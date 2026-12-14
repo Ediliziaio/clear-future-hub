@@ -257,7 +257,7 @@ export const zoneDettagli: Record<string, ZonaDettagli> = {
       "Monza",
     ],
     consegnaExtra:
-      "Concordiamo giorno e fascia oraria in anticipo e, trattandosi di pochi chilometri, riusciamo a essere puntuali senza le finestre di consegna di mezza giornata tipiche dei corrieri.",
+      "Concordiamo giorno e fascia oraria in anticipo in base all’accessibilità dell’indirizzo.",
     faqExtra: [
       {
         domanda: "Meglio una seduta morbida o sostenuta?",
@@ -376,7 +376,7 @@ export const zoneDettagli: Record<string, ZonaDettagli> = {
       {
         domanda: "BeMade consegna anche nelle seconde case?",
         risposta:
-          "Sì, in tutta la Lombardia. Per le seconde case è sufficiente concordare una data in cui qualcuno possa essere presente, dato che consegna e montaggio vengono eseguiti dal nostro personale.",
+          "Sì, in tutta la Lombardia. Per le seconde case è sufficiente concordare una data in cui qualcuno possa essere presente, per consentire la consegna e il montaggio.",
       },
     ],
   },
@@ -618,7 +618,7 @@ export const zoneDettagli: Record<string, ZonaDettagli> = {
       "Azzano San Paolo",
     ],
     consegnaExtra:
-      "La distanza non cambia le condizioni: consegna e montaggio sono eseguiti dal personale BeMade anche a Bergamo, con data concordata in anticipo.",
+      "La distanza non cambia le condizioni: consegna e montaggio sono disponibili anche a Bergamo, con data concordata in anticipo.",
     faqExtra: [
       {
         domanda: "Vale la pena spostarsi da Bergamo per comprare un divano in Brianza?",
@@ -670,7 +670,7 @@ export const zoneDettagli: Record<string, ZonaDettagli> = {
       "Tradate",
     ],
     consegnaExtra:
-      "Anche da Varese consegna e montaggio sono inclusi e vengono eseguiti dal nostro personale, con data concordata in anticipo.",
+      "Anche a Varese consegna e montaggio sono disponibili su appuntamento, secondo le condizioni concordate.",
     faqExtra: [
       {
         domanda: "Si possono realizzare anche poltrone coordinate?",
@@ -723,12 +723,12 @@ export const zoneDettagli: Record<string, ZonaDettagli> = {
       "Garbagnate Milanese",
     ],
     consegnaExtra:
-      "La consegna è concordata su appuntamento e il montaggio è eseguito dal nostro personale, senza costi aggiuntivi a sorpresa in fattura.",
+      "La consegna è concordata su appuntamento e le condizioni del montaggio vengono chiarite prima dell’ordine.",
     faqExtra: [
       {
         domanda: "Il prezzo comprende consegna e montaggio?",
         risposta:
-          "Consegna e montaggio in tutta la Lombardia sono eseguiti dal personale BeMade. Le condizioni esatte vengono indicate nel preventivo, così non ci sono voci che compaiono solo alla fine.",
+          "Consegna e montaggio sono disponibili in tutta la Lombardia. Le condizioni esatte vengono indicate nel preventivo, così non ci sono voci che compaiono solo alla fine.",
       },
       {
         domanda: "Come si confrontano due preventivi per un divano?",
@@ -827,7 +827,7 @@ export const zoneDettagli: Record<string, ZonaDettagli> = {
       "Busto Arsizio",
     ],
     consegnaExtra:
-      "Anche a un'ora dal laboratorio consegna e montaggio restano a carico del nostro personale, con data concordata in anticipo.",
+      "Consegna e montaggio sono disponibili con data concordata in anticipo.",
     faqExtra: [
       {
         domanda: "I divani letto BeMade hanno un materasso vero?",
