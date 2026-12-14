@@ -13,6 +13,7 @@ import heroImg from "@/assets/laboratorio/divano-finito.jpg";
 import { showrooms } from "@/lib/showrooms";
 import { showroomOffers } from "@/lib/showroom-offers";
 import { getZonaBySlug, getZoneVicine } from "@/lib/zone-lombardia";
+import { getDettagli } from "@/lib/zone-dettagli";
 import {
   SITE_URL,
   breadcrumbSchema,
@@ -32,6 +33,8 @@ const ZonaLocale = () => {
   }
 
   const showroom = showrooms[zona.showroom];
+  const dettagli = getDettagli(zona.slug);
+  const faqComplete = [...zona.faq, ...(dettagli?.faqExtra ?? [])];
   const vicine = getZoneVicine(zona);
   const pageUrl = `${SITE_URL}/divani-su-misura/${zona.slug}`;
   const pageTitle = `Divani su Misura ${zona.preposizione} | Artigianali Made in Brianza — BeMade`;
@@ -71,7 +74,7 @@ const ZonaLocale = () => {
         <script type="application/ld+json">
           {JSON.stringify(showroomSchema(zona.showroom))}
         </script>
-        <script type="application/ld+json">{JSON.stringify(faqSchema(zona.faq))}</script>
+        <script type="application/ld+json">{JSON.stringify(faqSchema(faqComplete))}</script>
         <script type="application/ld+json">
           {JSON.stringify(
             breadcrumbSchema([
@@ -228,6 +231,42 @@ const ZonaLocale = () => {
             </div>
           </section>
 
+          {/* Casi concreti ricorrenti in questa zona */}
+          {dettagli && (
+            <section
+              aria-labelledby="situazioni"
+              className="border-t border-border bg-card/20"
+            >
+              <div className="container mx-auto px-4 py-12 md:py-16">
+                <div className="max-w-3xl mb-8">
+                  <h2
+                    id="situazioni"
+                    className="font-heading text-2xl md:text-3xl font-bold text-cream mb-3"
+                  >
+                    Le richieste che riceviamo più spesso da chi abita {zona.preposizione}
+                  </h2>
+                  <p className="text-sm md:text-base text-cream/75 leading-relaxed">
+                    Tre situazioni ricorrenti e come le affrontiamo, perché quasi sempre il
+                    problema non è scegliere il modello ma farlo stare bene in quella stanza.
+                  </p>
+                </div>
+                <div className="grid gap-5 md:grid-cols-3">
+                  {dettagli.situazioni.map((caso) => (
+                    <article
+                      key={caso.titolo}
+                      className="rounded-xl border border-border bg-card p-6"
+                    >
+                      <h3 className="font-heading text-base md:text-lg font-semibold text-cream mb-3">
+                        {caso.titolo}
+                      </h3>
+                      <p className="text-sm text-cream/75 leading-relaxed">{caso.testo}</p>
+                    </article>
+                  ))}
+                </div>
+              </div>
+            </section>
+          )}
+
           {/* Processo, video e confronto */}
           <ZonaProduzione preposizione={zona.preposizione} />
 
@@ -320,9 +359,14 @@ const ZonaLocale = () => {
                 <h2 className="font-heading text-2xl md:text-3xl font-bold text-cream mb-5">
                   Consegna e montaggio {zona.preposizione}
                 </h2>
-                <p className="text-sm md:text-base text-cream/75 leading-relaxed mb-5">
+                <p className="text-sm md:text-base text-cream/75 leading-relaxed mb-4">
                   {zona.consegna}
                 </p>
+                {dettagli && (
+                  <p className="text-sm md:text-base text-cream/75 leading-relaxed mb-5">
+                    {dettagli.consegnaExtra}
+                  </p>
+                )}
                 <p className="flex items-start gap-3 text-sm text-cream/70">
                   <Truck
                     className="mt-0.5 h-5 w-5 flex-shrink-0 text-secondary"
@@ -332,6 +376,28 @@ const ZonaLocale = () => {
                   Brianza, Como, Lecco, Bergamo, Varese, Brescia, Pavia, Cremona, Mantova, Lodi e
                   Sondrio.
                 </p>
+
+                {dettagli && (
+                  <div className="mt-8 rounded-xl border border-border bg-card p-6">
+                    <h3 className="font-heading text-base md:text-lg font-semibold text-cream mb-3">
+                      Zone e comuni che serviamo intorno a {zona.nome}
+                    </h3>
+                    <p className="text-sm text-cream/70 leading-relaxed mb-4">
+                      Consegniamo e montiamo regolarmente anche in queste zone, con le stesse
+                      condizioni valide {zona.preposizione}.
+                    </p>
+                    <ul className="flex flex-wrap gap-2">
+                      {dettagli.comuniServiti.map((comune) => (
+                        <li
+                          key={comune}
+                          className="rounded-full border border-border bg-background px-3 py-1.5 text-xs md:text-sm text-cream/80"
+                        >
+                          {comune}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
             </div>
           </section>
@@ -348,7 +414,7 @@ const ZonaLocale = () => {
                   {zona.preposizione}.
                 </p>
                 <div className="space-y-4">
-                  {zona.faq.map((item) => (
+                  {faqComplete.map((item) => (
                     <div key={item.domanda} className="rounded-xl border border-border bg-card p-5">
                       <h3 className="font-heading text-base md:text-lg font-semibold text-cream mb-2">
                         {item.domanda}
