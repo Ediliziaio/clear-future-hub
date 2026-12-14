@@ -376,13 +376,6 @@ const ZonaLocale = () => {
                   Brianza, Como, Lecco, Bergamo, Varese, Brescia, Pavia, Cremona, Mantova, Lodi e
                   Sondrio.
                 </p>
-                <p className="mt-3 text-xs text-cream/55 leading-relaxed">
-                  Il trasporto ai piani segue le{" "}
-                  <Link to="/condizioni" className="underline hover:text-cream/80">
-                    condizioni di consegna
-                  </Link>
-                  , chiarite insieme al preventivo.
-                </p>
 
                 {dettagli && (
                   <div className="mt-8 rounded-xl border border-border bg-card p-6">

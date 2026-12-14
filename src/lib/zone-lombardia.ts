@@ -1073,7 +1073,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "La consegna ai piani è compresa?",
         risposta:
-          "Consegna e montaggio sono eseguiti dal nostro personale. Le condizioni di dettaglio sono indicate nelle condizioni di consegna e vengono chiarite al momento del preventivo.",
+          "Consegna e montaggio sono eseguiti dal nostro personale, non da corrieri terzi: chi porta il divano sa smontarlo e rimontarlo e lascia la stanza in ordine.",
       },
       {
         domanda: "Che divano scegliere per un open space?",
@@ -1135,7 +1135,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "BeMade consegna a Cinisello Balsamo?",
         risposta:
-          "Sì, anche a Cinisello Balsamo. Consegna e montaggio sono eseguiti dal nostro personale. Le condizioni di dettaglio sono indicate nelle condizioni di consegna e vengono chiarite al momento del preventivo.",
+          "Sì, anche a Cinisello Balsamo. Consegna e montaggio sono eseguiti dal nostro personale, non da corrieri terzi: chi porta il divano sa smontarlo e rimontarlo e lascia la stanza in ordine.",
       },
       {
         domanda: "Perché andare fuori città per comprare un divano?",
