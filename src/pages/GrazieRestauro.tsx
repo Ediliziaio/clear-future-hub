@@ -1,3 +1,4 @@
+import ShowroomHours from "@/components/bemade/ShowroomHours";
 import { Helmet } from "react-helmet-async";
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeFooter from "@/components/bemade/BeMadeFooter";
@@ -149,10 +150,10 @@ const GrazieRestauro = () => {
             <div className="bg-secondary/10 border border-secondary/30 rounded-xl md:rounded-2xl p-6 md:p-8 text-center">
               <div className="flex items-center justify-center gap-3 mb-3">
                 <Clock className="w-6 h-6 text-secondary" />
-                <h3 className="font-heading text-lg md:text-xl text-cream">Siamo Aperti Tutti i Giorni</h3>
+                <h3 className="font-heading text-lg md:text-xl text-cream">Orari degli showroom</h3>
               </div>
               <p className="text-cream/80 text-base md:text-lg">
-                <span className="font-semibold text-cream">Lun - Dom: 10:00 - 19:00</span>
+                <ShowroomHours />
               </p>
               <p className="text-cream/60 text-sm mt-2">
                 Sabato e Domenica compresi!

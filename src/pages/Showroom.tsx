@@ -1,3 +1,4 @@
+import ShowroomHours from "@/components/bemade/ShowroomHours";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { ArrowRight, CalendarCheck, Clock, MapPin } from "lucide-react";
@@ -60,7 +61,7 @@ const Showroom = () => {
               <p className="mt-7 text-sm text-foreground/70">Consulenza gratuita · Nessun obbligo di acquisto</p>
             </div>
           </section>
-          <div className="flex items-center justify-center gap-2 px-4 py-5 text-center text-sm text-muted-foreground"><Clock className="h-4 w-4 shrink-0 text-secondary" aria-hidden="true" />Aperti tutti i giorni, anche sabato e domenica · {showroomOffers.opensAt}–{showroomOffers.closesAt}</div>
+          <div className="flex items-center justify-center gap-2 px-4 py-5 text-center text-sm text-muted-foreground"><Clock className="h-4 w-4 shrink-0 text-secondary" aria-hidden="true" /><ShowroomHours /></div>
           <ProductCatalog onOpenContact={scrollToChoices} heading="Tutti i nostri modelli di divani" eyebrow="La collezione BeMade" bookingSectionId="scegli-showroom" contactLabel="Fissa Appuntamento" />
           <section className="border-t border-border px-4 py-10 text-center md:py-12">
             <h2 className="font-heading text-2xl md:text-3xl">Hai trovato il divano che fa per te?</h2>

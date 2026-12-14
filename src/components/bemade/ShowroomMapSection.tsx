@@ -1,3 +1,4 @@
+import ShowroomHours from "@/components/bemade/ShowroomHours";
 import { useInView } from "@/hooks/useInView";
 import { MapPin, Phone, Clock, Navigation } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -7,6 +8,7 @@ const ShowroomMapSection = () => {
 
   const showrooms = [
     {
+      id: "meda" as const,
       name: "Showroom Meda",
       address: "Via Marco Polo, 37",
       city: "20821 - Meda (Monza Brianza)",
@@ -17,6 +19,7 @@ const ShowroomMapSection = () => {
       coords: { lat: 45.6603, lng: 9.1545 },
     },
     {
+      id: "arcore" as const,
       name: "Showroom Arcore",
       address: "Via Felice Matteucci, 50",
       city: "20862 - Arcore (Monza Brianza)",
@@ -127,7 +130,7 @@ const ShowroomMapSection = () => {
               {/* Hours */}
               <div className="flex items-center gap-3 text-cream/60 text-xs md:text-sm mb-4 md:mb-6">
                 <Clock className="w-5 h-5 flex-shrink-0" />
-                <span>Lun - Dom: 10:00 - 19:00</span>
+                <ShowroomHours showroom={showroom.id} />
               </div>
 
               {/* CTA */}
