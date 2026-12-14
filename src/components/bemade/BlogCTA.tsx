@@ -36,30 +36,32 @@ const BlogCTA = ({
               <span>Showroom aperti Lun - Dom: 10:00 - 19:00</span>
             </div>
 
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center md:justify-start gap-3">
+            <div className="flex flex-col gap-3">
               <a
                 href="#showroom"
-                className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-bordeaux-light text-cream font-body font-medium rounded-full px-7 py-3 transition-colors min-h-[48px]"
+                className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-bordeaux-light text-cream font-body font-medium rounded-full px-7 py-3 transition-colors min-h-[48px] w-full"
               >
                 Prenota Visita in Showroom
-                <ArrowRight className="w-4 h-4" />
+                <ArrowRight className="w-4 h-4 flex-shrink-0" />
               </a>
-              <a
-                href="tel:+390362158329"
-                className="inline-flex items-center justify-center gap-2 bg-card border border-border hover:border-primary/40 text-cream font-body font-medium rounded-full px-7 py-3 transition-colors min-h-[48px]"
-              >
-                <Phone className="w-4 h-4" />
-                Chiama Ora
-              </a>
-              <a
-                href="https://wa.me/393400567815"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 bg-card border border-border hover:border-secondary/40 text-cream font-body font-medium rounded-full px-7 py-3 transition-colors min-h-[48px]"
-              >
-                <MessageCircle className="w-4 h-4" />
-                Scrivi su WhatsApp
-              </a>
+              <div className="grid grid-cols-2 gap-3">
+                <a
+                  href="tel:+390362158329"
+                  className="inline-flex items-center justify-center gap-2 bg-card border border-border hover:border-primary/40 text-cream font-body font-medium rounded-full px-4 py-3 transition-colors min-h-[48px]"
+                >
+                  <Phone className="w-4 h-4 flex-shrink-0" />
+                  Chiama
+                </a>
+                <a
+                  href="https://wa.me/393400567815"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 bg-card border border-border hover:border-secondary/40 text-cream font-body font-medium rounded-full px-4 py-3 transition-colors min-h-[48px]"
+                >
+                  <MessageCircle className="w-4 h-4 flex-shrink-0" />
+                  WhatsApp
+                </a>
+              </div>
             </div>
           </div>
         </div>
