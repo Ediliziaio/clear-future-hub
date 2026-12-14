@@ -24,7 +24,7 @@ const FloatingCTA = () => {
         <div className="flex flex-col gap-2 md:gap-3 animate-fade-up">
           {/* Phone */}
           <a
-            href="tel:+390362158329"
+            href="tel:+3903621583295"
             className="flex items-center gap-2 md:gap-3 bg-card border border-border rounded-full pl-3 md:pl-4 pr-4 md:pr-5 py-2.5 md:py-3 text-cream shadow-lg hover:border-primary/50 transition-all min-h-[48px]"
           >
             <div className="w-9 h-9 md:w-10 md:h-10 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">

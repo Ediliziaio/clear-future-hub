@@ -22,7 +22,7 @@ const PrivacyPolicy = () => {
           <li>Sede legale: Via Marco Polo 37, 20821 Meda (MB)</li>
           <li>P.IVA: 12261400969</li>
           <li>Email: <a href="mailto:info@bemade.it" className="text-primary hover:underline">info@bemade.it</a></li>
-          <li>Telefono: <a href="tel:+390362158329" className="text-primary hover:underline">+39 0362 1583295</a></li>
+          <li>Telefono: <a href="tel:+3903621583295" className="text-primary hover:underline">+39 0362 1583295</a></li>
         </ul>
       </div>
 

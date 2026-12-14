@@ -42,7 +42,7 @@ const MobileScrollBar = ({ discountPercent = 50 }: MobileScrollBarProps) => {
           <div className="flex items-center gap-2 flex-shrink-0">
             {/* Phone */}
             <a
-              href="tel:+390362158329"
+              href="tel:+3903621583295"
               className="flex items-center justify-center w-10 h-10 rounded-full bg-cream/20 hover:bg-cream/30 transition-colors"
               aria-label="Chiama ora"
             >
