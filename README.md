@@ -1,73 +1,220 @@
-# Welcome to your Lovable project
+# Remix of Serene Path Legal
 
-## Project info
+Agisci come Web Designer UX + Conversion Copywriter Senior specializzato in:
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Direct Response Marketing
 
-## How can I edit this code?
+Studi legali e servizi ad alta fiducia
 
-There are several ways of editing your application.
+One Page Funnel di ultima generazione
 
-**Use Lovable**
+OBIETTIVO
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Realizzare una One Page Funnel ad alta conversione per uno Studio Legale specializzato in Tutela del Debito, con:
 
-Changes made via Lovable will be committed automatically to this repo.
+Posizionamento autorevole e premium
 
-**Use your preferred IDE**
+Promessa forte ma eticamente e deontologicamente corretta
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Percorso UX guidato verso la richiesta di consulenza legale
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Storytelling verticale emozionale + razionale
 
-Follow these steps:
+TARGET
+
+Persone fisiche e piccoli imprenditori che:
+
+Vivono una situazione di sovraindebitamento
+
+Subiscono pressioni da banche o creditori
+
+Temono pignoramenti o azioni legali
+
+Cercano chiarezza, protezione e una guida legale seria
+
+STILE VISIVO
+
+Colori: Blu scuro (fiducia), Bianco (chiarezza), Oro (tutela, valore)
+
+Design: Full width, moderno, pulito, elegante
+
+Animazioni: leggere, fluide, micro-interactions
+
+UX: Mobile-first, CTA sempre visibile, scroll guidato
+
+Immagini: persone reali, studio legale moderno, luce naturale
+
+STRUTTURA DELLA ONE PAGE + COPY INTEGRATO
+HERO SECTION
+
+Headline principale (grande, impattante):
+
+Una guida legale chiara per uscire dai debiti e tornare a vivere con serenità.
+
+Sottotitolo:
+
+Studio legale specializzato nella gestione e ristrutturazione dei debiti.
+Ti affianchiamo con competenza, metodo e trasparenza per affrontare situazioni finanziarie complesse.
+
+CTA primaria (bottone oro):
+👉 Richiedi una consulenza legale riservata
+
+Visual:
+Persona rasserenata + overlay blu scuro con dettagli oro
+Animazione fade-in progressiva
+
+SEZIONE PROBLEMA (AGITAZIONE EMOTIVA CONTROLLATA)
+
+Titolo:
+
+Quando i debiti iniziano a toglierti il sonno, non servono promesse. Servono risposte.
+
+Testo:
+Pressioni continue da creditori.
+Telefonate, lettere, solleciti.
+La paura di perdere ciò che hai costruito.
+
+In queste situazioni, l’errore più grande è restare fermi o affidarsi a soluzioni improvvisate.
+Ogni decisione presa senza una guida legale può peggiorare il quadro.
+
+SEZIONE POSIZIONAMENTO / GRANDE PROMESSA
+
+Titolo:
+
+Non risolviamo i debiti con scorciatoie. Li affrontiamo con metodo legale.
+
+Testo:
+Il nostro studio si occupa esclusivamente di tutela del debitore.
+Analizziamo la tua situazione, individuiamo le soluzioni legali realmente applicabili e ti affianchiamo passo dopo passo, con un approccio chiaro, responsabile e personalizzato.
+
+L’obiettivo è aiutarti a riprendere controllo e serenità, nel rispetto della normativa vigente.
+
+SEZIONE METODO (AUTORITÀ + CONTROLLO)
+
+Titolo:
+
+Un percorso strutturato. Nessuna improvvisazione.
+
+Step (con icone oro):
+
+Analisi approfondita della posizione debitoria
+
+Valutazione delle opzioni legali applicabili al tuo caso
+
+Definizione di una strategia sostenibile
+
+Affiancamento costante durante tutto il percorso
+
+Nota discreta:
+
+Ogni intervento è valutato caso per caso, senza automatismi o promesse di risultato.
+
+SEZIONE AUTORITÀ
+
+Titolo:
+
+Specializzazione, chiarezza, responsabilità.
+
+Bullet:
+
+Studio legale focalizzato esclusivamente sulla tutela del debito
+
+Esperienza in situazioni finanziarie complesse
+
+Comunicazione chiara su tempi, costi e possibilità
+
+Nessuna pressione, nessuna illusione
+
+SEZIONE NOI VS ALTRI (DIFFERENZIAZIONE)
+
+Titolo:
+
+Non tutti gli studi affrontano il debito allo stesso modo.
+
+Approccio comune	Studio Tutela Debito
+Trattazione generica	Specializzazione mirata
+Linguaggio tecnico confuso	Chiarezza e comprensione
+Percorsi poco definiti	Metodo strutturato
+Costi poco trasparenti	Trasparenza fin dall’inizio
+Assistenza discontinua	Affiancamento costante
+SEZIONE TESTIMONIANZE (ETICHE)
+
+Titolo:
+
+Esperienze reali. Raccontate con discrezione.
+
+Testimonianze brevi, istituzionali:
+
+“Ho finalmente capito quali erano le mie opzioni legali.”
+“Un supporto serio in un momento difficile.”
+
+CTA FINALE (DECISIONE)
+
+Titolo:
+
+Il primo passo è capire. Il secondo è farsi affiancare.
+
+Testo:
+Una consulenza legale può aiutarti a fare chiarezza e valutare le possibili strade, senza impegno.
+
+CTA finale (bottone oro grande):
+👉 Prenota ora una consulenza legale riservata
+
+FOOTER
+
+Dati dello studio
+
+Disclaimer deontologico
+
+Privacy & GDPR
+
+Contatti
+
+Orari
+
+FUNZIONALITÀ
+
+Form semplice (nome, email, telefono)
+
+Calendario prenotazione
+
+Sticky CTA
+
+SEO base
+
+Performance elevate
+
+RISULTATO ATTESO
+
+Una one page funnel moderna, elegante, autorevole, che:
+
+abbassa l’ansia
+
+costruisce fiducia
+
+guida alla decisione
+
+converte senza violare il codice deontologico
+
+This project was built with [Lovable](https://lovable.dev).
+
+**Live app**: https://clear-future-hub.lovable.app
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/65f8cffc-48c9-437e-85ac-8000c6a82989).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
