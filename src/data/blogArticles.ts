@@ -2,8 +2,6 @@ import legendImg from "@/assets/blog/legend-cover.jpg";
 import chesterfieldImg from "@/assets/blog/chesterfield-cover.jpg";
 import harvardImg from "@/assets/blog/harvard-cover.jpg";
 import venereImg from "@/assets/blog/venere-cover.jpg";
-import divanoFinitoImg from "@/assets/blog/divano-finito-cover.jpg";
-import artigianoImg from "@/assets/blog/artigiano-bemade-cover.jpg";
 
 export type ContentBlock =
   | { type: "paragraph"; text: string }
@@ -26,6 +24,7 @@ export interface BlogArticle {
   imageAlt?: string;
   imageCaption?: string;
   date: string;
+  updatedAt?: string;
   readTime: number;
   content: ContentBlock[];
   relatedProduct?: RelatedProduct;
@@ -186,269 +185,896 @@ export const blogArticles: BlogArticle[] = [
     ]
   },
   {
-    slug: "come-scegliere-il-divano-perfetto",
-    title: "Come scegliere il divano perfetto per il tuo salotto",
-    excerpt:
-      "Dimensioni, seduta, struttura e rivestimento: la guida pratica per non sbagliare l'acquisto più importante del tuo salotto.",
-    category: "Guida all'Acquisto",
-    image: legendImg,
-    date: "2026-11-20",
-    readTime: 6,
-    relatedProduct: { name: "HARVARD", image: harvardImg },
-    content: [
+    "slug": "come-scegliere-il-divano-perfetto",
+    "title": "Come scegliere il divano giusto: misure, seduta e configurazione",
+    "excerpt": "Misura i percorsi, prova la seduta e confronta due configurazioni. Una guida con esempi da usare negli showroom BeMade di Meda e Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/come-scegliere-il-divano-perfetto-guida.webp",
+    "imageAlt": "Salotto con divano color tortora e sagoma disegnata con nastro sul pavimento.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-11-20",
+    "updatedAt": "2026-12-14",
+    "readTime": 8,
+    "content": [
       {
-        type: "paragraph",
-        text: "Scegliere un divano non è solo una questione di gusto estetico: è un acquisto che vivrai ogni giorno, per anni. Prima di innamorarti di un colore o di un tessuto, vale la pena fermarsi su alcuni aspetti tecnici che fanno davvero la differenza nel tempo.",
-      },
-      { type: "heading", text: "1. Parti dalle misure, non dal modello" },
-      {
-        type: "paragraph",
-        text: "Il primo errore più comune è scegliere il divano prima di aver misurato lo spazio a disposizione. Misura non solo la superficie del salotto, ma anche i percorsi di accesso: porte, corridoi, ascensori e scale. Un divano componibile può arrivare smontato in più parti, mentre un divano fisso di grandi dimensioni richiede un passaggio libero di almeno 75-80 cm.",
-      },
-      { type: "heading", text: "2. La struttura interna è ciò che conta davvero" },
-      {
-        type: "paragraph",
-        text: "Dall'esterno tutti i divani sembrano simili. La differenza reale si trova dentro: un telaio in legno massello multistrato, molle a sacco o cinghie elastiche ad alta resistenza, e imbottiture in poliuretano differenziato garantiscono comfort e durata per 10-15 anni, mentre strutture in metallo economico o truciolato tendono a cedere entro pochi anni di uso quotidiano.",
+        "type": "paragraph",
+        "text": "Per scegliere il divano giusto non partire dal numero di posti scritto sul cartellino. Disegna prima l’ingombro che il mobile può occupare senza interrompere i percorsi, poi prova due sedute diverse simulando come le userai a casa. La larghezza esterna dice quanto spazio occupa il divano; la larghezza utile, la profondità e l’altezza della seduta spiegano molto di più su come ci starai. Il rivestimento e il colore vengono dopo, quando sai quali configurazioni puoi davvero confrontare."
       },
       {
-        type: "list",
-        items: [
-          "Telaio in legno massello o multistrato marino: la scelta più duratura",
-          "Molle a sacco insacchettate: massimo comfort e silenziosità nel tempo",
-          "Cinghie elastiche: buon compromesso tra prezzo e resa",
-          "Imbottitura in piuma + poliuretano: seduta morbida ma che mantiene la forma",
-        ],
-      },
-      { type: "heading", text: "3. Pensa a come lo userai davvero" },
-      {
-        type: "paragraph",
-        text: "Hai bambini o animali? Guardi film sdraiato o usi il divano solo per conversare? Ricevi spesso ospiti per la notte? Le risposte a queste domande orientano la scelta tra un divano fisso, un relax elettrico, un angolare con penisola o un modello trasformabile in letto.",
+        "type": "paragraph",
+        "text": "Un acquisto riuscito tiene insieme tre cose: una stanza che si può continuare a usare, una seduta in cui le persone di casa stanno comode e una configurazione riconoscibile sul preventivo. Una bella fotografia non dà nessuna delle tre risposte. È più utile una pianta a mano con le quote nei punti giusti, una prova di qualche minuto e un foglio in cui annotare che cosa cambia passando da un modello all’altro."
       },
       {
-        type: "quote",
-        text: "Il miglior divano non è il più bello in fotografia, ma quello che si adatta al modo in cui vivi la tua casa ogni giorno.",
+        "type": "heading",
+        "text": "Disegna la stanza mentre la usi"
       },
       {
-        type: "paragraph",
-        text: "In BeMade ogni divano viene costruito su misura nel nostro laboratorio in Brianza: questo significa che puoi decidere dimensioni, meccanismo, rivestimento e persino l'altezza della seduta in base alle tue reali abitudini, senza compromessi dettati da una produzione in serie.",
+        "type": "paragraph",
+        "text": "Segna il punto in cui immagini il divano, poi disegna come ti muovi dal salotto alla cucina, alla finestra e al balcone. Indica dove aprono porte, ante e cassetti, quanto sporge il mobile della TV e dove si trova un radiatore o una presa. Non serve seguire una misura di passaggio identica in tutte le case. Prova fisicamente a passare tenendo in mano il bucato o un vassoio e verifica lo spazio per le persone che vivono lì, senza coprire percorsi o accessi che devono rimanere liberi."
       },
+      {
+        "type": "paragraph",
+        "text": "Usa nastro rimovibile o fogli di carta per riprodurre il rettangolo del divano sul pavimento. Aggiungi un pezzo di cartone nelle zone dove sporgono penisola, poggiapiedi o letto aperto. Se il tavolino deve spostarsi ogni volta, segnalo: non è per forza un problema, ma è una cosa che dovrà succedere anche dopo l’acquisto. Per un divano con funzione relax chiedi a quale distanza va lasciato dalla parete e disegna anche la posizione in movimento, secondo i dati del modello."
+      },
+      {
+        "type": "paragraph",
+        "text": "Misura la parete dove pensi di appoggiarlo, ma non trattarla come l’unico limite. Una parete lunga può avere una sporgenza o un battiscopa che arretra lo schienale, mentre una portafinestra può restare raggiungibile solo dal lato in cui avresti voluto mettere la penisola. Se il divano sta al centro del locale, guarda anche lo schienale dalla zona pranzo e verifica che la circolazione attorno al mobile resti naturale."
+      },
+      {
+        "type": "paragraph",
+        "text": "La prova nella stanza non sostituisce il controllo del tragitto della consegna. Per un appartamento con scale o ascensore serve una verifica a parte su porte, curve, pianerottoli, colli e moduli. Tieni quindi due fogli distinti: uno mostra dove starà il divano; l’altro serve a capire come arriverà lì. Il secondo conta anche quando il primo funziona alla perfezione."
+      },
+      {
+        "type": "heading",
+        "text": "Misure esterne e spazio effettivo per sedersi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Due divani larghi entrambi 230 centimetri possono avere spazio utile diverso. Come esempio, con due braccioli da 25 centimetri la distanza teorica tra i braccioli è 180; con due da 15 arriva a 200. Sono conti illustrativi, non misure di modelli in vendita. Chiedi la quota effettiva nella configurazione scelta: raccordi, cuscini, moduli d’angolo o fasce laterali possono cambiare lo spazio fruibile rispetto a una semplice sottrazione."
+      },
+      {
+        "type": "paragraph",
+        "text": "Profondità esterna e profondità utile della seduta non sono la stessa cosa. La prima occupa spazio nella stanza; la seconda va valutata rispetto allo schienale e ai cuscini nella posizione che userai. Per capire se una seduta profonda piace davvero, siediti appoggiandoti allo schienale: qualcuno vuole stare con i piedi a terra senza scivolare in avanti, un’altra persona ama raccogliere le gambe o distendersi. La scelta dipende da quell’uso, non da un numero migliore in assoluto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Considera anche l’altezza di seduta, misurata rispetto al pavimento, e la risposta dell’imbottitura quando ti siedi. Chi si sente comodo su un cuscino avvolgente non è necessariamente la persona che trova facile rialzarsi da quello stesso cuscino. Non serve fissare a priori una quota universale: prova i movimenti che fai di norma e annota quando una seduta ti costringe a compensare con lo schienale, il bracciolo o un altro cuscino."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se cerchi tre posti usabili nello stesso momento, prova a sederti in tre quando possibile. Un’unica seduta larga non equivale automaticamente a tre zone equivalenti, e un modulo d’angolo può offrire un tipo di appoggio diverso rispetto agli altri. Verifica anche gli appoggi laterali: un bracciolo basso può essere comodo per alcune posture e poco utile per altre. Se prevedi di sdraiarti, misura la lunghezza utile nell’assetto che intendi usare."
+      },
+      {
+        "type": "heading",
+        "text": "Lineare, angolare o componibile? Simula due configurazioni"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un divano lineare permette spesso di sfruttare bene una parete e lascia libertà di aggiungere una poltrona indipendente. Un angolare può raccogliere la conversazione e offrire una zona lunga per distendersi, ma proietta più volume davanti a un lato della stanza. Un componibile rende possibile scegliere moduli diversi; per capire quanto sia flessibile, chiedi quali moduli possono essere separati, se le finiture laterali restano visibili e se lo schema di aggancio è compatibile con le modifiche che immagini."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per la penisola indica sempre il verso su una pianta, non soltanto con la parola destra o sinistra. Un disegno visto dall’alto, con il nome delle porte e il lato lungo evidenziato, evita di usare due prospettive diverse. Se la penisola non è reversibile nella versione quotata, fatti confermare l’orientamento per iscritto. Lascia inoltre sulla pianta il mobile che c’è già, non solo il nuovo: è la combinazione tra due ingombri che spesso decide se quel lato funziona."
+      },
+      {
+        "type": "paragraph",
+        "text": "In un esempio ipotetico confronti un lineare da 228 per 96 centimetri e un angolare che occupa anch’esso 228 centimetri lungo la parete ma arriva a 156 sul lato della penisola. Vicino a quel lato si apre la porta del balcone. Il lineare lascia disponibile quel punto; l’angolare potrebbe funzionare girando la penisola dall’altra parte, ma allora bisogna controllare che non interferisca con il tavolo. Il dato utile non è quale mobile ha più posti: è quale configurazione lascia usabili tutte le attività che contano."
+      },
+      {
+        "type": "heading",
+        "text": "La prova seduta: portati dietro la tua vita normale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Non limitarti a sederti al centro per pochi secondi. Mettiti come fai quando leggi, guardi la TV, parli con qualcuno o ti distendi. Prova il posto laterale e il modulo centrale. Se ti interessa un poggiatesta o uno schienale regolabile, usalo nelle posizioni che avresti ragione di usare davvero. Quando confronti il secondo divano, ripeti lo stesso giro: le differenze che contano si vedono più facilmente se il gesto è lo stesso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tieni una piccola scheda con tre voci: sostegno, postura e facilità di movimento. Per il sostegno scrivi dove ti appoggi e se ne senti la mancanza; per la postura nota se riesci a stare come vuoi senza aggiungere o togliere cuscini; per il movimento prova a sederti, alzarti e rientrare dal lato dove passerai tutti i giorni. La scheda non assegna voti scientifici. Serve a non dimenticare, dopo aver visto cinque modelli, che cosa ti era piaciuto del primo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nelle guide alla scelta, IKEA distingue profondità e altezza della seduta e altezza dello schienale proprio perché incidono sulla posizione. Usa queste voci per formulare domande, non per dedurre che una categoria sia sempre superiore all’altra. Se in showroom provi un modulo non identico a quello che ordinerai, verifica che tipo di imbottitura, appoggio e profondità avrà la configurazione effettiva. Rimanda la decisione se queste differenze non sono chiare."
+      },
+      {
+        "type": "heading",
+        "text": "Sul preventivo devono restare le scelte, non solo il totale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Chiedi che siano indicati i moduli, il verso della penisola, le misure esterne, i codici di rivestimento e colore, le funzioni comprese e la eventuale sfoderabilità delle diverse parti. Non dare per scontato che una seduta rimovibile significhi fodera rimovibile; e una fodera rimovibile non significa che si possa lavare in lavatrice. Per il rivestimento confronta soltanto campioni identificabili e chiedi istruzioni di cura riferite al materiale realmente proposto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se confronti preventivi, porta entrambi allo stesso perimetro: divano finito, accessori, eventuale movimentazione e montaggio indicati esplicitamente, condizioni di consegna e assistenza chiarite. Chiedi come vengono gestite eventuali modifiche di misura o finitura e quali voci restano da confermare. Un nome di modello non basta a ricostruire la configurazione decisa; un disegno quotato, un codice di campione e la versione della scheda sono molto più facili da ritrovare."
+      },
+      {
+        "type": "heading",
+        "text": "Cosa portare da BeMade a Meda o ad Arcore"
+      },
+      {
+        "type": "paragraph",
+        "text": "Porta in showroom una pianta con i percorsi, due foto della stanza prese ad altezza normale e la lista delle posture che vuoi provare. Nei mesi in cui la luce cambia molto tra mattina e sera, una foto del punto in cui appoggerai il rivestimento aiuta a discutere il colore senza immaginarlo sotto un unico faretto. Se la scelta è tra due configurazioni, prepara per ciascuna la stessa scheda così i pro e i contro sono leggibili anche a casa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gli showroom BeMade si trovano a Meda, in Via Marco Polo 37, e ad Arcore, in Via Felice Matteucci 50. Consulta la pagina della sede scelta per i dettagli della visita. Se vuoi provare un preciso modello, una misura particolare o una funzione, verifica prima che cosa si può vedere: il materiale fotografico di una collezione non è un inventario di ciascuno showroom."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prima di decidere, chiediti se riesci a dire in una frase perché la configurazione scelta è adatta a te. «Ci sediamo in tre, la porta del balcone resta utilizzabile e il rivestimento ha una manutenzione che possiamo fare» è una risposta migliore di «sembrava più grande in foto». Se in quella frase c’è ancora un punto incerto, è il punto da verificare prima di confermare l’ordine."
+      },
+      {
+        "type": "heading",
+        "text": "Visita e risorse utili"
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Showroom BeMade a Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade ad Arcore",
+            "href": "/showroom-arcore"
+          },
+          {
+            "label": "Come misurare il passaggio per consegnare un divano",
+            "href": "/blog/misurare-passaggio-divano-consegna"
+          },
+          {
+            "label": "Pelle o tessuto: come valutare il rivestimento",
+            "href": "/blog/pelle-o-tessuto-guida-rivestimento"
+          },
+          {
+            "label": "IKEA: guida alla scelta della seduta (in inglese)",
+            "href": "https://www.ikea.com/kw/en/rooms/living-room/how-to/your-simple-guide-to-buying-a-new-sofa-pubed2c3c10/"
+          }
+        ]
+      }
     ],
+    "relatedProduct": { name: "HARVARD", image: harvardImg }
   },
   {
-    slug: "pelle-o-tessuto-guida-rivestimento",
-    title: "Pelle o tessuto? La guida definitiva al rivestimento del divano",
-    excerpt:
-      "Vantaggi, svantaggi e costi di gestione di pelle, tessuto e microfibra: come scegliere il rivestimento giusto per il tuo stile di vita.",
-    category: "Guida all'Acquisto",
-    image: chesterfieldImg,
-    date: "2026-11-05",
-    readTime: 5,
-    relatedProduct: { name: "CHESTERFIELD", image: chesterfieldImg },
-    content: [
+    "slug": "pelle-o-tessuto-guida-rivestimento",
+    "title": "Divano in pelle o in tessuto? Come scegliere il rivestimento",
+    "excerpt": "Confronta finitura, luce, sfoderabilità e istruzioni di cura con esempi pratici. Porta due campioni a confronto da BeMade, a Meda o ad Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/pelle-o-tessuto-guida-rivestimento-guida.webp",
+    "imageAlt": "Una mano solleva un campione di pelle color cuoio accanto a un tessuto blu.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-11-05",
+    "updatedAt": "2026-12-14",
+    "readTime": 8,
+    "content": [
       {
-        type: "paragraph",
-        text: "È una delle domande che riceviamo più spesso in showroom: meglio la pelle o il tessuto? La risposta onesta è: dipende da come vivi la casa. Vediamo pregi e difetti di ogni materiale in modo pratico.",
-      },
-      { type: "heading", text: "Pelle: eleganza e durata, con qualche attenzione" },
-      {
-        type: "list",
-        items: [
-          "Pro: aspetto elegante e senza tempo, estremamente resistente, si pulisce con pochissima manutenzione",
-          "Pro: con il passare degli anni la pelle pieno fiore sviluppa una bellissima patina naturale",
-          "Contro: percepita più fredda d'inverno e più calda d'estate rispetto al tessuto",
-          "Contro: costo di partenza generalmente più alto rispetto al tessuto",
-        ],
-      },
-      { type: "heading", text: "Tessuto: comfort e varietà infinita" },
-      {
-        type: "list",
-        items: [
-          "Pro: enorme scelta di colori, texture e fantasie per personalizzare l'ambiente",
-          "Pro: sensazione più calda e accogliente al tatto, ideale per chi ama rannicchiarsi sul divano",
-          "Contro: richiede trattamenti antimacchia e una pulizia più frequente",
-          "Contro: alcuni tessuti economici tendono a sfaldarsi con l'uso quotidiano",
-        ],
-      },
-      { type: "heading", text: "E la microfibra?" },
-      {
-        type: "paragraph",
-        text: "La microfibra è spesso il miglior compromesso per famiglie con bambini o animali domestici: è resistente ai graffi, facile da pulire con un panno umido e ha un costo contenuto, pur offrendo un aspetto gradevole e moderno.",
+        "type": "paragraph",
+        "text": "Scegli tra pelle e tessuto confrontando due campioni precisi, non due categorie generiche. Chiedi come è fatto il materiale, che pulizia ammette, come si comporta con la luce e se il rivestimento è removibile nelle parti che ti interessano. Una pelle con finitura più protettiva e un tessuto adatto all’uso quotidiano possono entrambi essere buone scelte, ma risolvono problemi diversi. Decidi in base a come vivi il divano, non a quale campione sembra più elegante sotto le luci del negozio."
       },
       {
-        type: "paragraph",
-        text: "Nel nostro catalogo trovi entrambe le opzioni declinate su ogni modello: puoi partire dalla forma del divano che preferisci e scegliere solo in un secondo momento il rivestimento più adatto alla tua quotidianità.",
+        "type": "paragraph",
+        "text": "Il campione offre informazioni che una foto non mostra: tono in ombra, riflesso radente, trama, tatto. Non può dirti da solo come il rivestimento reggerà anni d’uso. Per questo la prova va affiancata alla scheda tecnica e alle istruzioni scritte di cura. Se il venditore usa aggettivi come resistente, pratico o naturale, chiedi quale caratteristica precisa indicano e per quale codice è disponibile la documentazione."
       },
+      {
+        "type": "heading",
+        "text": "Prima di tutto, descrivi che cosa succede sul tuo divano"
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina tre scene normali, non il salotto fotografato il giorno della consegna. Per esempio c’è chi mangia sul divano, chi lo usa con luce diretta nel pomeriggio e chi ha un animale che si arrampica sul bracciolo. Segna la scena più frequente e quella che causerebbe più fastidio. Con due priorità chiare è più facile escludere un rivestimento inadatto senza farsi distrarre da una caratteristica tecnica che non serve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aiuta distinguere un incidente occasionale da un’usura che si ripete ogni settimana. Una bevanda versata può richiedere un intervento tempestivo; lo sfregamento nello stesso punto della seduta è un problema diverso. Scrivi anche quanto tempo vuoi dedicare alla manutenzione e che cosa non sei disposto a fare: se alcuni trattamenti richiedono prodotti o tempi che non userai, la scelta più piacevole al tatto potrebbe non essere quella più sensata."
+      },
+      {
+        "type": "paragraph",
+        "text": "Non cambiare la prova quando passi dalla pelle al tessuto. Chiedi per entrambi alla stessa persona la scheda, il codice, la cura, le condizioni di luce e le parti sostituibili. Prendi nota delle risposte non disponibili come informazioni mancanti, non come indizi di scarsa qualità. Quando due materiali sono molto diversi è normale che i produttori diano dati diversi; sta a te ricondurli al problema che devi risolvere."
+      },
+      {
+        "type": "heading",
+        "text": "Pelle: la finitura conta più della parola sul cartellino"
+      },
+      {
+        "type": "paragraph",
+        "text": "Anilina, semianilina e pigmentata sono denominazioni che aiutano a distinguere alcuni tipi di finitura. Nella guida di Leather Naturally l’anilina è descritta come meno protetta dallo sporco rispetto alle altre due famiglie; non è una pagella della qualità. Possono piacerti molto il tatto di una superficie e la visibilità delle caratteristiche naturali, pur preferendo un’altra finitura quando il salotto è sottoposto a uso più intenso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Chiedi se davanti a te c’è il campione esatto della variante e come potrebbe variare la superficie tra pannelli. Osserva il colore frontalmente e di lato. Una grana accentuata, un effetto opaco o una sensazione liscia si notano meglio alzando il campione verso la luce anziché confrontando piccole fotografie sul telefono. Se desideri un risultato molto uniforme o, al contrario, sei contento di vedere differenze di tono, dillo prima che il modello venga configurato."
+      },
+      {
+        "type": "paragraph",
+        "text": "Verifica anche dove sarà impiegata la pelle indicata: sedute, braccioli, retro e fianchi possono essere descritti in modo diverso a seconda del prodotto. Se sul preventivo c’è soltanto una dicitura generica, chiedi un riferimento preciso a materiale, finitura, colore e superfici comprese. Una dicitura precisa ti permette di ritrovare le istruzioni corrette in seguito, invece di usare un prodotto pensato per un altro rivestimento dall’aspetto simile."
+      },
+      {
+        "type": "paragraph",
+        "text": "Non assumere che la stessa routine valga per tutte le pelli. Prima di scegliere chiedi quali operazioni sono previste per la polvere, per i liquidi e per la manutenzione periodica della finitura che stai guardando. Evita prove con solventi, graffi volontari o detergenti sul campionario. Se vuoi capire meglio che cosa aspettarti, chiedi al negozio di mostrarti un campione dimostrativo o una scheda con le istruzioni ufficiali."
+      },
+      {
+        "type": "heading",
+        "text": "Tessuto: costruzione, superficie e istruzioni sono dati diversi"
+      },
+      {
+        "type": "paragraph",
+        "text": "La composizione fibrosa non dice da sola come si comporta un rivestimento. Cambiano la trama, la superficie, la presenza di un pelo e i trattamenti consentiti. Passa la mano sul campione in due direzioni per capire se cambia riflesso; guardalo vicino alla luce naturale e osservalo poi in ombra. Un tessuto che sembra uniforme sulla scheda può apparire più mosso nella stanza, cosa che può piacere o no e non costituisce da sola un difetto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se nella scheda compare un risultato di abrasione, chiedi quale prova è stata utilizzata e se stai confrontando dati ottenuti con lo stesso metodo. Martindale e Wyzenbeek non sono due etichette intercambiabili per lo stesso risultato. L’Association for Contract Textiles chiarisce che superare una certa soglia di resistenza all’abrasione non predice la durata del rivestimento. Il divano non si consuma in laboratorio: pesa anche la cucitura, la manutenzione, l’ambiente e il modo in cui viene usato."
+      },
+      {
+        "type": "paragraph",
+        "text": "Non confondere abrasione e pilling. Il pilling riguarda la formazione di piccoli grovigli superficiali; è una caratteristica diversa dalla resistenza allo sfregamento. La prova di solidità del colore alla luce risponde a un’altra domanda ancora. Se hai una finestra molto esposta, chiedi quest’ultimo dato e come è stato misurato; non dedurre la resistenza al sole dal numero di cicli di abrasione. Per uso domestico serve interpretare i dati senza trasformare le soglie di progetto in promesse sul singolo divano."
+      },
+      {
+        "type": "paragraph",
+        "text": "Chiedi se sono sfoderabili le sedute, lo schienale, i braccioli o tutta la struttura. Sono opzioni diverse. Verifica poi se la fodera rimovibile può essere lavata in casa o richiede un trattamento specifico: la presenza di una zip non certifica un lavaggio. Se pensi di ordinare una seconda fodera in futuro, chiedi come si identifica la misura corretta senza dare per scontata la disponibilità dello stesso colore o tessuto a distanza di anni."
+      },
+      {
+        "type": "heading",
+        "text": "Tre scene per capire dove cambia la scelta"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nel primo esempio ipotetico un divano viene usato vicino a una portafinestra con sole nel pomeriggio. Pelle e tessuto sono entrambi gradevoli al tatto, ma per uno solo dei due il cliente ha in mano indicazioni chiare sulla luce e sulla cura. Il passo successivo non è concludere che l’altro materiale scolorirà: è chiedere informazioni comparabili, guardare entrambi i campioni nelle condizioni di casa e verificare quanto si può gestire l’esposizione della stanza."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nel secondo esempio ci sono bambini e il divano è vicino al tavolo. Una famiglia confronta un tessuto dalla seduta sfoderabile con un rivestimento in pelle che ammette soltanto i trattamenti indicati nella propria scheda. Entrambi possono piacere, ma la scelta dipende dal tipo di versamenti, dal modo in cui la famiglia riesce a intervenire e da quali parti può rimuovere. «Lo pulirò subito con il metodo previsto» è più concreto di «basta passare un panno», se non si sa ancora quale panno e in quali condizioni."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nel terzo esempio un animale sale ogni giorno sul divano. Non c’è un rivestimento che si possa promettere a prova di unghie. Per il tessuto osserva la struttura della superficie e le zone più esposte, senza strapparla con prove casalinghe. Per la pelle chiedi come la finitura tende a mostrare i segni e quali interventi sono previsti. In una casa in cui i segni di uso sono accettabili, il peso di questa voce può essere diverso rispetto a una casa in cui si desidera una superficie molto uniforme."
+      },
+      {
+        "type": "heading",
+        "text": "La prova colore: un campione in stanza vale più di uno schermo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se puoi portare a casa i campioni o rivederli nel tuo ambiente, orientali come sarebbero sul divano. Guardali sulla stessa parete, al mattino e con la luce artificiale che usi di sera. Accostali a pavimento, tende e cuscini, ma nota anche che cosa succede quando li guardi in piedi dalla porta. Una tinta fredda può sembrare gradevole isolata e meno adatta accanto alla luce calda del salotto. Non serve cambiare tutto: basta osservare come dialogano le superfici che restano."
+      },
+      {
+        "type": "paragraph",
+        "text": "Valuta l’effetto che vuoi ottenere e il residuo visivo più probabile. Su un fondo abbastanza uniforme una briciola o un pelo di colore opposto possono saltare all’occhio; su una trama mossa potrebbero notarsi meno, mentre una macchia resta comunque un problema diverso. Non usare il colore per compensare una manutenzione che non vuoi fare. Usa piuttosto il campione come ultima verifica dopo aver scelto materiali che sai gestire."
+      },
+      {
+        "type": "heading",
+        "text": "Porta due domande in showroom, poi fai scrivere il codice"
+      },
+      {
+        "type": "paragraph",
+        "text": "Porta una foto del punto in cui arriva più luce, un riferimento del pavimento o delle tende e l’elenco delle cose che succedono sul tuo divano. Chiedi di vedere al massimo due o tre alternative motivate. Per ciascuna annota codice, finitura o composizione, versione di cura, parti sfoderabili e dato pertinente al tuo uso. Se una risposta è ancora da confermare, segna la lacuna sullo stesso foglio invece di contare sulla memoria."
+      },
+      {
+        "type": "paragraph",
+        "text": "Da BeMade puoi preparare la visita nello showroom di Meda in Via Marco Polo 37 o in quello di Arcore in Via Felice Matteucci 50. Consulta la pagina della sede scelta per i dettagli e verifica in anticipo se il campione preciso è disponibile: non tutti i rivestimenti o le combinazioni si possono necessariamente vedere in una singola visita."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prima dell’ordine ripeti a voce la descrizione completa del rivestimento e rintracciala nel preventivo. Il punto finale non è decretare un vincitore tra pelle e tessuto, ma poter spiegare perché una finitura o un tessuto preciso è adatto alla tua luce, al tuo modo di sederti e al tempo che dedicherai alla cura. Se riesci a farlo senza appoggiarti a slogan, hai trovato un confronto utile."
+      },
+      {
+        "type": "heading",
+        "text": "Visita e risorse utili"
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Showroom BeMade a Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade ad Arcore",
+            "href": "/showroom-arcore"
+          },
+          {
+            "label": "Come scegliere misure, seduta e configurazione del divano",
+            "href": "/blog/come-scegliere-il-divano-perfetto"
+          },
+          {
+            "label": "Leather Naturally: guida ai tipi di finitura della pelle (PDF in inglese)",
+            "href": "https://www.leathernaturally.org/wp-content/uploads/2023/02/LN-Guide_to_leather_making_CONCISE-.pdf"
+          },
+          {
+            "label": "Association for Contract Textiles: come interpretare le prove di abrasione (in inglese)",
+            "href": "https://contracttextiles.org/performance-guidelines/abrasion-disclaimer/"
+          },
+          {
+            "label": "Association for Contract Textiles: proprietà e prove dei tessuti (in inglese)",
+            "href": "https://contracttextiles.org/performance-guidelines/"
+          }
+        ]
+      }
     ],
+    "relatedProduct": { name: "CHESTERFIELD", image: chesterfieldImg }
   },
   {
-    slug: "pulizia-manutenzione-divano-tessuto",
-    title: "Come pulire e mantenere perfetto un divano in tessuto",
-    excerpt:
-      "Le routine settimanali e i trattamenti professionali che allungano la vita del tuo divano in tessuto, macchie comprese.",
-    category: "Cura e Manutenzione",
-    image: divanoFinitoImg,
-    date: "2026-10-28",
-    readTime: 4,
-    relatedProduct: { name: "VENERE", image: venereImg },
-    content: [
+    "slug": "pulizia-manutenzione-divano-tessuto",
+    "title": "Come pulire un divano in tessuto senza lasciare aloni",
+    "excerpt": "Polvere, macchie e fodere: come leggere la scheda del tessuto, scegliere il trattamento e capire quando fermarsi per non lasciare aloni.",
+    "category": "Cura e Manutenzione",
+    "image": "/blog-media/pulizia-manutenzione-divano-tessuto-guida.webp",
+    "imageAlt": "Panno bianco tenuto sopra la seduta di un divano in tessuto chiaro.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-10-28",
+    "updatedAt": "2026-12-14",
+    "readTime": 8,
+    "content": [
       {
-        type: "paragraph",
-        text: "Un divano in tessuto curato nel modo giusto può restare bello come il primo giorno anche dopo 10 anni. Bastano poche abitudini costanti, senza bisogno di prodotti costosi.",
-      },
-      { type: "heading", text: "La routine settimanale" },
-      {
-        type: "list",
-        items: [
-          "Passa l'aspirapolvere con la bocchetta a spazzola morbida su tutta la superficie, cuscini compresi",
-          "Gira e scuoti i cuscini della seduta ogni settimana per distribuire uniformemente l'imbottitura",
-          "Arieggia il salotto regolarmente: l'umidità è il primo nemico dei tessuti",
-        ],
-      },
-      { type: "heading", text: "Come trattare le macchie fresche" },
-      {
-        type: "paragraph",
-        text: "Il segreto è agire subito, senza strofinare. Tampona la macchia con un panno bianco pulito e asciutto per assorbire il liquido in eccesso, partendo dai bordi verso il centro per evitare che si allarghi. Solo dopo, se necessario, intervieni con un detergente specifico testato prima su una zona nascosta.",
+        "type": "paragraph",
+        "text": "Se rovesci qualcosa sul divano in tessuto, assorbi subito il liquido in superficie con un panno bianco pulito, senza strofinare né bagnare nuovamente la zona. Se il rivestimento è asciutto e vuoi semplicemente ravvivarlo, comincia togliendo la polvere con l’accessorio adatto, se previsto dal produttore. Prima di introdurre acqua, detergenti o vapore, leggi la scheda del tuo rivestimento. La parola «tessuto» non basta: cotone, velluto, microfibra e intrecci misti possono avere indicazioni diverse, anche quando due divani si assomigliano."
       },
       {
-        type: "quote",
-        text: "Strofinare una macchia fresca è l'errore più comune: non fa che spingerla più in profondità nelle fibre.",
+        "type": "paragraph",
+        "text": "La pulizia di tutti i giorni, lo smacchiamento e il lavaggio della fodera non sono tre versioni dello stesso lavoro. La prima toglie ciò che si deposita sulla superficie; la seconda interviene su uno sporco circoscritto; la terza interessa una parte intera e dipende da come è costruita. Separarle è il modo più semplice per evitare che una piccola macchia diventi un alone grande quanto il cuscino. Se non riesci a riconoscere il tessuto o a recuperare le istruzioni, limita l’intervento alla rimozione dello sporco superficiale e chiedi indicazioni."
       },
-      { type: "heading", text: "Ogni quanto serve una pulizia professionale?" },
       {
-        type: "paragraph",
-        text: "Per un uso familiare medio, consigliamo un lavaggio professionale a secco o a vapore ogni 12-18 mesi. Questo rimuove polvere, acari e residui in profondità che l'aspirapolvere domestica non riesce a raggiungere, mantenendo anche i colori più vivi nel tempo.",
+        "type": "heading",
+        "text": "Prima di pulire, scopri esattamente che cosa hai sul divano"
       },
+      {
+        "type": "paragraph",
+        "text": "Cerca l’etichetta sotto uno dei cuscini, nel libretto di uso e manutenzione o sulla scheda abbinata all’ordine. Prendi nota del nome o del codice del rivestimento, non soltanto della variante di colore. Una descrizione come «sabbia», «effetto lino» o «vellutato» aiuta a ricordare l’aspetto, ma non identifica il trattamento adatto. Se l’etichetta riguarda la sola fodera, verifica anche le istruzioni del divano: imbottitura, cuciture e parti fisse non seguono necessariamente le medesime regole."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una cerniera non è un via libera per mettere la fodera in lavatrice. Alcune cerniere servono al montaggio o alla manutenzione da parte del produttore. Anche quando il rivestimento è sfoderabile, l’etichetta può richiedere lavaggio professionale, un programma preciso o condizioni specifiche di asciugatura. Non estendere alle parti fisse ciò che è permesso per la seduta. Se il libretto e l’etichetta sembrano in contrasto, conserva una foto di entrambi e chiedi una conferma prima di scegliere il trattamento più comodo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Il simbolo o la temperatura più evidente non è tutta l’istruzione. Controlla se l’indicazione si riferisce a lavaggio a macchina, lavaggio a mano o pulizia a secco, e leggi anche i limiti relativi a candeggio, centrifuga, asciugatura e stiratura. Non indovinare il significato di un simbolo sbiadito. La documentazione del modello o del rivestimento ha più valore di una tabella generica trovata cercando il nome del colore."
+      },
+      {
+        "type": "heading",
+        "text": "La routine leggera: meno polvere, meno interventi aggressivi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se il produttore lo consente, aspira regolarmente con una bocchetta per imbottiti e una potenza compatibile con il rivestimento. Passa senza premere sulle zone più usate, vicino alle cuciture e nello spazio tra seduta e schienale. Evita accessori rigidi o spazzole motorizzate quando le istruzioni non ne prevedono l’uso. Se un tessuto a pelo cambia colore quando cambi direzione, guarda come si comporta alla luce: l’orientamento delle fibre può far sembrare più scura una zona perfettamente pulita."
+      },
+      {
+        "type": "paragraph",
+        "text": "La frequenza dipende da come vivi la stanza. In un salotto usato tutti i giorni, vicino a una strada trafficata o con un animale che sale spesso sul divano, controllare settimanalmente i punti più esposti è un buon promemoria, non un obbligo di lavaggio. In una stanza meno usata può bastare osservare quando polvere, peli e briciole iniziano ad accumularsi. Più semplice è la routine, più è facile seguirla senza ricorrere a prodotti fuori indicazione."
+      },
+      {
+        "type": "paragraph",
+        "text": "Usa un accessorio pulito e dedicato quando possibile. La stessa spazzola passata sul pavimento può riportare sul rivestimento residui che non vedi. Se i cuscini sono mobili, sollevali senza tirare le cuciture e rimontali nella posizione prevista. Non girare sistematicamente un cuscino sagomato che ha lati diversi: segui quello che è previsto dal produttore. Piccoli gesti regolari contano più di un unico trattamento energico a fine stagione."
+      },
+      {
+        "type": "heading",
+        "text": "Una macchia fresca: cosa fare prima di prendere il detergente"
+      },
+      {
+        "type": "paragraph",
+        "text": "Con un liquido appena caduto, appoggia il panno bianco assorbente sulla zona e sollevalo, utilizzando una parte pulita a ogni passaggio. Non allargare la macchia trascinando il panno. Se ci sono frammenti visibili, sollevali delicatamente senza spingerli nella trama e rimuovi il residuo secco con il metodo previsto per quel tessuto. Fermati prima di applicare qualsiasi soluzione: un caffè, un unto e un segno d’inchiostro non richiedono necessariamente la stessa procedura."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se la scheda consente un trattamento specifico, provalo prima in un punto nascosto e lascia asciugare la prova prima di valutarla. Guarda se cambia il colore, se il tessuto diventa più rigido, se resta un bordo o se il panno raccoglie colore. Non considerare riuscita una prova solo perché la zona è ancora umida e sembra più uniforme. Se noti una differenza, non ripetere sull’area visibile. Non mescolare prodotti e non rincorrere l’alone con passaggi sempre più estesi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pensa a due situazioni. Se qualche goccia cade su un cuscino e viene assorbita prima di penetrare, è sensato fermarsi, osservare e leggere la scheda. Se un bicchiere si svuota lungo una cucitura e il liquido arriva nella seduta, non trattarlo come una macchia che interessa soltanto il tessuto: segnala dove è entrato, quanto era il liquido e se la parte sottostante si è bagnata. Per chi deve aiutarti, questa distinzione vale più del nome del prodotto che avevi a portata di mano."
+      },
+      {
+        "type": "heading",
+        "text": "Fodera sfoderabile, vapore e lavaggio: decidi senza improvvisare"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se la fodera può essere lavata a casa secondo le istruzioni, prima di sfilarla fotografa come si appoggia negli angoli, dove passano le cerniere e quali parti possono essere rimosse. Segui le indicazioni su programma e asciugatura, senza aumentare la temperatura per ottenere un risultato più rapido. L’obiettivo non è solo togliere lo sporco: la fodera deve tornare sul cuscino senza alterare forma, colore o aderenza. Evita il rimontaggio quando il rivestimento non è ancora asciutto, a meno che il produttore preveda espressamente una procedura diversa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Su un rivestimento fisso non estendere una pulizia umida a tutto il divano solo perché un piccolo punto è venuto bene. Un trattamento esteso coinvolge superfici, cuciture e zone con maggiore difficoltà di asciugatura. Se sospetti sporco diffuso o residui di detergenti precedenti, chiedi una valutazione professionale. Quando parli con chi interviene, spiega che cosa hai già provato e su quale parte: una macchia non trattata e una passata con diversi prodotti non sono lo stesso punto di partenza."
+      },
+      {
+        "type": "paragraph",
+        "text": "Non usare la macchina a vapore come soluzione predefinita. Il calore e l’umidità non sono compatibili con tutti i rivestimenti e trapassano più facilmente nei bordi e nelle cuciture. Anche una macchina a estrazione, che introduce e recupera liquido, richiede una procedura compatibile con il materiale e la struttura. I consigli dei produttori tessili sulle loro collezioni aiutano a capire il metodo, ma non autorizzano automaticamente lo stesso intervento su altri divani."
+      },
+      {
+        "type": "heading",
+        "text": "Togliere una macchia non significa correggere ogni segno"
+      },
+      {
+        "type": "paragraph",
+        "text": "Osserva il rivestimento da lontano e a luce naturale. Se una zona cambia aspetto quando la guardi dall’altro lato, potrebbe dipendere dalla direzione del pelo o dalla luce, non da una macchia. Se è più chiara anche a tessuto asciutto e da varie angolazioni, confronta una parte esposta al sole o al contatto con una protetta. Non cercare di uniformare una possibile differenza di colore bagnando il resto del divano. Fai due foto nelle stesse condizioni e chiedi quale controllo ha senso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se compaiono pallini, un filo tirato o una cucitura che si apre, il problema non si risolve aggiungendo detergente. Non strappare il filo e non tagliare vicino a una cucitura senza indicazioni. Se il rivestimento è chiaro e noti colore trasferito da jeans o copridivani, informa chi ti assiste prima di usare uno smacchiatore generico. L’origine del segno è la prima domanda utile, non l’estetica del flacone che lo promette invisibile."
+      },
+      {
+        "type": "heading",
+        "text": "Un esempio utile: la seduta più usata non si sporca tutta allo stesso modo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina che il tuo posto abituale sia quello vicino al tavolino. Sul bracciolo c’è un punto più scuro dove appoggi la mano; sul cuscino c’è un segno comparso dopo una bevanda; tra seduta e schienale trovi briciole. Non trattare i tre punti insieme. Registra prima che cosa sai: le briciole sono sporco superficiale, la bevanda ha un evento preciso, il bracciolo si è modificato gradualmente. Per il primo caso può bastare la routine prevista; per il secondo conta la compatibilità dello smacchiamento. Per il terzo serve capire se si tratta di deposito, cambio della direzione del pelo o usura."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un dettaglio che aiuta è fotografare il lato utilizzato e quello meno utilizzato con la stessa luce, senza filtri. Se una fodera può essere pulita secondo etichetta, chiedi come gestire il confronto con le parti fisse o con i cuscini che non stai trattando. L’obiettivo non è far sembrare nuovo solo un quadrato di tessuto: è evitare un intervento casuale che produca contrasti ancora più evidenti. Un professionista può valutare la situazione meglio se gli dici che cosa è cambiato di recente e che cosa non hai ancora toccato."
+      },
+      {
+        "type": "heading",
+        "text": "La scheda da tenere a portata di mano"
+      },
+      {
+        "type": "paragraph",
+        "text": "Annota modello, codice del rivestimento, parti sfoderabili e metodo approvato. Aggiungi il recapito del produttore o del rivenditore e, se scatta un incidente, una foto e la sostanza che pensi sia caduta. Se stai scegliendo un nuovo divano, chiedi una scheda di manutenzione per il tessuto esatto che stai guardando e fatti spiegare la differenza tra un trattamento superficiale e la possibilità di lavare la fodera. «Facile da pulire» non significa necessariamente «lavabile a macchina»."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nei punti vendita BeMade di Meda e Arcore puoi portare una foto dell’etichetta o usare le domande di questa guida quando confronti due rivestimenti. Prima di andare, consulta le informazioni delle singole sedi. Se invece vuoi solo evitare il prossimo incidente, tieni a portata un panno bianco pulito, conserva la scheda del tessuto nel telefono e ricorda la sequenza: assorbi, identifica, poi tratta solo se il tuo rivestimento lo permette."
+      },
+      {
+        "type": "heading",
+        "text": "Fonti e showroom"
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Kvadrat: guida alla manutenzione dei tessuti per imbottiti",
+            "href": "https://www.kvadrat.dk/en/upholstery-textiles/how-to-clean-upholstery"
+          },
+          {
+            "label": "Libretto informativo BeMade (PDF)",
+            "href": "https://www.bemade.it/1758/imgs/pdf/BEMADE_LIBRETTO-INFORMATIVO-PDF.pdf"
+          },
+          {
+            "label": "Showroom BeMade a Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade ad Arcore",
+            "href": "/showroom-arcore"
+          }
+        ]
+      }
     ],
+    "relatedProduct": { name: "VENERE", image: venereImg }
   },
   {
-    slug: "divano-pelle-cura-nel-tempo",
-    title: "Divano in pelle: i segreti per farlo durare una vita",
-    excerpt:
-      "Idratazione, pulizia e piccoli accorgimenti quotidiani per preservare la bellezza della pelle naturale anno dopo anno.",
-    category: "Cura e Manutenzione",
-    image: harvardImg,
-    date: "2026-10-12",
-    readTime: 5,
-    relatedProduct: { name: "LEGEND", image: legendImg },
-    content: [
+    "slug": "divano-pelle-cura-nel-tempo",
+    "title": "Come curare un divano in pelle: pulizia, sole e macchie",
+    "excerpt": "Come prendersi cura del divano in pelle, riconoscere la finitura e distinguere patina, trasferimento di colore e danni superficiali.",
+    "category": "Cura e Manutenzione",
+    "image": "/blog-media/divano-pelle-cura-nel-tempo-guida.webp",
+    "imageAlt": "Dettaglio della cucitura di un divano in pelle color cognac.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-10-12",
+    "updatedAt": "2026-12-14",
+    "readTime": 8,
+    "content": [
       {
-        type: "paragraph",
-        text: "La pelle è un materiale vivo: se trascurata si secca e si screpola, ma se curata con regolarità migliora addirittura con il tempo, sviluppando quella patina calda che rende ogni divano unico.",
-      },
-      { type: "heading", text: "Idratazione: il gesto da non saltare mai" },
-      {
-        type: "paragraph",
-        text: "Ogni 3-4 mesi applica un balsamo idratante specifico per pelle di arredamento, distribuendolo con un panno morbido in movimenti circolari. Questo passaggio previene screpolature e mantiene la flessibilità naturale del materiale, soprattutto nei punti di maggior utilizzo come braccioli e seduta.",
-      },
-      { type: "heading", text: "Attenzione a questi tre nemici" },
-      {
-        type: "list",
-        items: [
-          "Luce solare diretta: sbiadisce il colore e secca la pelle, meglio posizionare il divano lontano dalla finestra o usare tende filtranti",
-          "Fonti di calore dirette: termosifoni e camini seccano la pelle molto più velocemente",
-          "Prodotti chimici aggressivi: mai usare alcol, solventi o detergenti generici non specifici",
-        ],
-      },
-      { type: "heading", text: "Pulizia quotidiana in 30 secondi" },
-      {
-        type: "paragraph",
-        text: "Un panno in microfibra leggermente inumidito con sola acqua, passato ogni settimana, è sufficiente per rimuovere polvere e residui superficiali senza intaccare la pelle. Asciuga sempre con un panno asciutto subito dopo.",
+        "type": "paragraph",
+        "text": "Per mantenere un divano in pelle, spolvera delicatamente con un panno bianco morbido e asciutto se il produttore lo prevede, proteggi il rivestimento dal sole diretto e usa solo i prodotti indicati per la sua finitura. Se cade un liquido, assorbilo subito senza strofinare. Non applicare creme, sapone o solventi finché non hai identificato il rivestimento. Pelle pigmentata, anilina, semi-anilina e nabuk non reagiscono allo stesso modo: l’aspetto liscio o opaco non basta per scegliere un trattamento."
       },
       {
-        type: "paragraph",
-        text: "Tutti i divani in pelle BeMade vengono consegnati con una scheda di manutenzione dedicata e, su richiesta, possiamo consigliarti i prodotti professionali più adatti al tuo modello specifico.",
+        "type": "paragraph",
+        "text": "La cura comincia con un’osservazione, non con un flacone. Un cambiamento lento nelle zone che tocchi tutti i giorni, una striscia di colore trasferito e una screpolatura recente richiedono tre domande diverse. Per capire che cosa puoi fare a casa, tieni a portata il libretto, il codice del rivestimento e una foto scattata a luce naturale. Se mancano le istruzioni, non fare una prova con una goccia d’acqua per identificare la pelle: l’esperimento stesso potrebbe lasciarla segnata."
       },
+      {
+        "type": "heading",
+        "text": "Prima di tutto, identifica la finitura"
+      },
+      {
+        "type": "paragraph",
+        "text": "Su una pelle pigmentata, la colorazione superficiale è più uniforme e la finitura aiuta a proteggere il rivestimento, ma non lo rende impermeabile. L’anilina lascia in genere più leggibili i caratteri naturali della pelle ed è spesso più sensibile ai liquidi e al trasferimento di colore. La semi-anilina abbina un aspetto naturale a una finitura più protettiva, con caratteristiche che cambiano da prodotto a prodotto. Il nabuk ha una superficie vellutata che richiede indicazioni dedicate."
+      },
+      {
+        "type": "paragraph",
+        "text": "Queste descrizioni servono per fare domande, non per assegnare una categoria guardando il divano da lontano. Un colore uniforme non dimostra che la pelle abbia una determinata protezione. Anche la sensazione al tatto può dipendere dalla finitura. Chiedi che cosa significa la denominazione usata nella tua scheda e se c’è una distinzione tra tipo di pelle, finitura e nome commerciale. Le etichette del modello e le indicazioni di chi lo ha realizzato prevalgono su una guida generale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ricostruisci la storia del divano se lo hai ricevuto da un’altra persona o non hai più l’ordine. Chiedi quando è entrato in casa e se è stato trattato con detergenti, oli o prodotti di ripristino. Fai una foto della parte esposta e di una zona poco usata. Queste informazioni non certificano la finitura, ma aiutano il produttore o un professionista a capire se quel segno era già presente e quale intervento è ragionevole valutare."
+      },
+      {
+        "type": "heading",
+        "text": "La routine normale: togliere la polvere, non lucidare a tutti i costi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Controlla braccioli, cuciture e spazio tra seduta e schienale. Se le istruzioni lo permettono, passa un panno bianco morbido e asciutto, senza premere o insistere quando incontri un segno che non viene via. Il panno deve essere pulito anche se sembra innocuo: una piega che trattiene polvere o briciole può agire da abrasivo. Alcuni produttori ammettono una bocchetta morbida per i residui secchi; non usare un accessorio duro direttamente sulla superficie, né un metodo non prescritto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Attenzione ai prodotti che promettono di nutrire qualunque pelle. Una crema compatibile con una determinata rifinizione può modificare tono o lucentezza di un’altra. Balsami per scarpe, oli alimentari e salviette detergenti non sono sostituti della procedura indicata. Non occorre passare un prodotto ogni volta che il divano sembra opaco: prima chiediti se stai vedendo polvere, un cambiamento naturale o residui di applicazioni precedenti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se il manuale prevede espressamente un prodotto di manutenzione, rispetta quantità, frequenza, modalità di applicazione e tempi previsti. Non scegliere il trattamento dal solo colore del divano e non ripetere una passata per correggere subito una differenza ancora umida. Se il metodo prevede una prova nascosta, falla con la procedura indicata, aspetta che sia asciutta e confronta la zona a luce naturale. Alla comparsa di rigidità, trasferimento di colore o un bordo visibile, fermati."
+      },
+      {
+        "type": "heading",
+        "text": "La posizione nella stanza conta quanto la pulizia"
+      },
+      {
+        "type": "paragraph",
+        "text": "Osserva il salotto al mattino e nel pomeriggio. Una porzione del bracciolo può ricevere sole diretto per molto tempo mentre il resto della seduta è all’ombra. Prima di acquistare un prodotto contro lo scolorimento, considera se puoi schermare la luce o modificare la posizione senza ostacolare gli spazi di passaggio. La luce diffusa in una stanza e la striscia di sole che torna ogni giorno sullo stesso cuscino sono condizioni diverse."
+      },
+      {
+        "type": "paragraph",
+        "text": "Considera anche l’aria calda che arriva da un termosifone, un camino o una bocchetta. Le distanze raccomandate variano: non usare una misura trovata sul libretto di un altro prodotto come se valesse per il tuo. Se non puoi cambiare posizione, chiedi al produttore quali misure di protezione sono appropriate. Per asciugare una zona interessata da un liquido, non usare calore diretto o phon per accelerare. Rispetta invece la procedura prevista per quella pelle."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tessuti e abiti possono lasciare colore per contatto. Se usi una coperta intensa su una pelle chiara, verifica che sia appropriata e controlla periodicamente la zona sottostante. Fai attenzione anche agli oggetti appoggiati sempre nello stesso punto, per esempio una borsa con parti metalliche rigide. Prevenire un segno ripetuto costa meno fatica che tentare di uniformare una superficie una volta che il cambiamento è evidente."
+      },
+      {
+        "type": "heading",
+        "text": "Un liquido, una striscia, una screpolatura: non trattarli insieme"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se hai rovesciato una bevanda, assorbi con un panno bianco asciutto tamponando con delicatezza. Prendi una parte pulita del panno quando quella usata è umida. Non allargare la zona e non inseguire la traccia con acqua o alcool. Se la bevanda è filtrata in una cucitura o è caduta in quantità importante, informa il produttore: non stai più osservando soltanto una superficie. Dì che cosa è caduto, quanto tempo è trascorso e che cosa hai fatto finora."
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina una pelle chiara con un’ombra blu sul bordo della seduta, dove si appoggiano spesso i jeans. Il colore potrebbe essere trasferito dal tessuto, ma la scelta del trattamento non si ricava dalla sola fotografia. Non tentare di cancellarlo con una gomma, un solvente o una spugna abrasiva. Osserva dopo la rimozione della polvere, se consentita, e verifica con chi conosce la finitura. Se l’ombra ritorna nello stesso punto, guarda cosa entra in contatto con la seduta prima di pensare a un secondo prodotto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una screpolatura, una pellicola che si solleva o un’area appiccicosa non sono semplicemente sporco. In questi casi evita di applicare una crema nella speranza di ricomporre la superficie. Segna il perimetro del problema con una foto, non con un nastro adesivo appoggiato sulla pelle, e controlla se la zona è vicina a una fonte di calore o a un punto di attrito. Serve una valutazione sul materiale e sui trattamenti precedenti: una pulizia domestica potrebbe rendere più difficile interpretare il danno."
+      },
+      {
+        "type": "heading",
+        "text": "Patina o danno? Guarda come è cambiata la superficie"
+      },
+      {
+        "type": "paragraph",
+        "text": "Su alcune pelli, con l’uso e il tempo si possono rendere più evidenti tonalità o zone con una lucentezza diversa. Questo non significa che qualsiasi segno debba essere accettato come patina, né che tutto vada riportato al colore iniziale. Distingui la comparsa graduale nei punti di contatto, un cambiamento netto sul lato più soleggiato e un segno che coincide con un’operazione di pulizia. Descrivere la sequenza aiuta più che cercare un’etichetta definitiva."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per confrontare le foto, scattale da lontano e da vicino alla stessa ora e senza filtri, includendo se possibile un pannello meno usato. Non provare a uniformare la parte chiara trattando tutta la seduta. Se il divano ha elementi staccabili, non scambiarli senza verificare che siano davvero progettati per essere usati nello stesso modo. È preferibile conservare un riferimento non trattato così chi ti assiste può confrontare il comportamento di due zone."
+      },
+      {
+        "type": "heading",
+        "text": "Un esempio: il salotto è luminoso soltanto da un lato"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un divano color cognac è vicino alla portafinestra. Il lato rivolto alla luce sembra più chiaro, mentre il bracciolo del posto abituale è più lucido. Prima di pensare a una differenza di qualità tra le due parti, osserva quando le condizioni cambiano e come usi ciascuna seduta. Sposta, se possibile, la tenda durante le ore di sole diretto e confronta le foto nel tempo. Non aspettarti di recuperare il colore con una crema generica: ridurre un’esposizione futura e ripristinare un colore già cambiato sono due lavori diversi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se scegli un divano per la stessa stanza, racconta al consulente quanto sole prende la seduta e come è disposta rispetto alle fonti di calore. La domanda non è «quale pelle non cambia mai», ma «come si comporta questa finitura in una stanza come la mia e quali indicazioni mi lasci per mantenerla?». Uscirai con un criterio più utile di una semplice preferenza per una tinta."
+      },
+      {
+        "type": "heading",
+        "text": "Le domande giuste prima dell’acquisto e quando serve aiuto"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prima dell’acquisto chiedi il nome della finitura, la scheda di manutenzione e cosa fare in caso di liquido o trasferimento di colore. Porta la foto della posizione prevista: dove batte la luce, quanto è vicino il riscaldamento e quali posti saranno i più usati. Guarda il campione se possibile con una luce simile a quella di casa, ma non estrapolare la sua tolleranza ai liquidi da una dimostrazione su un altro rivestimento. Chiedi quali verifiche e prodotti si applicano esattamente alla variante che ti interessa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando il divano è già in casa, conserva il riferimento dell’ordine e le istruzioni insieme. Se vedi un cambio rapido, il danno si allarga o hai già provato più prodotti, fermati e richiedi una valutazione indicando i fatti: finitura dichiarata, tipo di segno, superficie asciutta o bagnata, trattamenti già tentati. Una sequenza di interventi casuali può confondere il risultato. Una foto e un elenco breve aiutano chi ti risponde a dirti qual è il prossimo passo sensato."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nelle sedi BeMade di Meda e Arcore puoi usare questa guida per confrontare campioni e chiedere la scheda della finitura specifica, verificando prima le informazioni della sede se intendi fare una visita. Se cerchi una regola da ricordare a casa, eccola: polvere con delicatezza, sole diretto sotto controllo, liquidi tamponati subito, prodotti soltanto quando il produttore li indica. I cambiamenti che non riesci a riconoscere meritano un controllo, non un trattamento più forte."
+      },
+      {
+        "type": "heading",
+        "text": "Fonti e showroom"
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Natuzzi Italia: guida di cura e manutenzione, per tipo di pelle (PDF)",
+            "href": "https://static.natuzzi.com/production/files/CARE_MAINTENANCE_NATUZZI_ITALIA.pdf"
+          },
+          {
+            "label": "Libretto informativo BeMade (PDF)",
+            "href": "https://www.bemade.it/1758/imgs/pdf/BEMADE_LIBRETTO-INFORMATIVO-PDF.pdf"
+          },
+          {
+            "label": "Showroom BeMade a Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade ad Arcore",
+            "href": "/showroom-arcore"
+          }
+        ]
+      }
     ],
+    "relatedProduct": { name: "LEGEND", image: legendImg }
   },
   {
-    slug: "dal-legno-al-salotto-artigianato-bemade",
-    title: "Dal legno al salotto: come nasce un divano artigianale BeMade",
-    excerpt:
-      "Un viaggio dentro la nostra fabbrica in Brianza: le fasi di lavorazione che trasformano legno e tessuto in un divano su misura.",
-    category: "Artigianato",
-    image: artigianoImg,
-    date: "2026-09-30",
-    readTime: 7,
-    relatedProduct: { name: "HARVARD", image: harvardImg },
-    content: [
+    "slug": "dal-legno-al-salotto-artigianato-bemade",
+    "title": "Dal legno al salotto: come valutare un divano artigianale",
+    "excerpt": "Struttura, sostegno, rivestimento e cuciture: cosa osservare in showroom per confrontare il divano esposto con quello che vuoi ordinare.",
+    "category": "Artigianato",
+    "image": "/blog-media/dal-legno-al-salotto-artigianato-bemade-guida.webp",
+    "imageAlt": "Mani al banco da lavoro accanto al rivestimento di una seduta in tessuto chiaro.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un prodotto o uno showroom BeMade.",
+    "date": "2026-09-30",
+    "updatedAt": "2026-12-14",
+    "readTime": 8,
+    "content": [
       {
-        type: "paragraph",
-        text: "Ogni divano BeMade nasce nello stesso luogo in cui la tradizione del mobile in Brianza affonda le radici da oltre tre secoli. Non un magazzino, ma un vero laboratorio dove ogni fase è seguita da mani esperte.",
-      },
-      { type: "heading", text: "1. Il telaio: le fondamenta del divano" },
-      {
-        type: "paragraph",
-        text: "Si parte dal taglio del legno massello e multistrato, assemblato con incastri e rinforzi — non semplici graffette — per garantire una struttura che non cede nel tempo. È la fase che determina, più di ogni altra, la vita utile del divano.",
-      },
-      { type: "heading", text: "2. Meccanismi e imbottitura" },
-      {
-        type: "paragraph",
-        text: "Sul telaio vengono montati i meccanismi relax (quando previsti) e le cinghie elastiche o le molle a sacco. Segue l'imbottitura, realizzata a strati con densità differenti: più rigida in profondità per il sostegno, più morbida in superficie per il comfort al primo contatto.",
-      },
-      { type: "heading", text: "3. Taglio e cucitura del rivestimento" },
-      {
-        type: "list",
-        items: [
-          "Il tessuto o la pelle vengono tagliati su modelli dedicati a ogni forma di divano",
-          "La cucitura è realizzata punto per punto, controllando ogni cucitura prima di procedere",
-          "I dettagli come capitonné, piping e cuciture a vista vengono rifiniti a mano",
-        ],
-      },
-      { type: "heading", text: "4. Montaggio finale e controllo qualità" },
-      {
-        type: "paragraph",
-        text: "Il rivestimento viene applicato alla struttura imbottita, e il divano completo passa attraverso un controllo qualità su oltre 20 punti: stabilità, allineamento dei cuscini, scorrimento dei meccanismi e verifica delle cuciture.",
+        "type": "paragraph",
+        "text": "Un divano artigianale si valuta meglio seguendo il percorso delle decisioni: dalla configurazione che hai davanti in showroom alla scheda di quello che vuoi ordinare. Non basta vedere una cucitura dritta o sentire che la seduta è morbida. Bisogna capire che cosa hai provato, che cosa sarà uguale nel tuo ordine e come saranno documentate le differenze. Struttura, sostegno, rivestimento e finiture contribuiscono al risultato insieme. In questa guida le usiamo per costruire un confronto pratico, non una classifica di materiali."
       },
       {
-        type: "quote",
-        text: "Zero intermediari significa che il divano che vedi in showroom è lo stesso che esce dal nostro laboratorio: nessun passaggio, nessun ricarico nascosto.",
+        "type": "paragraph",
+        "text": "BeMade presenta sul proprio sito la produzione di divani artigianali e la possibilità di scegliere soluzioni su misura. Questa è la descrizione pubblica del marchio. Per sapere come è costruito un modello o che cosa si può modificare, chiedi sempre conferma per la configurazione esatta: due divani con lo stesso nome possono essere presentati con rivestimenti, moduli o accessori differenti. Una visita a Meda o ad Arcore è utile se permette di trasformare una preferenza in una richiesta che un’altra persona saprebbe leggere e riconoscere."
       },
       {
-        type: "paragraph",
-        text: "Questo processo, interamente svolto nei nostri showroom-fabbrica di Meda e Arcore, è anche il motivo per cui possiamo offrire la massima personalizzazione: dimensioni, rivestimento e meccanismo si decidono insieme a te, prima che il divano prenda forma.",
+        "type": "heading",
+        "text": "Dal disegno alla struttura: cosa farsi spiegare"
       },
+      {
+        "type": "paragraph",
+        "text": "Un divano inizia con un insieme di vincoli. Deve occupare un certo spazio, sostenere le persone che lo usano e convivere con gesti quotidiani come alzarsi, spostare un cuscino o raggiungere una presa. Le parti che non si vedono possono essere difficili da giudicare a occhio; chiedere come sono definite è più utile di un confronto fondato su una sola etichetta. Parti dalla disposizione proposta, poi chiedi quali componenti e giunzioni sono descritti nella scheda della variante esposta e in quella che vuoi ordinare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per esempio, un divano a due posti privo di meccanismi e una composizione angolare con più moduli possono chiedere verifiche diverse. Nella seconda interessano anche gli allineamenti, le giunzioni tra elementi e la stabilità del risultato montato. Chiedi come si riconoscono i moduli in un disegno, in quale ordine si compongono e che cosa determina l’ingombro finale. Non serve prescrivere come deve lavorare chi lo costruisce. Serve distinguere le scelte che puoi fare da quelle già definite dal sistema."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se ti mostrano un campione di materiale, chiedi a quale parte corrisponde. Un pezzetto di legno appoggiato sul tavolo non dice da solo come sono fatti traversi, giunti o zone di raccordo. Anche la sensazione di solidità del campione non sostituisce la scheda del prodotto. Se una caratteristica incide sulla scelta, chiedi che venga descritta nel documento commerciale in modo leggibile, con le eventuali condizioni applicabili. Evita promesse generiche sul numero di anni che il divano dovrebbe durare senza conoscere uso e manutenzione."
+      },
+      {
+        "type": "heading",
+        "text": "Sostegno e imbottitura: prova, poi dai un nome a ciò che senti"
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando ti siedi, distingui il primo contatto da quello che succede dopo qualche minuto. Una seduta può sembrarti accogliente subito e farti poi desiderare più sostegno; un’altra può apparire compatta ma facilitarti quando ti alzi. Prova con la schiena appoggiata e con i piedi a terra, poi nella posizione che usi di solito a casa. Se condividi il divano, ripeti il confronto con chi lo usa: la stessa profondità può risultare comoda a una persona e troppo abbondante a un’altra."
+      },
+      {
+        "type": "paragraph",
+        "text": "Anziché chiedere semplicemente quale seduta sia migliore, descrivi che cosa ti serve. «Mi piace appoggiare tutta la schiena ma vorrei alzarmi senza spingere troppo sui braccioli» è un’indicazione più concreta di «lo voglio comodo». Se il cuscino dell’esemplare esposto è diverso da quello previsto dal preventivo, chiedi in che cosa cambia la configurazione e se puoi provare un esempio più vicino. Non aspettarti che un piccolo campione di imbottitura riproduca il comportamento dell’intero insieme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se il divano ha elementi regolabili o mobili, prova ciascuna posizione utile, non soltanto quella fotografata. Osserva dove vanno cuscini, plaid e oggetti vicini durante il movimento. Considera anche chi potrebbe trovare scomodo quel gesto. Chiedi quali parti rimangono accessibili per la pulizia quotidiana e come si consultano le istruzioni del modello. Una finitura gradevole conta, ma conta anche poter usare il divano senza dover ogni volta riconfigurare la stanza."
+      },
+      {
+        "type": "heading",
+        "text": "Il rivestimento: dal campione steso alla superficie vera"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una stoffa vista in piano su un piccolo rettangolo è diversa dalla stessa stoffa tesa su un bracciolo curvo o appoggiata sullo schienale. Sui raccordi si notano ombre e direzione della trama; sui cuscini ampi si vede come il colore reagisce vicino agli altri tessuti. Chiedi di osservare il campione più grande disponibile in verticale e in orizzontale. Confrontalo con il pavimento, le tende o una foto scattata a casa, ricordando che la fotografia non è sufficiente per confermare il colore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fatti indicare il codice esatto del rivestimento, non soltanto il nome della famiglia. Se vuoi combinare due materiali, chiedi dove comparirà ciascuno e come sarà realizzato il passaggio. Per disegni grandi o trame direzionali, domanda come vengono orientate sulle diverse superfici e che cosa è realistico aspettarsi vicino a uno spigolo. Non attribuire a una sola fotografia una precisione che non ha. È più efficace annotare la scelta e conservare l’identificazione del campione previsto per l’ordine."
+      },
+      {
+        "type": "paragraph",
+        "text": "La manutenzione entra qui nella scelta. Se hai esigenze precise, chiedi le istruzioni del rivestimento scelto prima di decidere, anche quando il materiale ha un nome commerciale rassicurante. Sfoderabile non equivale automaticamente a lavabile in lavatrice, e un’indicazione generica per il tessuto non vale per ogni parte del divano. Chiedi come si interviene sulle parti non removibili e che cosa è indicato per eventuali macchie, senza presumere che uno stesso trattamento sia adatto a materiali diversi."
+      },
+      {
+        "type": "heading",
+        "text": "Cuciture e dettagli che vale la pena osservare"
+      },
+      {
+        "type": "paragraph",
+        "text": "Guarda il divano da vicino e poi dal punto in cui lo vedrai normalmente. Un bordo può essere discreto quando osservi un piccolo tratto e diventare importante lungo un’intera seduta. Una cucitura in contrasto può evidenziare il disegno, mentre una più vicina al tono del rivestimento può far emergere soprattutto la forma. Non esiste un risultato universalmente superiore. Chiedi di vedere come un dettaglio continua sul frontale, vicino ai braccioli e verso la parte posteriore, specialmente se il divano dividerà due ambienti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Controlla i punti che per la tua stanza restano in vista. Se il divano sarà a centro stanza, il retro entra nel progetto quanto il fronte. Se avrà un lato accostato a una libreria, osserva quanto spazio resta vicino al bracciolo e come puoi raggiungerlo per pulire. Annotare queste cose prima dell’ordine evita di valutare un manufatto soltanto dalla prospettiva del catalogo, che potrebbe essere diversa da quella che avrai ogni giorno dalla porta o dal tavolo."
+      },
+      {
+        "type": "heading",
+        "text": "Un esempio: la stessa forma, due richieste diverse"
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina due famiglie che apprezzano lo stesso divano esposto. Una lo mette di fronte alla televisione, l’altra lo usa come limite tra soggiorno e zona pranzo. Nel primo caso la domanda principale può riguardare l’appoggio della schiena e la distanza dal tavolino. Nel secondo possono pesare di più la vista del retro e il passaggio intorno ai moduli. La forma di partenza è la stessa, ma le due schede d’ordine non dovrebbero essere copiate l’una dall’altra."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per la prima famiglia potresti scrivere quali persone hanno provato la seduta, se vogliono lo stesso sostegno e che spazio libero intendono mantenere davanti. Per la seconda, aggiungeresti la disposizione vista dalla zona pranzo, i lati visibili e la posizione delle eventuali giunzioni. Entrambe dovrebbero indicare il codice del rivestimento, il lato dei moduli e quali dettagli sono ancora da confermare. Si tratta di esempi inventati, non di configurazioni disponibili o di un servizio promesso per ogni modello."
+      },
+      {
+        "type": "heading",
+        "text": "Prima della conferma: confronta tre cose sullo stesso foglio"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tieni insieme la versione provata, il disegno o la descrizione ricevuta e la configurazione richiesta. Segna differenze esplicite: una profondità diversa, un piedino diverso, un rivestimento con un altro codice. Chiedi di distinguere una preferenza non definitiva da una scelta che deve essere mantenuta. Leggi anche cosa succede se un dettaglio va confermato dopo un rilievo o dopo l’approvazione del campione. Una buona domanda finale è: «Se consegnassi questo foglio a un’altra persona, capirebbe esattamente quale divano sto ordinando?»."
+      },
+      {
+        "type": "paragraph",
+        "text": "Infine, separa ciò che riguarda l’oggetto da ciò che riguarda la consegna e l’assistenza. Le misure dei colli e l’accesso alla stanza non si deducono dalle dimensioni del divano montato. Istruzioni, modalità di consegna e condizioni commerciali vanno chieste per l’ordine concreto, non ricavate dalla descrizione generale di un articolo. Porta le foto e le misure nei punti vendita BeMade di Meda e Arcore quando vuoi fare un confronto in presenza. L’obiettivo della visita non è imparare a costruire un divano: è poter spiegare che cosa hai scelto e perché."
+      },
+      {
+        "type": "heading",
+        "text": "Come tenere traccia delle scelte dopo la visita"
+      },
+      {
+        "type": "paragraph",
+        "text": "Riprendi gli appunti quando sei a casa e puoi guardare il salotto. Segna un dettaglio che vuoi sicuramente mantenere, uno su cui sei ancora indeciso e una domanda da riportare in showroom. Per esempio, potresti confermare la vista del retro e il colore del filato, ma lasciare aperto il lato della penisola finché non hai ricontrollato la portafinestra. Se un secondo preventivo propone un’altra configurazione, confronta nello stesso ordine struttura dichiarata, tipo di seduta, codice del rivestimento e parti in vista. Così un prezzo diverso non sembra automaticamente un affare o un sovrapprezzo: puoi capire quali scelte sono state davvero preventivate e quali devono ancora essere discusse."
+      },
+      {
+        "type": "paragraph",
+        "text": "Puoi fare lo stesso anche quando non scegli subito. Conserva la data della visita e la versione del disegno, così quando riprendi il progetto sai che cosa era stato provato. Se nel frattempo cambia un arredo fisso o arriva un nuovo campione, aggiorna solo la parte interessata e ricontrolla le domande ancora aperte."
+      },
+      {
+        "type": "heading",
+        "text": "Showroom e risorse"
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Showroom BeMade a Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade ad Arcore",
+            "href": "/showroom-arcore"
+          },
+          {
+            "label": "BeMade: produzione artigianale e proposte su misura",
+            "href": "https://www.bemade.it/"
+          }
+        ]
+      }
     ],
+    "relatedProduct": { name: "HARVARD", image: harvardImg }
   },
   {
-    slug: "tendenze-colore-salotto-2026",
-    title: "Le tendenze colore 2026 per il salotto: cosa scegliere oggi",
-    excerpt:
-      "Dalle tonalità terrose ai verdi profondi: le palette che stanno definendo gli arredi di tendenza quest'anno, e come abbinarle.",
-    category: "Tendenze & Design",
-    image: venereImg,
-    date: "2026-09-15",
-    readTime: 5,
-    relatedProduct: { name: "VENERE", image: venereImg },
-    content: [
+    "slug": "tendenze-colore-salotto-2026",
+    "title": "Colori del salotto 2026: tre palette da provare a casa",
+    "excerpt": "Oliva e avorio, sabbia e ruggine, oppure blu polveroso e grigio pietra: come scegliere divano e palette con la luce reale di casa.",
+    "category": "Tendenze & Design",
+    "image": "/blog-media/tendenze-colore-salotto-2026-guida.webp",
+    "imageAlt": "Divano verde oliva, pareti beige e campioni di tessuto su un tavolino in legno.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un prodotto o uno showroom BeMade.",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-14",
+    "readTime": 8,
+    "content": [
       {
-        type: "paragraph",
-        text: "Il salotto resta il cuore della casa, e il colore del divano — il pezzo più grande e più visto della stanza — ne determina l'atmosfera. Ecco le direzioni che stiamo vedendo emergere con più forza.",
+        "type": "paragraph",
+        "text": "Per scegliere i colori del salotto nel 2026, parti da ciò che non vuoi cambiare: pavimento, infissi, grandi mobili e luce. Scegli poi una base, un secondo colore che sostenga il divano e un accento piccolo da poter cambiare con facilità. Prova i campioni nella stanza, al mattino e con la luce artificiale della sera. È un metodo più affidabile di un elenco di colori del momento: una combinazione vista in una fotografia può apparire ben diversa vicino al tuo parquet o sotto la lampada che usi dopo cena."
       },
-      { type: "heading", text: "Tonalità terrose e calde" },
       {
-        type: "paragraph",
-        text: "Bordeaux profondi, terracotta e marroni caldi continuano a dominare: sono colori che trasmettono calore ed eleganza, perfetti sia in ambienti classici che contemporanei, e si abbinano splendidamente con legni scuri e dettagli in ottone.",
+        "type": "paragraph",
+        "text": "Le palette di questa guida sono proposte pratiche, non una rilevazione di mercato né una promessa su quali rivestimenti siano disponibili in negozio. Se stai arredando un salotto a Meda, ad Arcore o altrove in Brianza, i passaggi sono gli stessi: descrivi la luce di casa, individua le superfici che restano e porta ai confronti campioni reali. Lo showroom è utile per vedere una texture più grande e provare il divano, ma l’ultima verifica di colore appartiene alla tua stanza."
       },
-      { type: "heading", text: "Verde petrolio e salvia" },
       {
-        type: "paragraph",
-        text: "Il verde, in tutte le sue declinazioni più profonde, resta una delle scelte più versatili: funziona come colore protagonista in un salotto minimal, ma anche come nota di contrasto elegante accanto a crema e beige.",
+        "type": "heading",
+        "text": "Prima dei colori, fai l’inventario della stanza"
       },
-      { type: "heading", text: "Neutri caldi come base sicura" },
       {
-        type: "list",
-        items: [
-          "Crema e beige: senza tempo, si abbinano a qualsiasi stile e colore di accento",
-          "Grigio tortora: un intermedio perfetto tra freddo e caldo, molto richiesto negli ultimi anni",
-          "Tortora e panna con cuscini colorati: la soluzione per chi vuole poter cambiare mood senza cambiare divano",
-        ],
+        "type": "paragraph",
+        "text": "Scrivi cinque cose che resteranno anche dopo l’acquisto: il pavimento, per esempio, la libreria, le tende, il tavolo e le porte. Per ognuna annota se visivamente tende al caldo, al freddo o se è difficilmente classificabile. La distinzione non serve a vietare accostamenti: rende riconoscibile un contrasto che altrimenti attribuiresti per errore al solo colore del divano. Una stanza con legno miele e una con gres grigio possono entrambe accogliere un verde, ma hanno bisogno di confronti diversi."
       },
-      { type: "heading", text: "Il consiglio pratico" },
       {
-        type: "paragraph",
-        text: "Se non sei sicuro su un colore deciso per il divano — il pezzo d'arredo più costoso e duraturo del salotto — opta per una base neutra e gioca con cuscini, tappeti e tende per seguire le tendenze senza doverti impegnare per sempre. È anche la scelta più intelligente dal punto di vista dell'investimento.",
+        "type": "paragraph",
+        "text": "Fotografa lo stesso angolo in due momenti del giorno. Le foto servono a mostrare la relazione tra mobili e superfici, non a riprodurre fedelmente i toni: telefono e schermo possono modificarli. Se puoi, porta anche un campione del pavimento, una stoffa delle tende o un elemento facilmente trasportabile. A casa, disponi i materiali nella posizione in cui li vedrai: la parete in verticale, il tappeto a terra e il tessuto appoggiato dove arriverà la seduta."
       },
+      {
+        "type": "paragraph",
+        "text": "Prendi nota di quanta parte del pavimento rimarrà visibile. Se il tappeto copre quasi tutta la zona della conversazione, diventa una superficie importante nella palette, non soltanto un accessorio. Lo stesso vale per una parete occupata da una libreria o per tendaggi a tutta altezza. Prima di acquistare un divano molto saturo, prova a immaginarlo in relazione a questi volumi. Se ogni superficie cerca di dominare la vista, anche colori individualmente piacevoli possono far sembrare la zona più disordinata."
+      },
+      {
+        "type": "heading",
+        "text": "Palette 1: avorio caldo, oliva smorzato, legno"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una base avorio caldo e un divano oliva smorzato possono funzionare quando vuoi un ambiente tranquillo ma non completamente neutro. Il legno può collegare i due toni, in particolare se è presente anche in un tavolino o in una cornice. Non serve che tutto il legno sia della stessa finitura: guarda piuttosto se un elemento molto aranciato assorbe tutta l’attenzione. Per l’accento prova prima un piccolo oggetto in terracotta, poi valuta se ripeterlo in un tessile."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se la stanza è poco luminosa, verifica l’oliva nel punto più in ombra. Un tessuto che appare verde in negozio può sembrare un grigio scuro vicino alla parete di casa la sera. Non è necessariamente un problema, ma deve piacerti anche in quella condizione. Se diventa troppo cupo, prova una versione meno profonda o una parete più luminosa; non compensare automaticamente con molti accenti chiari. La scelta più semplice è spesso ridurre il contrasto tra due elementi grandi e lasciarlo a un dettaglio."
+      },
+      {
+        "type": "heading",
+        "text": "Palette 2: sabbia, ruggine, un bianco non brillante"
+      },
+      {
+        "type": "paragraph",
+        "text": "La sabbia può fare da base a una stanza che si scalda con tessuti e accessori. Un divano ruggine può essere protagonista, oppure puoi tenere il divano neutro e mettere il ruggine in uno o due elementi sostituibili. Sono due progetti diversi: nel primo investi sul colore che vuoi vedere ogni giorno, nel secondo puoi cambiare atmosfera con cuscini e piccoli oggetti. Se non sai ancora quale desideri, prova la seconda impostazione con ciò che già possiedi prima di impegnarti sulla superficie più grande."
+      },
+      {
+        "type": "paragraph",
+        "text": "Controlla il rapporto con i toni del pavimento. Sabbia e ruggine vicino a un parquet giallo possono risultare più caldi del previsto. Un bianco poco brillante su una tenda o su una grande superficie può introdurre una pausa, ma deve essere guardato vicino al resto: non tutti i bianchi si accostano nello stesso modo. Se hai già lampade calde che vuoi conservare, confronta i campioni anche alla sera. Non scegliere prima il bianco da una pagina web sperando che faccia da sfondo neutro a qualunque materiale."
+      },
+      {
+        "type": "heading",
+        "text": "Palette 3: grigio pietra, blu polveroso, ottone discreto"
+      },
+      {
+        "type": "paragraph",
+        "text": "Il blu polveroso è una possibilità per chi vuole un colore riconoscibile ma non acceso. Accanto a una base grigio pietra può rendere leggibile la forma di un divano senza staccarla troppo dal resto. Prova una finitura metallica in pochi dettagli, per esempio una lampada o una maniglia già presente, anziché aggiungere più materiali solo per completare uno schema. Un dettaglio caldo può essere interessante proprio perché è in minoranza: se lo replichi ovunque, cambia il bilanciamento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nei soggiorni dove il pavimento è già freddo e la luce entra poco, il risultato può sembrare più severo che in fotografia. Prova a inserire un elemento morbido vicino al pavimento, come un tappeto con una texture evidente, prima di sostituire tutti i colori. La consistenza di un materiale può modificare la percezione della stanza senza introdurre un’altra tinta protagonista. Se stai scegliendo anche le tende, guarda l’insieme quando sono aperte e quando filtrano la luce, perché le due condizioni possono far cambiare il contrasto."
+      },
+      {
+        "type": "heading",
+        "text": "Scala e trama: perché il campione non basta"
+      },
+      {
+        "type": "paragraph",
+        "text": "Il campione dice la direzione, non l’effetto dell’intero divano. Una superficie ampia può dare più peso alla tinta, e una trama può creare piccole ombre che fanno apparire il colore meno uniforme. Chiedi di vedere, se disponibile, un elemento rivestito più grande o un campione con la stessa lavorazione. Tienilo anche nel verso in cui sarà davanti ai tuoi occhi. Non trasformare una differenza vista su una foto di catalogo in una certezza sul tessuto che ordinerai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per la parete è utile provare un campione su un supporto mobile, vicino al punto dove si incontrano divano e pavimento. Muovilo tra una zona illuminata e una più protetta dalla luce. Appoggialo prima dietro il divano, poi vicino all’angolo con tenda e libreria. Scrivi quale combinazione funziona in entrambe le posizioni e quale solo in una. La guida del produttore di pitture citata nelle risorse propone proprio l’uso di campioni per osservare il colore sotto diverse condizioni: non sostituisce la prova con i tuoi materiali."
+      },
+      {
+        "type": "heading",
+        "text": "Due progetti ipotetici, la stessa stanza"
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina un soggiorno con parquet miele, tenda avorio e una libreria scura. La famiglia vuole una stanza calda ma non tutta marrone. In una prima proposta il divano è oliva e l’accento ruggine è piccolo. Nella seconda il divano è sabbia e il colore compare soprattutto in tessili e opere appese. Entrambe usano elementi già presenti. La differenza è dove mettono il colore meno facile da sostituire: sulla seduta grande oppure su oggetti che si possono spostare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per confrontarle, fotografa un campione delle due stoffe nella stessa posizione a metà giornata e poi con la lampada del soggiorno. Non cercare di decretare quale foto sia più bella: registra in quale condizione ciascuna combinazione perde qualcosa. L’oliva potrebbe risultare troppo scuro alla sera, mentre la sabbia potrebbe diventare troppo simile alla tenda di giorno. Anche il risultato opposto sarebbe possibile. Il caso è illustrativo, e non indica modelli specifici BeMade o disponibilità in showroom."
+      },
+      {
+        "type": "heading",
+        "text": "Prima di decidere, porta un confronto in showroom"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prepara una piccola scheda: superfici da tenere, fonte di luce, due colori candidati, una preferenza per la trama e un’alternativa. Porta il campione del pavimento o il tessuto delle tende se riesci, insieme a una foto d’insieme. In showroom, confronta le superfici senza sovrapporle completamente. Se provi il divano e ti piace, chiedi il codice del rivestimento, la variante esposta e quali differenze ci sono rispetto a quella che puoi ordinare. Annota anche come si consulta la relativa scheda di manutenzione."
+      },
+      {
+        "type": "paragraph",
+        "text": "A Meda o ad Arcore puoi partire dalle pagine delle sedi per controllare i riferimenti aggiornati. Non dare per scontato che una certa variante sia esposta in entrambe: verifica prima se vuoi provare un abbinamento preciso. Tornato a casa, riguardalo con la luce di due momenti del giorno. Il criterio finale è semplice: quale combinazione ti piace nelle condizioni in cui usi davvero la stanza, con gli oggetti che vuoi conservare? Una palette convincente per il 2026 deve poter restare convincente anche quando cambia la stagione."
+      },
+      {
+        "type": "heading",
+        "text": "Se devi scegliere prima il divano che il resto"
+      },
+      {
+        "type": "paragraph",
+        "text": "Non è necessario avere già comprato tende, tappeti e lampade. Se il divano viene prima, prova la palette con il pavimento e una sola superficie di sfondo. Poi scegli una preferenza per gli elementi che arriveranno dopo, senza fissare in anticipo tutti i codici. Per esempio, puoi decidere che il tappeto sarà più chiaro della seduta e che l’accento dovrà restare in piccoli oggetti. Se invece non vuoi cambiare nulla al contorno, considera una prova in più vicino al mobile più grande. Quella è la superficie che vedrai insieme al divano ogni giorno, anche se appare appena fuori dall’inquadratura delle foto d’ispirazione."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando annoti l’alternativa, non scegliere soltanto un colore più chiaro o più scuro. Prova anche una trama meno evidente nella stessa famiglia: il cambiamento potrebbe risolvere la sensazione di disordine senza togliere il colore che ti piace."
+      },
+      {
+        "type": "heading",
+        "text": "Showroom e risorse"
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Showroom BeMade a Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade ad Arcore",
+            "href": "/showroom-arcore"
+          },
+          {
+            "label": "Benjamin Moore: come provare i campioni di colore",
+            "href": "https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/painting-101/choosing-paint-samples"
+          }
+        ]
+      }
     ],
+    "relatedProduct": { name: "VENERE", image: venereImg }
   },
 ];
 

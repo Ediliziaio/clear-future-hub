@@ -90,7 +90,7 @@ const renderBlock = (block: ContentBlock, index: number) => {
     case "paragraph":
     default:
       return (
-        <p key={index} className="text-cream/80 text-sm md:text-base leading-relaxed my-4">
+        <p key={index} className={index === 0 ? "text-cream text-base md:text-lg leading-relaxed my-5 font-medium" : "text-cream/80 text-base leading-relaxed my-5"}>
           {block.text}
         </p>
       );
@@ -122,7 +122,7 @@ const BlogArticle = () => {
     description: article.excerpt,
     image: [imageUrl],
     datePublished: article.date,
-    dateModified: article.date,
+    dateModified: article.updatedAt ?? article.date,
     author: { "@type": "Organization", name: "BeMade S.r.l." },
     publisher: {
       "@type": "Organization",
@@ -149,6 +149,8 @@ const BlogArticle = () => {
         <meta property="og:title" content={article.title} />
         <meta property="og:description" content={article.excerpt} />
         <meta property="og:type" content="article" />
+        <meta property="article:published_time" content={article.date} />
+        <meta property="article:modified_time" content={article.updatedAt ?? article.date} />
         <meta property="og:url" content={pageUrl} />
         <meta property="og:image" content={imageUrl} />
         <meta name="twitter:card" content="summary_large_image" />
@@ -205,7 +207,10 @@ const BlogArticle = () => {
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3 text-xs md:text-sm text-cream/50 mb-8 pb-8 border-b border-border">
             <span className="flex items-center gap-1.5">
               <Calendar className="w-4 h-4" />
-              {formatDate(article.date)}
+              <time dateTime={article.date}>{formatDate(article.date)}</time>
+              {article.updatedAt && (
+                <span> · Aggiornato il <time dateTime={article.updatedAt}>{formatDate(article.updatedAt)}</time></span>
+              )}
             </span>
             <span className="flex items-center gap-1.5">
               <Clock className="w-4 h-4" />
@@ -243,10 +248,10 @@ const BlogArticle = () => {
             </div>
           </div>
 
-          <div className="rounded-2xl overflow-hidden mb-10 border border-border">
-            <img src={article.image} alt={article.imageAlt ?? article.title} className="w-full h-64 md:h-96 object-cover" />
-            {article.imageCaption && <p className="px-4 py-3 text-xs text-cream/70">{article.imageCaption}</p>}
-          </div>
+          <figure className="rounded-2xl overflow-hidden mb-10 border border-border">
+            <img src={article.image} alt={article.imageAlt ?? article.title} width={1200} height={630} className="w-full h-auto aspect-[1200/630] object-cover" />
+            {article.imageCaption && <figcaption className="px-4 py-3 text-xs text-cream/70">{article.imageCaption}</figcaption>}
+          </figure>
 
           {/* Content */}
           <div data-editorial-body>{article.content.map(renderBlock)}</div>
@@ -310,7 +315,7 @@ const BlogArticle = () => {
                     <div className="relative h-40 overflow-hidden">
                       <img
                         src={item.image}
-                        alt={item.title}
+                        alt={item.imageAlt ?? item.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"
                       />
