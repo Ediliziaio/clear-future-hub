@@ -10,6 +10,8 @@ import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { blogArticles, CATEGORIES } from "@/data/blogArticles";
 import BlogCTA from "@/components/bemade/BlogCTA";
+import InlineContactForm from "@/components/bemade/InlineContactForm";
+import { useScrollToHash } from "@/hooks/useScrollToHash";
 
 const formatDate = (iso: string) =>
   new Date(iso).toLocaleDateString("it-IT", {
@@ -21,6 +23,8 @@ const formatDate = (iso: string) =>
 const Blog = () => {
   const [query, setQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
+
+  useScrollToHash();
 
   const sorted = useMemo(
     () => [...blogArticles].sort((a, b) => (a.date < b.date ? 1 : -1)),
@@ -76,12 +80,12 @@ const Blog = () => {
             >
               Torna al sito
             </Link>
-            <Link
-              to="/#showroom"
+            <a
+              href="#showroom"
               className="inline-flex items-center justify-center bg-primary hover:bg-bordeaux-light text-cream text-sm font-medium rounded-full px-5 py-2.5 transition-colors min-h-[44px]"
             >
               Prenota Visita
-            </Link>
+            </a>
           </div>
         </div>
       </header>
@@ -237,6 +241,7 @@ const Blog = () => {
         </div>
 
         <BlogCTA />
+        <InlineContactForm variant="muted" />
       </main>
 
       <BeMadeFooter />

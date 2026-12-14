@@ -16,12 +16,14 @@ import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import FloatingCTA from "@/components/bemade/FloatingCTA";
 import MobileScrollBar from "@/components/bemade/MobileScrollBar";
 import BlogCTA from "@/components/bemade/BlogCTA";
+import InlineContactForm from "@/components/bemade/InlineContactForm";
 import { Badge } from "@/components/ui/badge";
 import {
   ContentBlock,
   getArticleBySlug,
   getRelatedArticles,
 } from "@/data/blogArticles";
+import { useScrollToHash } from "@/hooks/useScrollToHash";
 
 const SITE_URL = "https://www.bemade.shop";
 
@@ -88,6 +90,8 @@ const BlogArticle = () => {
     window.scrollTo(0, 0);
   }, [slug]);
 
+  useScrollToHash();
+
   if (!article) {
     return <Navigate to="/blog" replace />;
   }
@@ -153,12 +157,12 @@ const BlogArticle = () => {
               <ArrowLeft className="w-4 h-4" />
               Tutti gli articoli
             </Link>
-            <Link
-              to="/#showroom"
+            <a
+              href="#showroom"
               className="inline-flex items-center justify-center bg-primary hover:bg-bordeaux-light text-cream text-sm font-medium rounded-full px-5 py-2.5 transition-colors min-h-[44px]"
             >
               Prenota Visita
-            </Link>
+            </a>
           </div>
         </div>
       </header>
@@ -267,6 +271,12 @@ const BlogArticle = () => {
           </div>
         </article>
 
+        <BlogCTA
+          title="Hai trovato ispirazione?"
+          subtitle="Vieni a vedere e toccare con mano i nostri divani nei showroom-fabbrica di Meda e Arcore, oppure prenota una visita personalizzata: ti seguiamo passo passo nella scelta."
+        />
+        <InlineContactForm variant="muted" />
+
         {/* Related articles */}
         {related.length > 0 && (
           <section className="border-t border-border bg-card/20">
@@ -303,11 +313,6 @@ const BlogArticle = () => {
             </div>
           </section>
         )}
-
-        <BlogCTA
-          title="Hai trovato ispirazione?"
-          subtitle="Vieni a vedere e toccare con mano i nostri divani nei showroom-fabbrica di Meda e Arcore, oppure prenota una visita personalizzata: ti seguiamo passo passo nella scelta."
-        />
       </main>
 
       <BeMadeFooter />

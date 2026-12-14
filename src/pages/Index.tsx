@@ -1,6 +1,5 @@
-import { useEffect } from "react";
-import { useLocation } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
+import { useScrollToHash } from "@/hooks/useScrollToHash";
 import StoreGoogleUrgencyBanner from "@/components/bemade/StoreGoogleUrgencyBanner";
 import BeMadeHeader from "@/components/bemade/BeMadeHeader";
 import BeMadeHero from "@/components/bemade/BeMadeHero";
@@ -27,23 +26,11 @@ import ExitIntentPopup from "@/components/bemade/ExitIntentPopup";
 
 
 const Index = () => {
-  const location = useLocation();
-
   const scrollToForm = () => {
     document.getElementById("showroom")?.scrollIntoView({ behavior: "smooth" });
   };
 
-  // When arriving from another page via a link like "/#showroom" or "/#collezione",
-  // the browser doesn't auto-scroll because React Router uses client-side navigation.
-  useEffect(() => {
-    if (location.hash) {
-      const id = location.hash.replace("#", "");
-      const timer = setTimeout(() => {
-        document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-      }, 150);
-      return () => clearTimeout(timer);
-    }
-  }, [location]);
+  useScrollToHash();
 
   return (
     <>
