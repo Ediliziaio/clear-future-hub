@@ -15,6 +15,7 @@ import { useScrollToHash } from "@/hooks/useScrollToHash";
 
 const formatDate = (iso: string) =>
   new Date(iso).toLocaleDateString("it-IT", {
+    timeZone: "Europe/Rome",
     day: "numeric",
     month: "long",
     year: "numeric",

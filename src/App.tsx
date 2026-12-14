@@ -3,6 +3,7 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import type { ReactNode } from "react";
 import { HelmetProvider } from "react-helmet-async";
 import Index from "./pages/Index";
 import StoreGoogle from "./pages/StoreGoogle";
@@ -20,37 +21,51 @@ import Blog from "./pages/Blog";
 import BlogArticle from "./pages/BlogArticle";
 import NotFound from "./pages/NotFound";
 
-const queryClient = new QueryClient();
-
-const App = () => (
-  <HelmetProvider>
+export const AppProviders = ({ children, helmetContext, queryClient }: {
+  children: ReactNode;
+  helmetContext?: Record<string, unknown>;
+  queryClient: QueryClient;
+}) => (
+  <HelmetProvider context={helmetContext}>
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
         <Sonner />
-        <BrowserRouter>
-          <Routes>
-            <Route path="/" element={<Index />} />
-            <Route path="/store-google" element={<StoreGoogle />} />
-            <Route path="/demandgen-google" element={<DemandgenGoogle />} />
-            <Route path="/letti-materassi" element={<LettiMaterassi />} />
-            <Route path="/restauro-google" element={<RestauroDivano />} />
-            <Route path="/showroom-arcore" element={<ShowroomArcore />} />
-            <Route path="/showroom-meda" element={<ShowroomArcore showroom="meda" />} />
-            <Route path="/showroom" element={<Showroom />} />
-            <Route path="/grazie-store" element={<GrazieStore />} />
-            <Route path="/grazie-restauro" element={<GrazieRestauro />} />
-            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-            <Route path="/cookie-policy" element={<CookiePolicy />} />
-            <Route path="/condizioni" element={<Condizioni />} />
-            <Route path="/blog" element={<Blog />} />
-            <Route path="/blog/:slug" element={<BlogArticle />} />
-            <Route path="*" element={<NotFound />} />
-          </Routes>
-        </BrowserRouter>
+        {children}
       </TooltipProvider>
     </QueryClientProvider>
   </HelmetProvider>
+);
+
+export const AppRoutes = () => (
+  <Routes>
+    <Route path="/" element={<Index />} />
+    <Route path="/store-google" element={<StoreGoogle />} />
+    <Route path="/demandgen-google" element={<DemandgenGoogle />} />
+    <Route path="/letti-materassi" element={<LettiMaterassi />} />
+    <Route path="/restauro-google" element={<RestauroDivano />} />
+    <Route path="/showroom-arcore" element={<ShowroomArcore />} />
+    <Route path="/showroom-meda" element={<ShowroomArcore showroom="meda" />} />
+    <Route path="/showroom" element={<Showroom />} />
+    <Route path="/grazie-store" element={<GrazieStore />} />
+    <Route path="/grazie-restauro" element={<GrazieRestauro />} />
+    <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+    <Route path="/cookie-policy" element={<CookiePolicy />} />
+    <Route path="/condizioni" element={<Condizioni />} />
+    <Route path="/blog" element={<Blog />} />
+    <Route path="/blog/:slug" element={<BlogArticle />} />
+    <Route path="*" element={<NotFound />} />
+  </Routes>
+);
+
+const queryClient = new QueryClient();
+
+const App = () => (
+  <AppProviders queryClient={queryClient}>
+    <BrowserRouter>
+      <AppRoutes />
+    </BrowserRouter>
+  </AppProviders>
 );
 
 export default App;

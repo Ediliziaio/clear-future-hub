@@ -26,6 +26,9 @@ const visitBenefits = [
 
 const ShowroomArcore = ({ showroom = "arcore" }: { showroom?: ShowroomId }) => {
   const location = showrooms[showroom];
+  const pageUrl = `https://www.bemade.shop${location.path}`;
+  const pageTitle = `Divani ${location.preposition} con Sconti fino al 50% | BeMade`;
+  const pageDescription = `Fissa il tuo appuntamento nello showroom BeMade di ${location.name}. Divani artigianali Made in Brianza con sconti fino al 50% sui modelli selezionati, solo fino a fine mese.`;
   const appointmentCta = `Fissa il Tuo Appuntamento in Showroom ${location.preposition}`;
   const scrollToForm = () => {
     document.getElementById("showroom")?.scrollIntoView({
@@ -37,12 +40,16 @@ const ShowroomArcore = ({ showroom = "arcore" }: { showroom?: ShowroomId }) => {
   return (
     <>
       <Helmet>
-        <title>{`Divani ${location.preposition} con Sconti fino al 50% | BeMade`}</title>
-        <meta
-          name="description"
-          content={`Fissa il tuo appuntamento nello showroom BeMade di ${location.name}. Divani artigianali Made in Brianza con sconti fino al 50% sui modelli selezionati, solo fino a fine mese.`}
-        />
-        <link rel="canonical" href={`https://www.bemade.shop${location.path}`} />
+        <title>{pageTitle}</title>
+        <meta name="description" content={pageDescription} />
+        <link rel="canonical" href={pageUrl} />
+        <meta property="og:title" content={pageTitle} />
+        <meta property="og:description" content={pageDescription} />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content={pageUrl} />
+        <meta property="og:image" content="https://www.bemade.shop/og-image.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content="https://www.bemade.shop/og-image.jpg" />
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground">
