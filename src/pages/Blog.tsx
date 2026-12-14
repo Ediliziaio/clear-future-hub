@@ -4,6 +4,8 @@ import { Helmet } from "react-helmet-async";
 import { Search, Clock, ArrowRight } from "lucide-react";
 import bemadeLogo from "@/assets/bemade-logo.png";
 import BeMadeFooter from "@/components/bemade/BeMadeFooter";
+import FloatingCTA from "@/components/bemade/FloatingCTA";
+import MobileScrollBar from "@/components/bemade/MobileScrollBar";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { blogArticles, CATEGORIES } from "@/data/blogArticles";
@@ -66,12 +68,20 @@ const Blog = () => {
           <Link to="/" className="flex items-center gap-2">
             <img src={bemadeLogo} alt="BeMade" className="h-10 w-auto" />
           </Link>
-          <Link
-            to="/"
-            className="inline-flex items-center gap-2 text-sm text-cream/70 hover:text-cream transition-colors min-h-[44px]"
-          >
-            Torna al sito
-          </Link>
+          <div className="flex items-center gap-4 md:gap-6">
+            <Link
+              to="/"
+              className="hidden sm:inline-flex items-center gap-2 text-sm text-cream/70 hover:text-cream transition-colors min-h-[44px]"
+            >
+              Torna al sito
+            </Link>
+            <Link
+              to="/#showroom"
+              className="inline-flex items-center justify-center bg-primary hover:bg-bordeaux-light text-cream text-sm font-medium rounded-full px-5 py-2.5 transition-colors min-h-[44px]"
+            >
+              Prenota Visita
+            </Link>
+          </div>
         </div>
       </header>
 
@@ -246,6 +256,8 @@ const Blog = () => {
       </main>
 
       <BeMadeFooter />
+      <FloatingCTA />
+      <MobileScrollBar />
     </div>
   );
 };
