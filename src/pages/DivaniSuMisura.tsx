@@ -7,6 +7,9 @@ import FloatingCTA from "@/components/bemade/FloatingCTA";
 import MobileScrollBar from "@/components/bemade/MobileScrollBar";
 import ProductCatalog from "@/components/bemade/ProductCatalog";
 import InlineContactForm from "@/components/bemade/InlineContactForm";
+import ZonaProduzione from "@/components/bemade/ZonaProduzione";
+import ContattiShowroom from "@/components/bemade/ContattiShowroom";
+import heroImg from "@/assets/laboratorio/fabbrica-aerea.jpg";
 import { showrooms } from "@/lib/showrooms";
 import { showroomOffers } from "@/lib/showroom-offers";
 import { zoneLombardia } from "@/lib/zone-lombardia";
@@ -92,10 +95,11 @@ const DivaniSuMisura = () => {
         <main>
           {/* Hero */}
           <section className="container mx-auto px-4 py-10 md:py-16">
-            <div className="max-w-3xl">
-              <p className="mb-3 text-xs md:text-sm uppercase tracking-[0.2em] text-secondary">
-                Lombardia
-              </p>
+            <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+              <div>
+                <p className="mb-3 text-xs md:text-sm uppercase tracking-[0.2em] text-secondary">
+                  Lombardia
+                </p>
               <h1 className="font-heading text-3xl md:text-5xl font-bold text-cream leading-tight">
                 Divani su misura in Lombardia, costruiti in Brianza
               </h1>
@@ -119,6 +123,17 @@ const DivaniSuMisura = () => {
                 >
                   Vedi la tua zona
                 </a>
+                </div>
+              </div>
+
+              <div className="rounded-xl md:rounded-2xl overflow-hidden border border-border shadow-elegant">
+                <img
+                  src={heroImg}
+                  alt="Veduta aerea del laboratorio BeMade di Meda, in Brianza"
+                  width={960}
+                  height={720}
+                  className="w-full h-64 md:h-96 lg:h-[420px] object-cover"
+                />
               </div>
             </div>
           </section>
@@ -231,6 +246,8 @@ const DivaniSuMisura = () => {
             </div>
           </section>
 
+          <ZonaProduzione preposizione="in tutta la Lombardia" />
+
           <ProductCatalog
             onOpenContact={scrollToForm}
             heading="Tutti i nostri modelli di divani"
@@ -238,6 +255,8 @@ const DivaniSuMisura = () => {
             bookingSectionId="showroom"
             contactLabel="Prenota Visita"
           />
+
+          <ContattiShowroom />
 
           <InlineContactForm
             title="Prenota la tua visita in showroom"
