@@ -20,7 +20,10 @@ const Showroom = () => {
         <meta property="og:title" content="Prenota in Showroom ad Arcore o Meda | BeMade" />
         <meta property="og:description" content={`Sconti fino al ${showroomOffers.selectedSofasDiscount}% e fino al ${showroomOffers.readyDeliveryDiscount}% sui pronta consegna. Scopri tutti i divani e prenota ad Arcore o Meda, anche nel weekend.`} />
         <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.bemade.shop/showroom" />
+        <meta property="og:image" content="https://www.bemade.shop/og-image.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content="https://www.bemade.shop/og-image.jpg" />
         <link rel="canonical" href="https://www.bemade.shop/showroom" />
       </Helmet>
       <div className="min-h-screen bg-background text-foreground">

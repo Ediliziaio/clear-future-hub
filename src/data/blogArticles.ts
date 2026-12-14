@@ -9,7 +9,8 @@ export type ContentBlock =
   | { type: "paragraph"; text: string }
   | { type: "heading"; text: string }
   | { type: "list"; items: string[] }
-  | { type: "quote"; text: string };
+  | { type: "quote"; text: string }
+  | { type: "links"; items: { label: string; href: string }[] };
 
 export interface RelatedProduct {
   name: string;
@@ -22,6 +23,8 @@ export interface BlogArticle {
   excerpt: string;
   category: string;
   image: string;
+  imageAlt?: string;
+  imageCaption?: string;
   date: string;
   readTime: number;
   content: ContentBlock[];
@@ -36,6 +39,152 @@ export const CATEGORIES = [
 ] as const;
 
 export const blogArticles: BlogArticle[] = [
+  {
+    "slug": "misurare-passaggio-divano-consegna",
+    "title": "Il divano passa dalla porta? Come misurare prima di ordinare",
+    "excerpt": "Misura porta, scale, ascensore e curve prima di ordinare il divano. Esempio pratico e scheda da portare negli showroom BeMade di Meda e Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/misurare-passaggio-divano-consegna.webp",
+    "imageAlt": "Metro teso tra i lati di una porta, con un divano visibile oltre il corridoio.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-12-14",
+    "readTime": 9,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Per sapere se un divano passa dalla porta, misura il punto più stretto di tutto il percorso e confrontalo con le dimensioni del collo più ingombrante della configurazione che vuoi ordinare. Non basta confrontare il divano montato con la porta del soggiorno. Contano l’ingresso del palazzo, il vano dell’ascensore, le curve, le maniglie e lo spazio per girare il collo. Se un passaggio è vicino a una delle misure dell’imballo, non c’è un sì automatico: occorre far verificare a chi consegna orientamento, protezioni e manovra. È un controllo da fare prima dell’ordine, non quando il furgone è già sotto casa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Questa guida è pensata per chi sta scegliendo un divano in Brianza e vuole arrivare in showroom con un rilievo utile. Non serve disegnare una planimetria professionale. Una pianta a mano con le quote nei punti giusti, quattro o cinque foto chiare e le informazioni su scale e ascensore sono più utili di una piantina catastale senza dettagli. L’obiettivo non è dare un verdetto da soli, ma far capire a chi prepara l’ordine quale percorso deve verificare."
+      },
+      {
+        "type": "heading",
+        "text": "Parti dal pezzo che deve entrare, non dal divano in esposizione"
+      },
+      {
+        "type": "paragraph",
+        "text": "La misura pubblicata in una scheda descrive spesso il divano assemblato. Quella utile alla consegna è la dimensione esterna del modulo o del collo più difficile da manovrare: lunghezza, profondità e altezza, rilevate con l’imballo previsto. Se prevedi una penisola, verifica se viaggia separata. Se la composizione ha braccioli o piedini smontabili, chiedi che cosa può essere rimosso per quella variante e chi può rimontarlo. Non assumere che tutto ciò che sembra avvitato possa essere smontato sul pianerottolo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Chiedi le misure di ogni collo, non solo il numero dei colli. Due pezzi della stessa composizione possono avere lunghezze simili ma comportarsi diversamente in un angolo, per esempio se uno ha lo schienale più profondo o un bracciolo fisso. Un relax o un divano letto può avere un meccanismo che il trasportatore deve mantenere in un certo orientamento. Quando il modello non è ancora deciso, annota questa domanda accanto a ciascuna alternativa invece di usare le misure di un altro prodotto della stessa collezione."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tieni inoltre separate tre misure che hanno scopi diversi: ingombro consegnato, ingombro montato e ingombro in uso. Il primo serve per il passaggio; il secondo dice se il divano entra nello spazio disponibile; il terzo serve a capire se resta utilizzabile la stanza quando apri il letto, estrai la seduta o reclini lo schienale. Un divano che arriva senza problemi può comunque impedire l’apertura di una portafinestra. Viceversa un modello lungo può entrare se i moduli arrivano separati."
+      },
+      {
+        "type": "heading",
+        "text": "Misura il percorso dalla strada alla stanza"
+      },
+      {
+        "type": "paragraph",
+        "text": "Comincia dove può accedere normalmente il trasportatore. Se c’è un cortile, un cancelletto o un portico stretto, annota anche quel tratto. Poi percorri l’itinerario come se stessi seguendo il collo: porta del palazzo, atrio, ascensore o scale, pianerottolo, porta di casa, corridoio e ingresso del soggiorno. Numera i tratti. Se ci sono due vie, rilevale separatamente e non dare per scontato che una porta di servizio sia utilizzabile senza permesso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per una porta, annota la luce libera a battente aperto e l’altezza effettiva nel punto più stretto. Non usare la misura indicata sul vecchio preventivo del serramento: un telaio, una maniglia, una molla o un fermo possono ridurre il passaggio. Una porta larga non basta se il corridoio davanti è stretto e il collo non può arrivare allineato. Fai una foto dal lato di arrivo e una dall’altro lato, mostrando insieme la porta e lo spazio di manovra."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per un corridoio, segna la larghezza minima e ogni cambio di direzione. Fotografa termosifoni, mobili fissi o nicchie; se un elemento può essere spostato, distinguilo da quello che rimarrà. In una svolta ad angolo retto aiutano le larghezze dei due bracci, l’altezza libera e la distanza dalle porte vicine. Non cercare di ricavare una diagonale valida per tutti i casi: la forma dell’imballo e la traiettoria che riesce a fare senza schiacciare le protezioni contano quanto la pianta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Le misure sono più utili se sono tutte nella stessa unità. Scrivi per esempio 76 cm, non «circa ottanta», e indica come hai preso la misura. Se due punti sembrano uguali ma il metro dà valori diversi, riporta il minore e fotografa la differenza. Evita prove con oggetti pesanti o manovre improvvisate. Per le misure in quota, non sporgerti da pianerottoli o finestre: segnala semplicemente il dato che non riesci a rilevare in modo sicuro."
+      },
+      {
+        "type": "heading",
+        "text": "Ascensore, scale e pianerottoli: tre verifiche diverse"
+      },
+      {
+        "type": "paragraph",
+        "text": "Per l’ascensore servono sia le dimensioni della porta sia quelle interne alla cabina. Segna larghezza, profondità e altezza interne, oltre a corrimano o specchi sporgenti. Controlla se la porta apre sul lato lungo o corto e lo spazio per avvicinarsi alla cabina. La diagonale interna può servire a ragionare, ma non garantisce che un collo entri attraverso la porta, né che possa essere inclinato o manovrato in sicurezza. La portata non si stima: chiedi a chi organizza la consegna come verificarla e se l’ascensore è utilizzabile."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sulle scale, misura la larghezza utile tra le sporgenze e la dimensione dei pianerottoli. Segna l’altezza sotto una rampa, un controsoffitto o l’intradosso quando un pezzo lungo potrebbe dover essere inclinato. Scala larga e pianerottolo piccolo sono due risultati distinti. Una foto che mostri insieme l’ultima rampa e la porta dell’appartamento permette di spiegare perché una manovra può essere stretta anche quando i primi gradini sembrano comodi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se abiti in condominio, controlla con chi gestisce lo stabile se esistono regole per proteggere le parti comuni o utilizzare l’ascensore durante la consegna. L’eventuale uso di un montacarichi esterno non è una scorciatoia da presumere: accesso, condizioni del luogo e permessi vanno valutati dal professionista incaricato. Chiedi come ti comunicherà un ostacolo e chi verifica le alternative prima di organizzare il viaggio."
+      },
+      {
+        "type": "heading",
+        "text": "Un esempio: la porta sembra sufficiente, la curva no"
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina un appartamento con porta d’ingresso da 82 cm di luce libera, un corridoio da 91 cm e una svolta subito prima del salotto. Un primo divano ha un collo da 204 × 87 × 73 cm. Un secondo è modulare, con due colli, di cui il maggiore misura 116 × 84 × 70 cm. Questi sono numeri inventati per illustrare il metodo: non descrivono modelli BeMade e non assicurano che uno dei due passi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Guardando solo la porta, potresti concludere che qualsiasi collo con un lato inferiore a 82 cm va bene. Ma quel lato deve poter essere orientato nel varco mentre il resto del volume rimane dentro lo spazio di manovra. Il collo lungo potrebbe richiedere più spazio per iniziare la rotazione; quello modulare potrebbe essere più comodo, sempre che l’orientamento necessario sia consentito e la geometria reale lo permetta. Né i 73 cm né i 70 cm bastano per dare una risposta definitiva."
+      },
+      {
+        "type": "paragraph",
+        "text": "La scelta pratica è mandare il rilievo e chiedere la verifica di entrambi i percorsi, con il collo esatto e le protezioni previste. Se la svolta non è valutabile da foto e misure, chiedi se è possibile organizzare un controllo prima dell’ordine. Anche decidere di cambiare disposizione, preferire una composizione con più moduli o confrontare un’altra configurazione ha senso soltanto dopo aver identificato il punto critico. In questo modo non scarti un divano per la ragione sbagliata, né accetti una soluzione che funziona solo sulla carta."
+      },
+      {
+        "type": "heading",
+        "text": "Cosa portare in showroom a Meda o ad Arcore"
+      },
+      {
+        "type": "paragraph",
+        "text": "Porta un foglio con le quote del percorso, una foto per ogni ostacolo e le misure del soggiorno. Indica il piano, la presenza di ascensore, la direzione di apertura delle porte e le cose fisse che non si possono spostare. Per il soggiorno, aggiungi il punto da cui entrerà il divano, la parete dove dovrebbe stare e lo spazio libero davanti. Per una penisola, specifica il lato guardando la stanza e disegna la posizione: le definizioni destra e sinistra non sempre sono usate dalla stessa prospettiva."
+      },
+      {
+        "type": "paragraph",
+        "text": "In showroom prova la seduta, ma dedica qualche minuto anche a chiedere come viaggia la configurazione reale. Fatti indicare le dimensioni dei colli, cosa è già compreso nella consegna, dove avviene l’eventuale montaggio e quali verifiche restano da fare. Non serve promettere una misurazione esatta al millimetro: serve far emergere per tempo ciò che non è ancora confermato. Se il preventivo confronta due configurazioni, fai riportare su quale delle due si basano le misure che stai usando."
+      },
+      {
+        "type": "paragraph",
+        "text": "Puoi preparare la visita nel punto più comodo per te: BeMade ha uno showroom a Meda, in Via Marco Polo 37, e uno ad Arcore, in Via Felice Matteucci 50. Non presupporre che ogni combinazione o finitura sia esposta in entrambe le sedi: se vuoi provare un preciso modello, controlla prima con lo showroom. Le pagine delle due sedi sono il punto giusto per consultare i contatti e le indicazioni di visita aggiornati."
+      },
+      {
+        "type": "heading",
+        "text": "Quando fermarti e chiedere una verifica"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fermati quando una misura è simile a quella del collo, quando c’è una svolta senza spazio libero, o quando l’alternativa dipende da uno smontaggio non confermato. Non sollevare il divano alla prova, non togliere infissi e non organizzare accessi in quota da solo. Chiedi invece una risposta riferita alla configurazione scelta: quale percorso viene valutato, quale misura manca e cosa succede se quella condizione non si verifica."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se stai ristrutturando, misura sullo stato finale. Un tramezzo da spostare, una nuova porta, una libreria fissata o un termosifone riposizionato possono cambiare il rilievo tra la visita e la consegna. Tieni la versione datata del tuo schema. Se il percorso è incerto ma la stanza è già definita, puoi discutere un modello alternativo senza confermare prima quello più difficile da portare dentro. È più facile cambiare una configurazione a preventivo che scoprire troppo tardi un problema di accesso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Infine, prima di confermare l’ordine, riprendi la scheda dall’inizio: ho identificato il collo più ingombrante? Ho misurato l’intero tragitto e non solo la porta? So chi controlla le curve o le scale? Ho considerato lo spazio per aprire il divano letto o usare la seduta relax? Se una risposta è ancora incerta, segna proprio quella in evidenza. È la domanda concreta da portare alla prossima visita."
+      },
+      {
+        "type": "heading",
+        "text": "Visita e risorse per preparare il rilievo"
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Showroom BeMade a Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade ad Arcore",
+            "href": "/showroom-arcore"
+          },
+          {
+            "label": "Come scegliere il divano per il salotto",
+            "href": "/blog/come-scegliere-il-divano-perfetto"
+          },
+          {
+            "label": "Living Spaces: schema di misura per la consegna (PDF in inglese)",
+            "href": "https://www.livingspaces.com/globalassets/images/documents/delivery_fit_guidelines.pdf"
+          }
+        ]
+      }
+    ]
+  },
   {
     slug: "come-scegliere-il-divano-perfetto",
     title: "Come scegliere il divano perfetto per il tuo salotto",
