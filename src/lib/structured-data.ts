@@ -56,7 +56,9 @@ export const showroomSchema = (id: ShowroomId) => {
     "@type": "FurnitureStore",
     "@id": `${SITE_URL}${showroom.path}#showroom`,
     name: `BeMade — Showroom ${showroom.name}`,
-    description: `Showroom e laboratorio BeMade di ${showroom.name}: divani artigianali su misura prodotti in Brianza, venduti direttamente senza intermediari.`,
+    description: id === "meda"
+      ? "Showroom e laboratorio BeMade di Meda: qui vengono realizzati i divani artigianali su misura."
+      : "Showroom BeMade di Arcore: qui puoi provare e configurare i divani su misura prodotti nel laboratorio di Meda.",
     url: `${SITE_URL}${showroom.path}`,
     telephone: showroom.phone.replace("tel:", ""),
     image: `${SITE_URL}/og-image.jpg`,
