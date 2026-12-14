@@ -376,10 +376,12 @@ const ZonaLocale = () => {
                   Brianza, Como, Lecco, Bergamo, Varese, Brescia, Pavia, Cremona, Mantova, Lodi e
                   Sondrio.
                 </p>
-                <p className="mt-4 text-sm text-cream/75 leading-relaxed">
-                  Il trasporto e il montaggio sono inclusi fino al primo piano. Dal secondo piano,
-                  senza un ascensore idoneo, si applica un supplemento concordato prima dell’ordine.
-                  Consulta le <Link to="/condizioni" className="text-secondary underline">condizioni di consegna</Link>.
+                <p className="mt-3 text-xs text-cream/55 leading-relaxed">
+                  Il trasporto ai piani segue le{" "}
+                  <Link to="/condizioni" className="underline hover:text-cream/80">
+                    condizioni di consegna
+                  </Link>
+                  , chiarite insieme al preventivo.
                 </p>
 
                 {dettagli && (

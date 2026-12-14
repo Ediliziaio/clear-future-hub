@@ -204,8 +204,8 @@ const DivaniSuMisura = () => {
 
                 <p className="mt-7 flex items-start gap-3 text-sm text-cream/70">
                   <Truck className="mt-0.5 h-5 w-5 flex-shrink-0 text-secondary" aria-hidden="true" />
-                  Consegna e montaggio su appuntamento in tutta la Lombardia. Dal secondo piano,
-                  se manca un ascensore idoneo, si applica un supplemento concordato prima dell’ordine.
+                  Consegna e montaggio in tutta la Lombardia, eseguiti dal nostro personale e non
+                  affidati a corrieri terzi.
                 </p>
               </div>
             </div>

@@ -44,7 +44,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Dalla città si imbocca la Milano-Meda (SS35) e si esce a Meda: il nostro showroom è a pochi minuti dall'uscita, con parcheggio gratuito davanti all'ingresso.",
     rispostaRapida:
-      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 30-40 minuti da Milano lungo la Milano-Meda (SS35). Progetta e costruisce internamente i divani e li vende direttamente al cliente finale, senza rivenditori intermedi. Consegna e montaggio disponibili a Milano e in tutta la Lombardia. Showroom aperti tutti i giorni.",
+      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 30-40 minuti da Milano lungo la Milano-Meda (SS35). Progetta e costruisce internamente i divani e li vende direttamente al cliente finale, senza rivenditori intermedi. Consegna e montaggio con personale interno a Milano e in tutta la Lombardia. Showroom aperti tutti i giorni.",
     introduzione:
       "A Milano il divano deve fare i conti con lo spazio: metrature contenute, corridoi stretti, ascensori piccoli e scale strette nelle case di ringhiera. Per questo lo costruiamo su misura, partendo dalle dimensioni reali del tuo salotto e dal percorso che il divano dovrà fare per entrarci, invece che da un modello fisso a catalogo.",
     contesto: {
@@ -56,11 +56,11 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Consegniamo e montiamo a Milano su appuntamento. Per ZTL, cortili stretti o passaggi difficili, segnalaci i vincoli prima dell’ordine per concordare l’accesso.",
+      "Consegniamo e montiamo a Milano con personale nostro, non con corrieri terzi. Per ZTL, cortili stretti o passaggi difficili, segnalaci i vincoli prima dell’ordine per concordare l’accesso.",
     punti: [
       "Misure personalizzate al centimetro per appartamenti con spazi stretti",
       "Composizioni modulari da valutare in base alle misure di scale e ascensori",
-      "Consegna e montaggio a Milano su appuntamento",
+      "Consegna e montaggio a Milano con personale BeMade",
     ],
     faq: [
       {
@@ -81,7 +81,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "BeMade consegna e monta il divano a Milano?",
         risposta:
-          "Sì, a Milano e nell’hinterland. Il trasporto e il montaggio sono inclusi fino al primo piano. Dal secondo piano, se manca un ascensore idoneo, si applica un supplemento concordato prima dell’ordine.",
+          "Sì, a Milano e in tutto l'hinterland. Consegna e montaggio sono eseguiti dal nostro personale, non da corrieri terzi: chi porta il divano sa smontarlo e rimontarlo e lascia la stanza in ordine.",
       },
       {
         domanda: "E se il divano non passa dalle scale o dall'ascensore?",
@@ -118,7 +118,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "A Monza consegniamo e montiamo su appuntamento. Segnalaci prima dell’ordine il piano, le misure dell’ascensore e gli eventuali vincoli di accesso.",
+      "A Monza consegniamo e montiamo con personale nostro. Segnalaci prima dell’ordine il piano, le misure dell’ascensore e gli eventuali vincoli di accesso.",
     punti: [
       "Showroom di Arcore raggiungibile in circa un quarto d'ora",
       "Possibilità di tornare più volte prima di decidere",
@@ -153,7 +153,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "BeMade consegna a Monza?",
         risposta:
-          "Sì, anche a Monza. Il trasporto e il montaggio sono inclusi fino al primo piano. Dal secondo piano, se manca un ascensore idoneo, si applica un supplemento concordato prima dell’ordine.",
+          "Sì, anche a Monza, con personale nostro e tempi in genere brevi vista la vicinanza del laboratorio di Meda.",
       },
     ],
     vicine: ["lissone", "vimercate", "milano"],
@@ -180,7 +180,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Su Lissone consegniamo e montiamo, di norma in tempi brevi dalla disponibilità del divano. La vicinanza del laboratorio permette anche di gestire con facilità eventuali regolazioni successive alla consegna, senza attese lunghe.",
+      "Su Lissone consegniamo e montiamo con personale nostro, di norma in tempi brevi dalla disponibilità del divano. La vicinanza del laboratorio permette anche di gestire con facilità eventuali regolazioni successive alla consegna, senza attese lunghe.",
     punti: [
       "Laboratorio e showroom a una decina di minuti da casa",
       "Acquisto diretto dal produttore, senza intermediari",
@@ -230,7 +230,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Seregno lo showroom di Meda è a una manciata di minuti: si prende la Valassina in direzione nord e si esce a Meda.",
     rispostaRapida:
-      "BeMade produce divani artigianali su misura nel proprio laboratorio di Meda, a circa 10 minuti da Seregno, e li vende direttamente in showroom senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni. Consegna e montaggio in tutta la Lombardia.",
+      "BeMade produce divani artigianali su misura nel proprio laboratorio di Meda, a circa 10 minuti da Seregno, e li vende direttamente in showroom senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni. Consegna e montaggio in tutta la Lombardia con personale interno.",
     introduzione:
       "Da Seregno siamo praticamente dietro l'angolo. Dieci minuti di auto e puoi toccare con mano i divani, sederti, confrontare imbottiture diverse: tutte cose che da una fotografia non si capiscono e che decidono la soddisfazione negli anni successivi.",
     contesto: {
@@ -242,7 +242,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "A Seregno consegniamo e montiamo, di solito con tempi rapidi vista la distanza minima dal laboratorio. Per il trasporto ai piani, verifica le condizioni di consegna.",
+      "A Seregno consegniamo e montiamo con personale nostro, di solito con tempi rapidi vista la distanza minima dal laboratorio. Consegna e montaggio sono eseguiti dal nostro personale, non da corrieri terzi.",
     punti: [
       "Showroom e laboratorio a circa 10 minuti",
       "Possibilità di visite ripetute, anche solo per confrontare i tessuti",
@@ -272,7 +272,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "BeMade consegna a Seregno?",
         risposta:
-          "Sì, su appuntamento. Per il trasporto ai piani, verifica le condizioni di consegna.",
+          "Sì, su appuntamento. Consegna e montaggio sono eseguiti dal nostro personale, non da corrieri terzi.",
       },
       {
         domanda: "Si può visitare lo showroom senza appuntamento?",
@@ -304,7 +304,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "A Desio consegniamo e montiamo direttamente noi. Per il trasporto ai piani, verifica le condizioni di consegna.",
+      "A Desio consegniamo e montiamo direttamente noi. Consegna e montaggio sono eseguiti dal nostro personale, non da corrieri terzi.",
     punti: [
       "Poco più di dieci minuti dal nostro laboratorio di Meda",
       "Prova diretta di sedute, imbottiture e rivestimenti",
@@ -366,7 +366,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Consegniamo e montiamo a Cantù e in tutta la provincia di Como. Per le abitazioni con accessi stretti o scale impegnative valutiamo in anticipo la soluzione migliore, compresa la costruzione del divano in moduli separati.",
+      "Consegniamo e montiamo a Cantù e in tutta la provincia di Como con personale nostro. Per le abitazioni con accessi stretti o scale impegnative valutiamo in anticipo la soluzione migliore, compresa la costruzione del divano in moduli separati.",
     punti: [
       "Telai in legno e lavorazioni visibili in showroom",
       "Rivestimenti tagliati e cuciti nel laboratorio di Meda",
@@ -428,7 +428,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Consegniamo e montiamo a Como e sul lago. Per le case con accessi difficili, scale esterne o passaggi stretti concordiamo in anticipo come effettuare la consegna, valutando se costruire il divano in moduli separati.",
+      "Consegniamo e montiamo a Como e sul lago con personale nostro. Per le case con accessi difficili, scale esterne o passaggi stretti concordiamo in anticipo come effettuare la consegna, valutando se costruire il divano in moduli separati.",
     punti: [
       "Ampia scelta tra tessuti e pelli, da vedere e toccare",
       "Consigli sulla resistenza del rivestimento in base all'uso reale",
@@ -490,7 +490,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "A Vimercate consegniamo e montiamo, con tempi brevi vista la vicinanza dello showroom di Arcore. Per il trasporto ai piani, verifica le condizioni di consegna; giorno e fascia oraria si concordano prima.",
+      "A Vimercate consegniamo e montiamo con personale nostro, con tempi brevi vista la vicinanza dello showroom di Arcore. Consegna e montaggio sono eseguiti dal nostro personale, con giorno e fascia oraria concordati prima.",
     punti: [
       "Showroom di Arcore a circa 10 minuti",
       "Collezione completa, inclusi modelli con meccanismi relax",
@@ -552,7 +552,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "A Cesano Maderno consegniamo e montiamo direttamente noi, con tempi rapidi vista la distanza minima dal laboratorio. Per il trasporto ai piani, verifica le condizioni di consegna.",
+      "A Cesano Maderno consegniamo e montiamo direttamente noi, con tempi rapidi vista la distanza minima dal laboratorio. Consegna e montaggio sono eseguiti dal nostro personale, non da corrieri terzi.",
     punti: [
       "A circa dieci minuti dal laboratorio di Meda",
       "Produzione interna, quindi tempi di consegna chiari",
@@ -614,7 +614,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "A Giussano consegniamo e montiamo, in tempi rapidi vista la distanza minima dal laboratorio. Per il trasporto ai piani, verifica le condizioni di consegna; giorno e fascia oraria si concordano prima.",
+      "A Giussano consegniamo e montiamo con personale nostro, in tempi rapidi vista la distanza minima dal laboratorio. Consegna e montaggio sono eseguiti dal nostro personale, con giorno e fascia oraria concordati prima.",
     punti: [
       "Laboratorio a circa dieci minuti da casa",
       "Lavorazioni artigianali eseguite internamente",
@@ -676,7 +676,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Consegniamo e montiamo a Lecco e provincia. Per le abitazioni con scale esterne, accessi stretti o strade di montagna concordiamo in anticipo le modalità, valutando dove serve la costruzione del divano in moduli separati.",
+      "Consegniamo e montiamo a Lecco e provincia con personale nostro. Per le abitazioni con scale esterne, accessi stretti o strade di montagna concordiamo in anticipo le modalità, valutando dove serve la costruzione del divano in moduli separati.",
     punti: [
       "Collegamento diretto con la SS36, circa mezz'ora di auto",
       "Soluzioni su misura per soggiorni stretti, taverne e seconde case",
@@ -738,7 +738,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Consegniamo e montiamo a Bergamo e provincia. Per il trasporto ai piani si applicano le condizioni di consegna; per Città Alta e per le zone con accessi limitati concordiamo in anticipo orari e modalità.",
+      "Consegniamo e montiamo a Bergamo e provincia con personale nostro. Consegna e montaggio sono eseguiti dal nostro personale; per Città Alta e per le zone con accessi limitati concordiamo in anticipo orari e modalità.",
     punti: [
       "Circa 40 minuti dall'A4, uscita verso Arcore",
       "Acquisto diretto dal produttore, senza ricarichi di rivendita",
@@ -788,7 +788,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Varese si scende verso Saronno e si prosegue sulla Milano-Meda (SS35) fino all'uscita di Meda.",
     rispostaRapida:
-      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 40-50 minuti da Varese. Produce internamente e vende direttamente al cliente finale, senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni. Consegna e montaggio in tutta la Lombardia.",
+      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 40-50 minuti da Varese. Produce internamente e vende direttamente al cliente finale, senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni. Consegna e montaggio in tutta la Lombardia con personale interno.",
     introduzione:
       "Da Varese il nostro showroom di Meda si raggiunge in poco meno di un'ora. Vale la pena organizzare la visita in modo da sfruttarla al massimo e chiudere la scelta in un solo viaggio.",
     contesto: {
@@ -800,7 +800,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Consegniamo e montiamo a Varese e provincia. Per il trasporto ai piani, verifica le condizioni di consegna; giorno e fascia oraria si concordano prima.",
+      "Consegniamo e montiamo a Varese e provincia con personale nostro. Consegna e montaggio sono eseguiti dal nostro personale, con giorno e fascia oraria concordati prima.",
     punti: [
       "Collegamento comodo tramite Saronno e Milano-Meda",
       "Visita organizzata per decidere in un unico appuntamento",
@@ -862,7 +862,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Consegniamo e montiamo a Saronno, con giorno e fascia oraria concordati in anticipo. Per il trasporto ai piani, verifica le condizioni di consegna; giorno e fascia oraria si concordano prima.",
+      "Consegniamo e montiamo a Saronno con personale nostro, con giorno e fascia oraria concordati in anticipo. Consegna e montaggio sono eseguiti dal nostro personale, con giorno e fascia oraria concordati prima.",
     punti: [
       "Circa venti minuti dallo showroom di Meda",
       "Preventivo costruito sul tuo spazio, non su un modello standard",
@@ -924,7 +924,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Consegniamo e montiamo a Busto Arsizio e in tutta la provincia di Varese. Per il trasporto ai piani, verifica le condizioni di consegna; giorno e fascia oraria si concordano prima.",
+      "Consegniamo e montiamo a Busto Arsizio e in tutta la provincia di Varese con personale nostro. Consegna e montaggio sono eseguiti dal nostro personale, con giorno e fascia oraria concordati prima.",
     punti: [
       "Consulenza sul rivestimento basata sull'uso reale del divano",
       "Opzioni sfoderabili per famiglie e animali in casa",
@@ -974,7 +974,7 @@ export const zoneLombardia: Zona[] = [
     percorso:
       "Da Legnano si attraversa l'Alto Milanese verso Saronno per poi immettersi sulla Milano-Meda (SS35) in direzione Meda.",
     rispostaRapida:
-      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 45-55 minuti da Legnano. Produce internamente e vende direttamente al cliente finale, senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni. Consegna e montaggio in tutta la Lombardia.",
+      "BeMade è un'azienda artigianale di divani su misura con laboratorio e showroom a Meda, in Brianza, a circa 45-55 minuti da Legnano. Produce internamente e vende direttamente al cliente finale, senza rivenditori. Showroom in Via Marco Polo 37 a Meda (MB), aperto tutti i giorni. Consegna e montaggio in tutta la Lombardia con personale interno.",
     introduzione:
       "Da Legnano il viaggio dura poco meno di un'ora. Per questo organizziamo la visita in modo che basti una volta sola per vedere, provare e decidere, senza doverci tornare una seconda volta.",
     contesto: {
@@ -986,7 +986,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Consegniamo e montiamo a Legnano e nell'Alto Milanese. Per il trasporto ai piani, verifica le condizioni di consegna; giorno e fascia oraria si concordano prima.",
+      "Consegniamo e montiamo a Legnano e nell'Alto Milanese con personale nostro. Consegna e montaggio sono eseguiti dal nostro personale, con giorno e fascia oraria concordati prima.",
     punti: [
       "Visita strutturata per decidere in un solo viaggio",
       "Composizioni proposte in base all'uso reale del divano",
@@ -1048,7 +1048,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Consegniamo e montiamo a Sesto San Giovanni. Nei condomini con ascensori piccoli valutiamo in anticipo il percorso e, dove necessario, costruiamo il divano in moduli separati da assemblare direttamente in casa.",
+      "Consegniamo e montiamo a Sesto San Giovanni con personale nostro. Nei condomini con ascensori piccoli valutiamo in anticipo il percorso e, dove necessario, costruiamo il divano in moduli separati da assemblare direttamente in casa.",
     punti: [
       "Circa venti minuti dallo showroom di Arcore",
       "Soluzioni per ascensori piccoli e scale strette",
@@ -1073,7 +1073,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "La consegna ai piani è compresa?",
         risposta:
-          "Il trasporto e il montaggio sono inclusi fino al primo piano. Dal secondo piano, se manca un ascensore idoneo, si applica un supplemento concordato prima dell’ordine.",
+          "Consegna e montaggio sono eseguiti dal nostro personale. Le condizioni di dettaglio sono indicate nelle condizioni di consegna e vengono chiarite al momento del preventivo.",
       },
       {
         domanda: "Che divano scegliere per un open space?",
@@ -1110,7 +1110,7 @@ export const zoneLombardia: Zona[] = [
       ],
     },
     consegna:
-      "Consegniamo e montiamo a Cinisello Balsamo. Nei condomini con ascensori di dimensioni ridotte verifichiamo prima il percorso e, se serve, costruiamo il divano in moduli separati.",
+      "Consegniamo e montiamo a Cinisello Balsamo con personale nostro. Nei condomini con ascensori di dimensioni ridotte verifichiamo prima il percorso e, se serve, costruiamo il divano in moduli separati.",
     punti: [
       "Collegamento diretto tramite la Milano-Meda",
       "Molti modelli esposti e confrontabili dal vivo",
@@ -1135,7 +1135,7 @@ export const zoneLombardia: Zona[] = [
       {
         domanda: "BeMade consegna a Cinisello Balsamo?",
         risposta:
-          "Sì, anche a Cinisello Balsamo. Il trasporto e il montaggio sono inclusi fino al primo piano. Dal secondo piano, se manca un ascensore idoneo, si applica un supplemento concordato prima dell’ordine.",
+          "Sì, anche a Cinisello Balsamo. Consegna e montaggio sono eseguiti dal nostro personale. Le condizioni di dettaglio sono indicate nelle condizioni di consegna e vengono chiarite al momento del preventivo.",
       },
       {
         domanda: "Perché andare fuori città per comprare un divano?",
