@@ -37,6 +37,7 @@ const formatDate = (iso: string) =>
     day: "numeric",
     month: "long",
     year: "numeric",
+    timeZone: "Europe/Rome",
   });
 
 const renderBlock = (block: ContentBlock, index: number) => {
@@ -57,6 +58,20 @@ const renderBlock = (block: ContentBlock, index: number) => {
             <li key={i} className="flex items-start gap-3 text-cream/80 text-sm md:text-base leading-relaxed">
               <span className="mt-2 w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />
               <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      );
+    case "links":
+      return (
+        <ul key={index} className="space-y-3 my-5 pl-1">
+          {block.items.map(({ href, label }) => (
+            <li key={href}>
+              {href.startsWith("/") && !href.startsWith("//") ? (
+                <Link to={href} className="underline underline-offset-4 text-secondary">{label}</Link>
+              ) : (
+                <a href={href} className="underline underline-offset-4 text-secondary">{label}</a>
+              )}
             </li>
           ))}
         </ul>
@@ -225,11 +240,12 @@ const BlogArticle = () => {
           </div>
 
           <div className="rounded-2xl overflow-hidden mb-10 border border-border">
-            <img src={article.image} alt={article.title} className="w-full h-64 md:h-96 object-cover" />
+            <img src={article.image} alt={article.imageAlt ?? article.title} className="w-full h-64 md:h-96 object-cover" />
+            {article.imageCaption && <p className="px-4 py-3 text-xs text-cream/70">{article.imageCaption}</p>}
           </div>
 
           {/* Content */}
-          <div>{article.content.map(renderBlock)}</div>
+          <div data-editorial-body>{article.content.map(renderBlock)}</div>
 
           {/* Related product callout */}
           {article.relatedProduct && (

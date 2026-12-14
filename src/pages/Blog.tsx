@@ -13,6 +13,7 @@ import BlogCTA from "@/components/bemade/BlogCTA";
 
 const formatDate = (iso: string) =>
   new Date(iso).toLocaleDateString("it-IT", {
+    timeZone: "Europe/Rome",
     day: "numeric",
     month: "long",
     year: "numeric",
