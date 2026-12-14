@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Star } from "lucide-react";
 import bemadeLogo from "@/assets/bemade-logo.png";
@@ -85,7 +86,13 @@ const BeMadeHeader = ({
                 {item.label}
               </button>
             ))}
-            <Button 
+            <Link
+              to="/blog"
+              className="text-sm text-cream/70 hover:text-cream transition-colors font-body"
+            >
+              Blog
+            </Link>
+            <Button
               onClick={onOpenContact}
               className="bg-primary hover:bg-bordeaux-light text-cream font-body"
             >
@@ -120,6 +127,13 @@ const BeMadeHeader = ({
                   {item.label}
                 </button>
               ))}
+              <Link
+                to="/blog"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="text-left text-cream/70 hover:text-cream hover:bg-card/50 transition-colors font-body py-3 px-2 rounded-lg min-h-[48px] flex items-center"
+              >
+                Blog
+              </Link>
               <Button
                 onClick={() => {
                   setIsMobileMenuOpen(false);

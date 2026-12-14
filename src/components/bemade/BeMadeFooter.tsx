@@ -127,6 +127,9 @@ const BeMadeFooter = () => {
               <p>P.IVA 12261400969 — Sede legale: Via Marco Polo 37, 20821 Meda (MB)</p>
             </div>
             <div className="flex items-center gap-4 md:gap-6">
+              <Link to="/blog" className="text-xs text-cream/50 hover:text-cream transition-colors min-h-[44px] flex items-center">
+                Blog
+              </Link>
               <Link to="/privacy-policy" className="text-xs text-cream/50 hover:text-cream transition-colors min-h-[44px] flex items-center">
                 Privacy Policy
               </Link>
