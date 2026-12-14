@@ -15,7 +15,7 @@ export const showrooms = {
     path: "/showroom-meda",
     address: "Via Marco Polo, 37",
     city: "20821 Meda (MB)",
-    phone: "tel:+390362158329",
+    phone: "tel:+3903621583295",
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=BeMade+Via+Marco+Polo+37+Meda+MB",
     calendarUrl: null,
   },

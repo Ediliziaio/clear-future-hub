@@ -35,7 +35,7 @@ const BlogCTA = ({
               <ArrowRight className="w-4 h-4" />
             </Link>
             <a
-              href="tel:+390362158329"
+              href="tel:+3903621583295"
               className="inline-flex items-center justify-center gap-2 bg-card border border-border hover:border-primary/40 text-cream font-body font-medium rounded-full px-7 py-3 transition-colors min-h-[48px]"
             >
               <Phone className="w-4 h-4" />

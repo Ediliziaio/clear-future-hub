@@ -12,7 +12,7 @@ const GrazieStore = () => {
       address: "Via Marco Polo, 37",
       city: "20821 - Meda (Monza Brianza)",
       phone: "+39 0362-1583295",
-      phoneLink: "tel:+390362158329",
+      phoneLink: "tel:+3903621583295",
       mapsLink: "https://www.google.com/maps/search/?api=1&query=Via+Marco+Polo+37+20821+Meda+MB",
     },
     {
