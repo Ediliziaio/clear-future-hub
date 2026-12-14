@@ -19,6 +19,8 @@ import CookiePolicy from "./pages/CookiePolicy";
 import Condizioni from "./pages/Condizioni";
 import Blog from "./pages/Blog";
 import BlogArticle from "./pages/BlogArticle";
+import DivaniSuMisura from "./pages/DivaniSuMisura";
+import ZonaLocale from "./pages/ZonaLocale";
 import NotFound from "./pages/NotFound";
 
 export const AppProviders = ({ children, helmetContext, queryClient }: {
@@ -54,6 +56,8 @@ export const AppRoutes = () => (
     <Route path="/condizioni" element={<Condizioni />} />
     <Route path="/blog" element={<Blog />} />
     <Route path="/blog/:slug" element={<BlogArticle />} />
+    <Route path="/divani-su-misura" element={<DivaniSuMisura />} />
+    <Route path="/divani-su-misura/:slug" element={<ZonaLocale />} />
     <Route path="*" element={<NotFound />} />
   </Routes>
 );

@@ -17,6 +17,7 @@ import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import { Button } from "@/components/ui/button";
 import infinityImg from "@/assets/divani/infinity.jpg";
 import { showrooms, type ShowroomId } from "@/lib/showrooms";
+import { organizationSchema, showroomSchema } from "@/lib/structured-data";
 
 const visitBenefits = [
   "Consulenza gratuita e senza impegno",
@@ -50,6 +51,10 @@ const ShowroomArcore = ({ showroom = "arcore" }: { showroom?: ShowroomId }) => {
         <meta property="og:image" content="https://www.bemade.shop/og-image.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:image" content="https://www.bemade.shop/og-image.jpg" />
+        <script type="application/ld+json">
+          {JSON.stringify(showroomSchema(showroom))}
+        </script>
+        <script type="application/ld+json">{JSON.stringify(organizationSchema())}</script>
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground">

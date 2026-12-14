@@ -1,6 +1,7 @@
 import { MapPin, Phone, Mail, Clock, MessageSquare } from "lucide-react";
 import { Link } from "react-router-dom";
 import bemadeLogo from "@/assets/bemade-logo.png";
+import { zoneLombardia } from "@/lib/zone-lombardia";
 
 const BeMadeFooter = () => {
   return (
@@ -80,6 +81,33 @@ const BeMadeFooter = () => {
               </li>
             </ul>
           </div>
+        </div>
+
+        {/* Zone servite */}
+        <div className="border-t border-border mt-8 md:mt-12 pt-6 md:pt-8">
+          <h4 className="font-heading text-sm font-semibold text-cream uppercase tracking-wider mb-4 text-center md:text-left">
+            Divani su misura in Lombardia
+          </h4>
+          <ul className="flex flex-wrap justify-center md:justify-start gap-x-4 gap-y-2">
+            {zoneLombardia.map((zona) => (
+              <li key={zona.slug}>
+                <Link
+                  to={`/divani-su-misura/${zona.slug}`}
+                  className="text-xs text-cream/50 hover:text-cream transition-colors"
+                >
+                  Divani {zona.preposizione}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link
+                to="/divani-su-misura"
+                className="text-xs text-secondary hover:text-cream transition-colors"
+              >
+                Tutte le zone
+              </Link>
+            </li>
+          </ul>
         </div>
 
         {/* Contact bar */}

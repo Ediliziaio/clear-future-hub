@@ -4,12 +4,15 @@ import { QueryClient } from "@tanstack/react-query";
 import { AppProviders, AppRoutes } from "./App";
 import { blogArticles } from "./data/blogArticles";
 import { showrooms } from "./lib/showrooms";
+import { zoneLombardia } from "./lib/zone-lombardia";
 
 export const routes = [
   "/blog",
   ...blogArticles.map(({ slug }) => `/blog/${slug}`),
   "/showroom",
   ...Object.values(showrooms).map(({ path }) => path),
+  "/divani-su-misura",
+  ...zoneLombardia.map(({ slug }) => `/divani-su-misura/${slug}`),
 ];
 
 type Head = Record<"title" | "meta" | "link" | "script", { toString(): string }>;

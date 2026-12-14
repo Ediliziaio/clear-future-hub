@@ -7,6 +7,7 @@ import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import ProductCatalog from "@/components/bemade/ProductCatalog";
 import infinityImg from "@/assets/divani/infinity.jpg";
 import { showrooms } from "@/lib/showrooms";
+import { organizationSchema, showroomSchema } from "@/lib/structured-data";
 import { showroomOffers } from "@/lib/showroom-offers";
 
 const Showroom = () => {
@@ -25,6 +26,9 @@ const Showroom = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:image" content="https://www.bemade.shop/og-image.jpg" />
         <link rel="canonical" href="https://www.bemade.shop/showroom" />
+        <script type="application/ld+json">{JSON.stringify(organizationSchema())}</script>
+        <script type="application/ld+json">{JSON.stringify(showroomSchema("meda"))}</script>
+        <script type="application/ld+json">{JSON.stringify(showroomSchema("arcore"))}</script>
       </Helmet>
       <div className="min-h-screen bg-background text-foreground">
         <div className="bg-primary px-4 py-3 text-center text-sm text-primary-foreground">
