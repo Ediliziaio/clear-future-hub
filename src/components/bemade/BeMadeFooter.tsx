@@ -47,7 +47,7 @@ const BeMadeFooter = () => {
                 </span>
               </li>
               <li>
-                <a href="tel:+390362158329" className="flex items-center gap-3 group justify-center md:justify-start min-h-[44px]">
+                <a href="tel:+3903621583295" className="flex items-center gap-3 group justify-center md:justify-start min-h-[44px]">
                   <Phone className="w-4 h-4 text-primary flex-shrink-0" />
                   <span className="text-sm text-cream/70 group-hover:text-cream transition-colors">
                     +39 0362-1583295
@@ -100,7 +100,7 @@ const BeMadeFooter = () => {
             {/* Quick contact */}
             <div className="flex items-center gap-3 w-full md:w-auto">
               <a 
-                href="tel:+390362158329"
+                href="tel:+3903621583295"
                 className="flex-1 md:flex-none inline-flex items-center justify-center gap-2 bg-primary/10 border border-primary/30 rounded-full px-4 py-2.5 text-cream text-sm hover:bg-primary/20 transition-colors min-h-[44px]"
               >
                 <Phone className="w-4 h-4" />

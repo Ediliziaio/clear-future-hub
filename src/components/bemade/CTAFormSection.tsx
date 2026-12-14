@@ -110,7 +110,7 @@ const CTAFormSection = () => {
           <p className="text-cream/60 mb-4 text-sm md:text-base">Preferisci contattarci direttamente?</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 md:gap-4">
             <a 
-              href="tel:+390362158329"
+              href="tel:+3903621583295"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-card/50 border border-border rounded-full px-6 py-3 text-cream hover:border-primary/50 transition-colors min-h-[48px]"
             >
               <Phone className="w-4 h-4 text-primary" />
