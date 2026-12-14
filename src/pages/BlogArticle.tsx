@@ -15,6 +15,7 @@ import bemadeLogo from "@/assets/bemade-logo.png";
 import BeMadeFooter from "@/components/bemade/BeMadeFooter";
 import FloatingCTA from "@/components/bemade/FloatingCTA";
 import MobileScrollBar from "@/components/bemade/MobileScrollBar";
+import BlogCTA from "@/components/bemade/BlogCTA";
 import { Badge } from "@/components/ui/badge";
 import {
   ContentBlock,
@@ -303,25 +304,10 @@ const BlogArticle = () => {
           </section>
         )}
 
-        {/* CTA */}
-        <section className="border-t border-border">
-          <div className="container mx-auto px-4 py-12 md:py-16 text-center">
-            <h2 className="font-heading text-2xl md:text-3xl font-bold text-cream mb-3">
-              Hai trovato ispirazione?
-            </h2>
-            <p className="text-cream/70 text-sm md:text-base mb-6 max-w-xl mx-auto">
-              Vieni a vedere e toccare con mano i nostri divani nei showroom-fabbrica di
-              Meda e Arcore, oppure prenota una visita personalizzata.
-            </p>
-            <Link
-              to="/#showroom"
-              className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-bordeaux-light text-cream font-body font-medium rounded-full px-8 py-3 transition-colors min-h-[48px]"
-            >
-              Prenota Visita in Showroom
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </section>
+        <BlogCTA
+          title="Hai trovato ispirazione?"
+          subtitle="Vieni a vedere e toccare con mano i nostri divani nei showroom-fabbrica di Meda e Arcore, oppure prenota una visita personalizzata: ti seguiamo passo passo nella scelta."
+        />
       </main>
 
       <BeMadeFooter />

@@ -9,6 +9,7 @@ import MobileScrollBar from "@/components/bemade/MobileScrollBar";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { blogArticles, CATEGORIES } from "@/data/blogArticles";
+import BlogCTA from "@/components/bemade/BlogCTA";
 
 const formatDate = (iso: string) =>
   new Date(iso).toLocaleDateString("it-IT", {
@@ -235,24 +236,7 @@ const Blog = () => {
           )}
         </div>
 
-        {/* CTA */}
-        <section className="border-t border-border bg-card/20">
-          <div className="container mx-auto px-4 py-12 md:py-16 text-center">
-            <h2 className="font-heading text-2xl md:text-3xl font-bold text-cream mb-3">
-              Pronto a trovare il tuo divano?
-            </h2>
-            <p className="text-cream/70 text-sm md:text-base mb-6 max-w-xl mx-auto">
-              Vieni a trovarci nei nostri showroom-fabbrica a Meda e Arcore, oppure prenota
-              una visita: ti aiutiamo a scegliere il modello perfetto per il tuo spazio.
-            </p>
-            <Link
-              to="/#showroom"
-              className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-bordeaux-light text-cream font-body font-medium rounded-full px-8 py-3 transition-colors min-h-[48px]"
-            >
-              Prenota Visita in Showroom
-            </Link>
-          </div>
-        </section>
+        <BlogCTA />
       </main>
 
       <BeMadeFooter />
