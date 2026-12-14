@@ -1,3 +1,4 @@
+import ShowroomHours from "@/components/bemade/ShowroomHours";
 import { useInView } from "@/hooks/useInView";
 import { CheckCircle2, MapPin, Clock, Phone, MessageSquare } from "lucide-react";
 import EicForm from "@/components/bemade/EicForm";
@@ -82,7 +83,7 @@ const CTAFormSection = () => {
             {/* Operating hours */}
             <div className="mt-4 md:mt-6 flex items-center gap-2 text-cream/60 text-sm">
               <Clock className="w-4 h-4" />
-              <span>Lun-Dom 10:00-19:00</span>
+              <ShowroomHours />
             </div>
           </div>
 

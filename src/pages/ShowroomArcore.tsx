@@ -1,3 +1,4 @@
+import ShowroomHours from "@/components/bemade/ShowroomHours";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import {
@@ -162,7 +163,7 @@ const ShowroomArcore = ({ showroom = "arcore" }: { showroom?: ShowroomId }) => {
 
                   <div className="mt-4 flex items-center justify-center gap-2 border-t border-border pt-4 text-xs text-cream/60">
                     <Clock className="h-4 w-4 text-secondary" aria-hidden="true" />
-                    Aperto tutti i giorni, 10:00–19:00
+                    <ShowroomHours showroom={showroom} />
                   </div>
                 </div>
               </div>

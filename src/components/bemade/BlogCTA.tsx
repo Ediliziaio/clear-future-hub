@@ -1,3 +1,4 @@
+import ShowroomHours from "@/components/bemade/ShowroomHours";
 import { Clock, Phone, MessageCircle, ArrowRight } from "lucide-react";
 import artigianoImg from "@/assets/blog/artigiano-bemade-cover.jpg";
 
@@ -33,7 +34,7 @@ const BlogCTA = ({
 
             <div className="flex items-center justify-center md:justify-start gap-2 text-cream/50 text-xs md:text-sm mb-6">
               <Clock className="w-4 h-4 flex-shrink-0" />
-              <span>Showroom aperti Lun - Dom: 10:00 - 19:00</span>
+              <ShowroomHours />
             </div>
 
             <div className="flex flex-col gap-3">
