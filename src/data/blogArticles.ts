@@ -39,6 +39,177 @@ export const CATEGORIES = [
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "spazio-apertura-divano-letto",
+    "title": "Quanto spazio serve davanti a un divano letto?",
+    "excerpt": "Misura il divano letto chiuso, aperto e durante il movimento. Un esempio con misure e la scheda da portare negli showroom BeMade di Meda e Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/spazio-apertura-divano-letto.webp",
+    "imageAlt": "Divano letto aperto in un soggiorno, con tavolino spostato di lato e pavimento libero davanti.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-12-15",
+    "readTime": 9,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Per sapere quanto spazio serve davanti a un divano letto, misura dalla parete dietro il divano fino al primo ostacolo che non puoi spostare. Poi confronta quella distanza con la profondità complessiva del modello aperto, rilevata dallo stesso punto, e guarda quanto passaggio rimane. Chiedi anche il punto più avanzato durante il movimento: può essere diverso dall’ingombro a letto già disteso. La lunghezza del materasso, da sola, non ti dice fino a dove arriva il divano trasformato."
+      },
+      {
+        "type": "paragraph",
+        "text": "La prova risponde a tre domande diverse: il letto entra, si apre senza urtare e si può usare la stanza mentre è aperto? Se devi passare per raggiungere il bagno, aprire un’anta o rifare il letto, il margine che rimane fa parte della scelta. Non c’è una misura unica buona per ogni soggiorno: un letto usato due volte l’anno e quello che apri ogni sera chiedono abitudini diverse."
+      },
+      {
+        "type": "heading",
+        "text": "Le tre profondità da chiedere in showroom"
+      },
+      {
+        "type": "paragraph",
+        "text": "La prima è la profondità a divano chiuso. Ti serve per capire come vivi la stanza di giorno, con il tavolino al suo posto e una persona seduta. Se lo schienale non può accostarsi alla parete per via del battiscopa, di una presa o di una sporgenza, annota lo spazio effettivo dietro. Anche una distanza piccola conta se la somma finale è già vicina all’ostacolo."
+      },
+      {
+        "type": "paragraph",
+        "text": "La seconda misura è la profondità totale a letto aperto. Chiedila per la configurazione che stai guardando e fatti spiegare da dove parte: dalla parete, dal retro del divano oppure dal bordo della seduta. Se la scheda parte dal retro del mobile e lasci cinque centimetri dietro, aggiungili; se la misura è già da parete, non aggiungerli di nuovo. La regola è usare lo stesso riferimento nella stanza e sulla scheda."
+      },
+      {
+        "type": "paragraph",
+        "text": "La terza è l’ingombro massimo mentre apri o richiudi. Osserva il movimento dall’inizio alla fine, compreso lo spazio dove devi stare per afferrare la maniglia, se prevista, e accompagnare il sistema. Anche se a fine corsa il piede resta prima del tavolo, durante la trasformazione potresti avere bisogno di spostarti. Chiedi una prova della configurazione corretta invece di dedurre la traiettoria dal materasso di un altro modello."
+      },
+      {
+        "type": "heading",
+        "text": "Misura la stanza com’è, non come appare in pianta"
+      },
+      {
+        "type": "paragraph",
+        "text": "Disegna a mano la parete dove pensi di appoggiare il divano. Davanti, segna l’ostacolo più vicino: un mobile TV, un tavolo, la base di un termosifone o il bordo di una parete che rientra. Prendi una misura al centro e una all’altezza dei due lati del letto immaginato. Se il mobile di fronte è decentrato, il punto più stretto può non coincidere con il centro della stanza."
+      },
+      {
+        "type": "paragraph",
+        "text": "Apri poi i battenti che usi davvero. La portafinestra, la porta per il corridoio e lo sportello del mobile devono essere segnati anche nella posizione aperta, non solo come linea contro la parete. Per le cose che puoi spostare, serve una seconda posizione credibile. Dire che il tavolino è mobile rimanda la decisione; avergli trovato un posto, senza bloccare un altro percorso, la risolve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Considera i percorsi tra le stanze prima di decidere quale lato lasciare libero. Se il bagno si raggiunge sul lato sinistro e lì c’è una parete, una corsia a destra può non bastare. Se l’ospite può uscire da un lato ma deve scavalcare il letto per spegnere la luce, annotalo. Non stai cercando una pianta perfetta; stai controllando due o tre gesti che si ripeteranno in quella stanza."
+      },
+      {
+        "type": "heading",
+        "text": "Un esempio: 260 centimetri dalla parete al mobile"
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina un soggiorno con 260 cm utili dalla parete dietro il divano fino al mobile di fronte. In questo esempio inventato, il divano scelto richiede 218 cm a letto aperto, già misurati da parete. Restano 42 cm davanti al letto disteso. Sono 42 cm di pavimento libero in quel punto, non una raccomandazione di comodità né un requisito valido per tutti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Supponi che durante l’apertura l’ingombro massimo arrivi a 226 cm dallo stesso riferimento. In quella fase restano 34 cm fino al mobile. Se il tavolino è lì dentro, occorre spostarlo prima di aprire. Se chi aziona il letto deve stare davanti, prova se può accompagnare il movimento con quel margine o se deve operare di lato. Nel secondo caso verifica anche che il lato sia libero dal bracciolo fino al punto in cui dovrà stare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ora immagina che il mobile non sia centrato e sporga davanti a metà del letto: su un lato la parete lascia 260 cm, sull’altro il bordo del mobile riduce la profondità a 235 cm. In quel tratto il passaggio a letto disteso è 17 cm, non 42, e durante il movimento ne restano 9. Il letto può comunque stare in pianta e il percorso diventare impraticabile. Misurare solo la distanza migliore porta a scegliere in base a un passaggio che non esiste."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se sposti il divano più a sinistra, rifai la verifica dall’inizio: magari recuperi spazio davanti, ma lo schienale finisce contro un radiatore o perdi il passaggio vicino alla porta. Un’altra possibilità è cambiare orientamento al tavolino, far scorrere una poltrona in un angolo disponibile oppure scegliere una configurazione meno profonda da aperta. Non serve cambiare tutto se l’ostacolo è uno solo e lo hai individuato."
+      },
+      {
+        "type": "heading",
+        "text": "Cosa dicono le schede e cosa non dicono"
+      },
+      {
+        "type": "paragraph",
+        "text": "Come esempio di lettura, nella scheda BeMade del Moon da tre posti trovi un ingombro del divano di 202 × 98 cm e un materasso da 140 × 190 cm. Nella scheda del Dallas da tre posti trovi invece 208 × 100 cm per il divano e 140 × 195 cm per il materasso. Le quattro quote ti aiutano a distinguere il mobile dal piano su cui dormi; non sono le misure del letto aperto da parete."
+      },
+      {
+        "type": "paragraph",
+        "text": "Evita quindi di sommare 98 e 190, oppure 100 e 195, per stimare la sporgenza. Non sai quanta parte del materasso si sovrappone al corpo del divano, da dove è misurato il fronte né come si muove la rete. Le due schede sono utili proprio perché mostrano due letti della stessa larghezza nominale con profondità del mobile diverse. Per decidere nello stesso soggiorno, serve ancora la quota completa aperta e durante il movimento, confermata per il modello e la variante che stai valutando."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Scheda ufficiale del divano letto Moon",
+            "href": "https://www.bemade.it/divano-letto-moon"
+          },
+          {
+            "label": "Scheda ufficiale del divano letto Dallas",
+            "href": "https://www.bemade.it/divano-letto-dallas"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Se guardi una versione con penisola o un bracciolo diverso, porta in showroom la scheda precisa, non solo il nome della famiglia. Anche quando il letto è identico, la parte che rimane fissa può cambiare il modo di girargli intorno. Segna a parte anche dove poserai guanciali o coperte prima di richiudere. In un monolocale, un mobile un po’ più piccolo può risultare meno pratico se obbliga a spostare altri tre oggetti ogni mattina."
+      },
+      {
+        "type": "heading",
+        "text": "Prova le due stanze che il soggiorno deve diventare"
+      },
+      {
+        "type": "paragraph",
+        "text": "Per simulare il giorno, segna il perimetro del mobile chiuso sul pavimento con un nastro removibile adatto alla finitura, oppure usa fogli appoggiati. Siediti sulla sedia che usi per capire dove cade il tavolino, passa tra i mobili e apri le ante. Se il nastro può rovinare il parquet o un tappeto, usa solo sagome di carta. Non serve un disegno al millimetro: serve scoprire che cosa interrompe il percorso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per simulare la notte, allunga la sagoma alla profondità aperta e segna a parte il limite raggiunto durante il movimento. Prendi il percorso dalla porta al punto in cui sali sul letto. Poi prova a raggiungere l’interruttore e ad arrivare all’altro lato con un lenzuolo in mano. Rifare il letto richiede spesso una posizione diversa da quella per entrarci: è una buona prova per capire se hai misurato solo lo spazio occupato o anche quello necessario a usarlo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se il divano servirà per dormire ogni giorno, fai anche la prova al contrario: richiudere, rimettere il tavolino e preparare di nuovo il salotto. Cronometrare non è indispensabile, ma ripetere una volta la sequenza rende evidente se il problema è il mobile o la disposizione. Per un letto d’uso occasionale potresti accettare di spostare una poltrona. Per l’uso quotidiano conviene scegliere una configurazione in cui hai già un posto comodo per tutto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se l’ospite ha bisogno di più spazio per muoversi, una sagoma dà solo una prima indicazione. Verifica il tragitto con chi userà il letto oppure con chi può valutare le esigenze specifiche, includendo il lato da cui si alza e l’accesso agli altri locali. Non trasformare il margine numerico dell’esempio in una regola di accessibilità."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prima di rimettere a posto la stanza, fai l’ultima prova con il tappeto e gli oggetti nella loro posizione normale. Un bordo alto proprio dove arriva il piede di appoggio, un cavo di una lampada steso di traverso o un pouf dove devi fermarti sono ostacoli che una misura da parete a parete non mostra. Segnala il tappeto a chi ti fa provare il meccanismo e segui le indicazioni del modello, senza forzare l’apertura. Se devi cambiare posto a un cavo o a una lampada, scegli adesso dove metterli; così la sequenza di giorno e di notte resta praticabile senza lasciarli nel passaggio."
+      },
+      {
+        "type": "heading",
+        "text": "Cosa portare da BeMade a Meda o Arcore"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bastano un disegno leggibile, una foto dalla porta e una dalla parete del divano, le misure dei tre punti più stretti e il posto dove finiranno i mobili spostabili. Vicino a ogni ostacolo, scrivi se resta fisso, si apre o si sposta. Annota anche quanto spesso userai il letto e da quale lato deve rimanere libero il percorso. Queste informazioni aiutano a confrontare sullo stesso soggiorno soluzioni che in uno spazio di esposizione sembrano entrambe comode."
+      },
+      {
+        "type": "paragraph",
+        "text": "Puoi consultare le pagine degli showroom BeMade di Meda, in Via Marco Polo 37, e Arcore, in Via Felice Matteucci 50. Prima di andare, chiedi quale configurazione si può vedere o misurare e se puoi provare l’apertura: questa guida non conferma cosa sia esposto in una singola sede. Accanto alle misure del modello, segna se includono la distanza dal muro, il punto in cui arriva il letto disteso e il limite massimo mentre lo apri."
+      },
+      {
+        "type": "paragraph",
+        "text": "Resta infine un controllo diverso: portare il divano dentro casa. Avere i centimetri per aprirlo non dice se il collo gira sul pianerottolo, entra in ascensore o passa dalla porta. Per quello c’è una guida separata, dedicata al percorso di consegna. Fai entrambe le verifiche prima di ordinare: una ti dice se arriverà nella stanza, l’altra se potrai trasformare quella stanza senza rinunciare al passaggio che ti serve."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Visita lo showroom BeMade di Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Visita lo showroom BeMade di Arcore",
+            "href": "/showroom-arcore"
+          },
+          {
+            "label": "Come misurare il passaggio per la consegna",
+            "href": "/blog/misurare-passaggio-divano-consegna"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "La domanda da fare prima di confermare l’ordine"
+      },
+      {
+        "type": "paragraph",
+        "text": "Invece di chiedere soltanto quanto è lungo il letto, porta la misura del tuo vano e formula la domanda così: «Con il divano nella posizione disegnata, a quanti centimetri dalla parete arriva il letto aperto? Qual è il punto più avanzato mentre lo apro e dove devo stare per farlo?». Chiedi che la risposta si riferisca alla variante che stai ordinando, non a una simile. Se manca un dato, segnalo come da confermare e non colmarlo con una stima presa da un’altra scheda."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una buona scelta non è sempre il modello più piccolo. È quello che lascia alla stanza i percorsi di cui hai bisogno quando è chiuso, il movimento necessario mentre si apre e lo spazio che userai a letto pronto. Una pianta a mano con questi tre contorni è più utile di un numero solo: ti fa vedere già adesso dove metterai i piedi, quando nel soggiorno ci saranno il letto, il tavolino e chi li usa."
+      }
+    ]
+  },
+  {
     "slug": "misurare-passaggio-divano-consegna",
     "title": "Il divano passa dalla porta? Come misurare prima di ordinare",
     "excerpt": "Misura porta, scale, ascensore e curve prima di ordinare il divano. Esempio pratico e scheda da portare negli showroom BeMade di Meda e Arcore.",
