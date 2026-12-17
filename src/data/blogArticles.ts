@@ -39,6 +39,171 @@ export const CATEGORIES = [
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "profondita-seduta-divano-prova-showroom",
+    "title": "Profondità della seduta del divano: come misurarla e provarla in showroom",
+    "excerpt": "Misura la profondità utile della seduta separandola dall’ingombro. Confronta cuscini, schienale e configurazione negli showroom di Meda e Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/profondita-seduta-divano-prova-showroom.webp",
+    "imageAlt": "Una persona prova la seduta di un divano neutro, con cuscino e bordo anteriore visibili.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-12-17",
+    "readTime": 9,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La profondità utile della seduta del divano è la distanza tra il bordo anteriore del cuscino e il punto in cui lo schienale, o il cuscino dello schienale, sostiene la schiena. Non è la profondità complessiva del mobile. La prima misura ti aiuta a capire come ti siederai, la seconda se il divano entrerà nella stanza. Per scegliere, annota entrambe e prova la stessa configurazione in showroom: non basta leggere la scheda o sedersi per pochi secondi su un modulo diverso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se stai confrontando due divani in Brianza, porta in showroom la pianta del soggiorno e due o tre misure del divano che usi oggi. Non importa se quello attuale ti piace: sapere dove ti accomodi bene e dove invece devi spostarti ti dà un riferimento più concreto di una profondità consigliata per tutti. La prova è ancora più utile se vieni con chi usa di più il divano e ognuno risponde alla stessa domanda: «Dove mi siedo normalmente e cosa devo sistemare prima di stare comodo?»."
+      },
+      {
+        "type": "heading",
+        "text": "Tre misure da tenere separate"
+      },
+      {
+        "type": "paragraph",
+        "text": "La prima è l'ingombro complessivo: in pianta, misura dal punto più arretrato della struttura alla parte più avanzata del divano chiuso. Dal punto di vista della stanza è la profondità che occupa davvero. Se c'è una penisola, non prendere una sola misura: annota l'ingombro davanti alle sedute normali e quello sul lato della penisola. Un divano non è sempre un rettangolo e due lati possono lasciare passaggi molto diversi."
+      },
+      {
+        "type": "paragraph",
+        "text": "La seconda misura è la profondità utile. Appoggia il metro al centro della seduta scelta, senza premere nei tessuti; leggi la distanza in pianta dal bordo frontale del cuscino al punto in cui incontra lo schienale o il cuscino che rimarrà montato. Non far salire il metro sulla curva dello schienale e non farlo scendere sotto il bordo arrotondato. Se lo schienale è incurvato o la seduta cambia forma tra centro e lati, scrivi dove hai misurato e ripeti sul posto che userai. È un riferimento per confrontare due prove, non un collaudo di fabbrica."
+      },
+      {
+        "type": "paragraph",
+        "text": "La terza è l'altezza della seduta: dal pavimento alla parte superiore del cuscino nel punto in cui ti siedi, senza schiacciarlo con il metro. Cuscini apparentemente simili possono abbassarsi diversamente sotto il peso della persona. Per questo la misura a vuoto non sostituisce la prova. Prendi nota anche se il bordo anteriore è arrotondato, se lo schienale accoglie il busto subito o dopo che ti sei spostato indietro e se per alzarti usi spontaneamente il bracciolo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per portare in negozio un confronto ripetibile, misura anche il divano che usi oggi nello stesso stato: schienale nella posizione normale, cuscino disteso e non appena rialzato, metro sulla stessa linea. A casa puoi tendere un filo diritto davanti al bordo curvo e riferirti a quello, specificando che stai usando il bordo centrale. In negozio chiedi prima di appoggiare strumenti ai rivestimenti. Se provi una regolazione diversa, fai una seconda riga con il nuovo assetto: correggere il numero precedente cancella proprio la differenza che ti serve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Non usare la differenza tra la profondità totale e la larghezza dello schienale come misura utile. Potresti non aver contato quanto sporge il cuscino, l'inclinazione, lo spazio fra struttura e appoggio effettivo o un inserto mobile. Un piccolo schizzo con due frecce, una all'esterno del mobile e una solo sulla seduta, evita che la stessa parola «profondità» finisca per indicare due cose nella scheda che porti a casa."
+      },
+      {
+        "type": "heading",
+        "text": "Perché due divani da 105 cm non si provano allo stesso modo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le schede ufficiali BeMade del Denver e del Legend riportano, tra le varianti dell'elemento singolo sinistro, una misura esterna di L 105 × P 105 × H 71. È un esempio di come leggere la scheda, non un confronto di comfort fra i due modelli. Il dato P identifica l'ingombro del modulo, e da solo non rivela la distanza utile del cuscino né l'altezza da terra della seduta. Per saperle, chiedi le quote della configurazione esatta e fai la prova."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Denver",
+            "href": "https://www.bemade.it/divano-denver"
+          },
+          {
+            "label": "Legend",
+            "href": "https://www.bemade.it/divano-legend"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina due divani ipotetici, non modelli BeMade, entrambi profondi 105 cm. Misuri la seduta del primo e trovi 55 cm utili con il cuscino dello schienale montato. Nel secondo trovi 62 cm. Entrambi occupano lo stesso tratto di stanza, ma nella seconda seduta devi spostarti più indietro per incontrare lo schienale. Questo può essere proprio il risultato che cerchi quando leggi con le gambe raccolte, oppure un compromesso quando ti siedi in posizione più eretta per parlare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Non scegliere automaticamente il modello da 55 cm, né quello da 62. Usa quei numeri per riprodurre le due prove. Se sul secondo divano ti trovi bene soltanto con un altro cuscino dietro la schiena, prova anche quella soluzione. Chiedi però che cosa include il preventivo e controlla che il cuscino non ti costringa a stare sul bordo. Se una persona usa quel supporto tutti i giorni e l'altra lo toglie sempre, valutate insieme se sia pratico: una regolazione semplice che funziona per entrambi vale più di un numero medio."
+      },
+      {
+        "type": "heading",
+        "text": "Prova il divano come lo usi a casa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Comincia dalla situazione più comune, non da quella più scenografica. Siediti come faresti per parlare con un ospite o guardare la TV a inizio serata. Cerca lo schienale senza spingerti con le mani. Nota dove appoggiano i piedi e se il bordo del cuscino ti lascia spazio dietro le ginocchia, senza trasformare la prova in un test medico. Se ti sposti avanti e perdi l'appoggio della schiena, annotalo. Poi resta seduto qualche minuto: un cuscino invitante all'inizio può darti una sensazione diversa quando ti rilassi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ripeti la prova nella posizione in cui leggi o guardi un film più a lungo. Prova lo stesso bracciolo e gli stessi cuscini che vorresti ordinare. Un elemento centrale non ti dice necessariamente come ti troverai all'angolo; una penisola ti permette di distendere le gambe, ma non risponde alla domanda su come siederà la persona accanto. Se confronti più tessuti o imbottiture, non attribuire tutta la differenza ai centimetri: prova a isolare una variazione alla volta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Infine alzati come fai di solito. Annota se devi scivolare molto verso il fronte o se il bracciolo nel punto in cui lo useresti ti aiuta. Conta anche la direzione in cui normalmente esci: se a casa ti alzeresti sempre dal lato della libreria, immagina lo stesso lato libero o ingombro durante la prova. Chi condivide il divano con te dovrebbe ripetere la sequenza senza sentire prima il tuo giudizio. È più utile confrontare osservazioni concrete che mettersi d'accordo su quale sembri più morbido."
+      },
+      {
+        "type": "heading",
+        "text": "Se la seduta si allunga, verifica anche la stanza"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una seduta allungabile permette di scegliere tra diverse posizioni d'uso, ma introduce una seconda domanda: quanto spazio rimane davanti quando la usi? BeMade descrive per Glamour configurazioni manuali ed elettriche con sedute allungabili. La profondità di catalogo non va letta come corsa del meccanismo. Chiedi di vedere la versione che stai valutando e di misurare il punto più avanzato nelle posizioni che userai. Una funzione relax non implica che il divano aiuti la persona ad alzarsi."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Glamour",
+            "href": "https://www.bemade.it/divano-glamour"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A casa, nastro carta e metro bastano per capire se quell'ingombro è compatibile con le abitudini. Segna il perimetro del divano chiuso, poi il limite più avanzato della seduta nella configurazione misurata. Lascia il tavolino dov'è e fai il percorso reale: per arrivare al balcone, passare verso la cucina o raggiungere il lato opposto. Controlla se si apre tutto ciò che usi normalmente, inclusi ante e cassetti. Non c'è un numero che sostituisca la pianta e il percorso effettivo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se ti aiutano i numeri, immagina un mobile che da chiuso arriva a 105 cm dalla parete e nella posizione che vuoi raggiunge 126 cm, misurati dallo stesso punto. Un tavolino che comincia a 145 cm lascia 40 cm da chiuso e 19 cm in quella posizione. L'esempio non prescrive un passaggio minimo: mostra soltanto dove finiscono quei 21 cm in più. Se su quel lato passi ogni giorno, la prova con nastro e tavolino vale più di un catalogo."
+      },
+      {
+        "type": "heading",
+        "text": "Come confrontare due preventivi senza perdere la configurazione provata"
+      },
+      {
+        "type": "paragraph",
+        "text": "Succede di provare in negozio un divano a tre posti in versione fissa e ricevere poi un'offerta per una composizione angolare con un elemento relax. Anche se il nome commerciale coincide, chiedi che chi prepara il preventivo ti indichi quale tratto corrisponde al posto che hai provato e quali elementi invece cambiano. Fatti mostrare lo schema della composizione, con bracciolo destro o sinistro orientato come lo vedrai da davanti, e cerca quali quote sono esterne e quali descrivono l'appoggio della seduta. Se una misura non è disponibile, lasciala come «da verificare» invece di riportare quella del divano esposto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una scheda di confronto può stare in mezza pagina. Per ciascuna proposta annota: il posto preferito per parlare, il posto preferito per distenderti, che cosa devi spostare per usarli, e dove rimane il passaggio più stretto. Se due soluzioni hanno lo stesso ingombro, scegli in base ai posti usati tutti i giorni. Se tutte e due risultano comode, lascia che decida il soggiorno: la composizione che non obbliga a tirare via il tavolino ogni sera è più semplice da vivere. Tieni separate queste scelte dal controllo sul trasporto e sul montaggio, da fare sulle dimensioni dei colli e non sulle misure del cuscino."
+      },
+      {
+        "type": "heading",
+        "text": "Cosa riportare dalla visita a Meda o Arcore"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fai scrivere nella scheda o sul preventivo quale elemento hai provato, com'era configurato, quale schienale e quali cuscini aveva, le due profondità e l'altezza rilevata. Se la seduta si muove, aggiungi la distanza massima misurata e le condizioni rilevanti: posizione del meccanismo e distanza dalla parete. Evita annotazioni vaghe come «seduta comoda»: una nota come «nella posizione normale lo schienale mi sostiene senza cuscino aggiuntivo» è qualcosa che puoi verificare anche se torni a distanza di settimane."
+      },
+      {
+        "type": "paragraph",
+        "text": "In Brianza puoi organizzare la prova presso il showroom BeMade di Meda, in Via Marco Polo 37, all'interno della fabbrica, o presso il showroom BeMade di Arcore, in Via Felice Matteucci 50. Prima di partire chiedi quale sede espone il tipo di composizione che vuoi provare, per esempio un modulo centrale fisso o una seduta allungabile con il tipo di schienale che ti interessa. Non dare per scontato che una variante citata in questa guida sia esposta in una delle sedi."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "showroom BeMade di Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "showroom BeMade di Arcore",
+            "href": "/showroom-arcore"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Porta con te le quote più utili: profondità del tuo divano attuale, posizione del tavolino, lato da cui entri nella stanza e spazio davanti al divano. Se arrivi con due misure di riferimento e la persona con cui lo condividi, puoi usare la visita per una scelta precisa: prima il posto che funziona, poi la composizione che lo porta nel tuo salotto."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Guida generale: come scegliere il divano",
+            "href": "/blog/come-scegliere-il-divano-perfetto"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "spazio-apertura-divano-letto",
     "title": "Quanto spazio serve davanti a un divano letto?",
     "excerpt": "Misura il divano letto chiuso, aperto e durante il movimento. Un esempio con misure e la scheda da portare negli showroom BeMade di Meda e Arcore.",
