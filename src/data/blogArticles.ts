@@ -39,6 +39,165 @@ export const CATEGORIES = [
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "penisola-divano-destra-sinistra-passaggio",
+    "title": "Penisola del divano a destra o a sinistra? Prima misura il passaggio",
+    "excerpt": "Confronta le due configurazioni della chaise longue, misura il passaggio con porte e sedie in uso e porta la pianta negli showroom BeMade di Meda o Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/penisola-divano-destra-sinistra-passaggio.webp",
+    "imageAlt": "Divano con chaise longue a sinistra e passaggio libero a destra verso una portafinestra.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-12-18",
+    "readTime": 9,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La penisola va sul lato che lascia libero il percorso che usi di più: ingresso, balcone o tavolo. Per capire quale sia, disegna le due configurazioni in pianta, misura il punto più stretto di ciascuna con porte e sedie in uso e porta in showroom la versione che funziona. Prima di ordinare, chiedi che la posizione del modulo sia indicata sul disegno allegato al preventivo. Dire soltanto «la voglio a destra» non basta: la tua destra mentre guardi il divano è la sinistra di chi ci si siede."
+      },
+      {
+        "type": "paragraph",
+        "text": "Questa scelta riguarda il soggiorno quando il divano è già montato. È diversa dal controllare se i colli passeranno per l’ascensore, così come è diversa dal provare quanto ti sostiene una seduta. Una penisola può essere comoda e passare benissimo dalla porta d’ingresso; se ogni sera devi girarle intorno per chiudere la portafinestra, però, la configurazione merita un secondo sguardo. Per la prova non serve una pianta professionale: bastano un foglio, un metro e un riferimento che tutti riconoscano."
+      },
+      {
+        "type": "heading",
+        "text": "Fissa un punto di vista prima di parlare di destra e sinistra"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sul foglio scrivi in alto «parete dietro lo schienale» e disegna una freccia con scritto «guardo il divano da davanti». Indica con il nome gli elementi che non si possono invertire, per esempio la porta del balcone, la cucina e l’ingresso. Quando confronti il foglio a casa con la scheda vista a Meda o ad Arcore, puoi dire «penisola verso la parete piena, non verso il balcone» e indicare il punto. Così la descrizione resta comprensibile anche se il disegno viene stampato con un’altra rotazione."
+      },
+      {
+        "type": "paragraph",
+        "text": "Chiedi al consulente da quale punto di vista legge i nomi dei moduli. La descrizione di un elemento con un bracciolo può riferirsi al lato del suo bracciolo, non al verso dell’intera composizione. Anche una fotografia frontale può essere ritagliata, ambientata in una stanza diversa o mostrare una versione speculare. Usa la foto per parlare di stile e il disegno quotato per identificare l’ordine. Se codice, disegno e descrizione non tornano, la cosa utile è farli allineare, non scegliere quale dei tre sembri più convincente."
+      },
+      {
+        "type": "paragraph",
+        "text": "Le schede ufficiali BeMade di Denver e Legend mostrano varianti della composizione, comprese opzioni con penisola. Sono due esempi di famiglie da cui partire per chiedere il disegno della versione precisa; non dicono da sole che ogni pezzo si possa invertire una volta montato. Esistono divani per cui il produttore dichiara espressamente la possibilità di spostare la chaise longue da un lato all’altro. Quella dichiarazione vale per la configurazione indicata: non la si può estendere a un modello fisso o a un modulo con bracciolo diverso."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Configurazioni Denver",
+            "href": "https://www.bemade.it/divano-denver"
+          },
+          {
+            "label": "Configurazioni Legend",
+            "href": "https://www.bemade.it/divano-legend"
+          },
+          {
+            "label": "Esempio di chaise longue dichiarata reversibile nella scheda del produttore",
+            "href": "https://www.ikea.com/it/it/p/holmsund-chaise-longue-divano-letto-angolare-50315696/"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Segna i percorsi prima di disegnare il divano"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prendi nota di come entri nella stanza, del percorso per uscire sul balcone e del tragitto tra cucina e tavolo. Segna il più usato e indica dove si svolta, non soltanto dove si cammina dritto. Portare due piatti al tavolo, far entrare una persona con una borsa o aprire una tenda sono prove diverse dal mettersi in piedi tra due mobili. Se percorri la stanza di rado in un punto, ha senso lasciargli meno spazio che al tratto che attraversi più volte al giorno."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando misuri, separa ciò che sta fermo da ciò che si muove. Un mobile basso è fisso; una sedia cambia posizione quando ti siedi o la sposti per alzarti. Un’anta battente disegna una curva che l’ingombro chiuso non racconta; una portafinestra scorrevole non ha la stessa curva, ma richiede comunque accesso alla maniglia e spazio per arrivare al varco. Se la porta apre in un altro locale, non disegnare un ingombro che non entra in soggiorno. Includi invece eventuali maniglie sporgenti lungo il percorso reale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Misura la distanza utile fra i bordi che si fronteggiano nel punto critico, non tra le mezzerie dei mobili. Sulla carta una parete può lasciarti molto spazio; vicino al bracciolo, il percorso può stringersi perché davanti c’è il tavolo o perché devi cambiare direzione. Disegna anche il bordo della penisola arrotondato o sporgente se la scheda lo distingue. Una quota rilevata nel punto largo non risponde a quanto spazio rimane dove il passaggio si stringe."
+      },
+      {
+        "type": "heading",
+        "text": "Confronta due sagome senza cambiare tutta la stanza"
+      },
+      {
+        "type": "paragraph",
+        "text": "Per la prima prova lascia lo schienale e il tavolo nella stessa posizione. Riporta a terra con nastro rimovibile la larghezza totale del divano, la profondità del tratto normale e la proiezione della penisola rispetto allo stesso schienale. Fai il giro della sagoma come se dovessi andare alla porta. Poi sposta soltanto il tratto lungo da un lato all’altro mantenendo il resto uguale. Se cambi anche il tavolo e il punto di partenza, non saprai più quale cambiamento ha liberato il passaggio."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per un confronto ancora più chiaro, segna con due colori le alternative e prova prima un percorso per entrambe. Inizia con la sedia accostata, poi mettila nella posizione in cui la usi davvero; fai lo stesso con la porta. Se in una configurazione devi rimettere ogni volta le sedie sotto il tavolo soltanto per attraversare la stanza, annotalo. Non è un errore se la famiglia sceglie consapevolmente questo compromesso, mentre è una sorpresa poco piacevole se lo scopre dopo la consegna."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ripeti il test con le persone che useranno la stanza. Chi arriva dal corridoio potrebbe percepire l’angolo del divano prima di chi parte dalla cucina; una seduta che lascia spazio per camminare può rendere scomodo appoggiare una borsa o spostare una sedia. Non fissare un numero minimo uguale per tutti su un articolo di arredamento. Se ci sono esigenze di mobilità o di accessibilità, misura i percorsi con l’ausilio usato e fai verificare i requisiti applicabili da un tecnico; il test domestico non certifica l’accessibilità."
+      },
+      {
+        "type": "heading",
+        "text": "Un esempio: 52 centimetri a destra, 114 a sinistra"
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina un soggiorno con il balcone sulla destra come lo vedi stando davanti al divano. In quel punto ci sono 214 centimetri dalla linea dello schienale al bordo di una credenza, lungo la linea sulla quale la famiglia passa. Il divano ipotetico ha un corpo profondo 100 centimetri e una penisola che arriva a 162. Le misure sono inventate e non appartengono a un prodotto. Servono a tenere fissi il tavolo, la credenza e la posizione dello schienale mentre cambia un solo elemento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Con la penisola verso il balcone, lungo la linea indicata rimangono 214 meno 162, cioè 52 centimetri. Invertendo la penisola verso sinistra, a destra resta la parte profonda 100 e il residuo diventa 214 meno 100, cioè 114 centimetri. Sono 62 centimetri di differenza senza arretrare il divano o cambiare la sua larghezza. Questo calcolo vale soltanto se misuri tutto sulla stessa linea e se, invertendo la composizione, il modulo lungo esce effettivamente da quel percorso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ora controlla il lato che ha ricevuto la penisola. Se lì una sedia arretrata o un mobile laterale lascia 238 centimetri dalla stessa linea dello schienale, il residuo in quel punto è 238 meno 162, cioè 76 centimetri. La seconda composizione non cancella l’ingombro: lo sposta. Per alcuni ritmi di casa funziona perché il passaggio da 76 è meno usato; in altri casi il compromesso può cambiare completamente la scelta. Per questo la prova migliore mette in evidenza almeno il percorso principale e quello che rischi di peggiorare."
+      },
+      {
+        "type": "paragraph",
+        "text": "I centimetri dell’esempio non sono soglie consigliate da BeMade e non dimostrano che un arredo sia adatto a una stanza reale. A casa puoi ripetere l’idea con le tue misure, includendo la credenza con le maniglie effettive e una sedia in posizione. Se lo spazio utile cambia di poco, una linea sul pavimento può essere fin troppo ottimista. Metti una scatola dove starebbe la punta del modulo per percepirne la presenza, senza usarla come seduta o come prova della stabilità dei mobili."
+      },
+      {
+        "type": "heading",
+        "text": "Fisso, reversibile o pouf: tre modi diversi di ottenere lo stesso posto"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un terminale fisso è sensato quando conosci bene la stanza e vuoi un appoggio ampio sempre nello stesso punto. Prima di ordinarlo, verifica se l’elemento longitudinalmente più lungo ha un bracciolo, un lato a vista rifinito e vincoli di montaggio per il verso scelto. Chiedere se «è componibile» non basta: può voler dire che il configuratore consente più ordini, non che chi lo compra può ricomporlo specularmente a casa con gli stessi pezzi. Sono due impegni diversi; fatti spiegare quale vale per la versione che stai guardando."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una penisola dichiarata reversibile ha senso se prevedi di invertire il soggiorno, ma chiedi che cosa comporta il cambio sul modello preciso: stessi pezzi, intervento del produttore oppure finitura diversa sul lato prima nascosto. Verifica anche se la posizione del bracciolo e dello schienale rimane quella che desideri. Un disegno della seconda configurazione è più utile di un «in teoria si sposta», specialmente se stai scegliendo un tessuto o un bracciolo che può limitare la composizione."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se il lato migliore cambia a seconda di quante persone ci sono, confronta anche un lineare con pouf. Il vantaggio è che puoi spostare l’appoggio quando riapri il percorso; lo svantaggio è che serve un posto dove riporlo e non sempre restituisce la stessa superficie continua per distenderti. Provalo allineato al divano, controlla il dislivello e verifica che non ti obblighi a spostare anche il tavolino. Una soluzione mobile aiuta solo se è realistico riportarla nella posizione libera quando serve."
+      },
+      {
+        "type": "heading",
+        "text": "Che cosa portare e che cosa farti restituire in showroom"
+      },
+      {
+        "type": "paragraph",
+        "text": "Porta una foto dal punto da cui guardi il divano, una pianta con ingresso e portafinestra, le due sagome e le misure nei punti più stretti. Fai vedere anche la sedia quando è in uso: chi ti aiuta a configurare il divano potrà confrontare un percorso reale anziché un locale vuoto. Se hai considerato un bracciolo più largo o un terminale diverso, annotalo separatamente dalle quote. Non dare per scontato che in esposizione ci sia il modello o la combinazione esatta: puoi chiedere prima che cosa è possibile provare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dopo il confronto in uno degli showroom BeMade di Meda o Arcore, fatti restituire una pianta dall’alto con il lato del balcone segnato, le quote esterne nei due punti di profondità e i codici dei moduli del preventivo. Metti a confronto le quote con il nastro che hai già tracciato. Se il divano occupa un po’ più del previsto, aggiorna prima la sagoma e ripeti il passaggio con porta e sedia aperte. È più semplice correggere un disegno prima dell’ordine che cambiare la posizione del resto del soggiorno per fare spazio."
+      },
+      {
+        "type": "paragraph",
+        "text": "La regola da portare alla visita è concreta: scegli il lato dal percorso, non dal nome. Ripeti la prova dopo l’eventuale cambio di modulo e conserva il disegno della configurazione confermata. Poi verifica separatamente il trasporto fino al soggiorno e concediti il tempo per provare le sedute. Sono tre verifiche diverse. Quando tutte tornano, puoi decidere il rivestimento e lo stile sapendo già da dove passerai quando la stanza sarà in uso."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Showroom BeMade di Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade di Arcore",
+            "href": "/showroom-arcore"
+          },
+          {
+            "label": "Come misurare il passaggio per la consegna",
+            "href": "/blog/misurare-passaggio-divano-consegna"
+          },
+          {
+            "label": "Come provare la profondità di seduta",
+            "href": "/blog/profondita-seduta-divano-prova-showroom"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "profondita-seduta-divano-prova-showroom",
     "title": "Profondità della seduta del divano: come misurarla e provarla in showroom",
     "excerpt": "Misura la profondità utile della seduta separandola dall’ingombro. Confronta cuscini, schienale e configurazione negli showroom di Meda e Arcore.",
