@@ -39,6 +39,176 @@ export const CATEGORIES = [
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "rifoderare-divano-o-comprare-nuovo",
+    "title": "Rifoderare il divano o comprarlo nuovo? Come confrontare due preventivi",
+    "excerpt": "Quando vale la pena rifoderare il divano? Confronta tessuto, cuscini, trasporto e ritiro con un esempio di preventivo e una scheda da portare in showroom.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/rifoderare-divano-o-comprare-nuovo.webp",
+    "imageAlt": "Bordo di un cuscino con cucitura aperta e due campioni di tessuto, uno chiaro e uno verde.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-12-19",
+    "readTime": 9,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Rifoderare il divano ha senso quando ti piace ancora come ci stai seduto, l’ingombro è giusto e vuoi cambiare soprattutto il tessuto. Se invece cerchi una seduta meno profonda, più posti o un divano che entri in una stanza diversa, vale la pena provare anche il nuovo. Per capire quale opzione costa meno, confronta due importi scritti con lo stesso grado di dettaglio: rivestimento, eventuali cuscini, trasporto, consegna e ritiro. Una voce non indicata non vale zero."
+      },
+      {
+        "type": "heading",
+        "text": "Prima del prezzo: cosa vuoi cambiare davvero?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Osserva il divano che hai quando lo usi normalmente, non soltanto guardandolo da lontano. Ti dà fastidio il tessuto che si è scolorito vicino alla finestra, oppure dopo venti minuti cerchi un cuscino dietro la schiena? Quando ti alzi dal posto che usi di più, la seduta torna come le altre oppure resta molto più bassa? Sono domande utili da portare a chi deve valutare l’intervento. Non bastano per stabilire che cosa c’è da riparare, ma aiutano a non chiedere soltanto una sostituzione del tessuto quando il fastidio nasce altrove."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tieni una breve nota con una cosa che vuoi conservare e una da correggere. «Voglio mantenere i due posti compatti, ma questa parte del bracciolo è molto consumata» è una richiesta diversa da «Voglio che mia madre riesca a sedersi senza sprofondare». Nel primo caso chiedi se il lavoro interessa il solo bracciolo o un insieme più ampio di parti visibili. Nel secondo chiedi a chi valuta il vecchio divano se il comfort può cambiare e che cosa comporta. Provando il nuovo, verifica la stessa azione, sederti e alzarti, non soltanto la gradevolezza del tessuto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una seduta che usi ogni giorno può aver preso la tua forma senza essere diventata inutilizzabile. All’opposto puoi voler conservare un mobile per come si inserisce tra una finestra e un termosifone, anche se rifarlo non è l’opzione più economica. Quel valore fa parte della decisione e non si ricava dal preventivo. Il confronto serve proprio a separare ciò che paghi da ciò che vuoi tenere. Non dare per scontato che acquistare un divano nuovo risolva qualcosa che non hai mai chiesto al venditore di verificare."
+      },
+      {
+        "type": "heading",
+        "text": "Fodera nuova, tappezzeria e imbottitura non sono la stessa voce"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se il divano è sfoderabile e puoi identificare il modello e la configurazione, cerca prima se esiste una fodera compatibile. Per esempio, la scheda IKEA della fodera EKTORP a tre posti riguarda un articolo venduto separatamente dal divano. È un esempio di ricambio specifico, non una conferma che la fodera vada bene su altri modelli o su ogni versione della stessa famiglia. Prima di acquistare un ricambio, confronta modello, versione e pezzi inclusi con quello che hai a casa."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Scheda IKEA della fodera EKTORP a tre posti",
+            "href": "https://www.ikea.com/it/it/p/ektorp-fodera-per-divano-a-3-posti-hakebo-grigio-scuro-20565205/"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Con un nuovo rivestimento realizzato per il tuo divano, chiedi invece quali superfici copre il preventivo. C’è tutto lo schienale, anche se oggi è contro il muro? Sono compresi i cuscini decorativi, i braccioli o il rivestimento della penisola? Se pensi di spostare il divano al centro del soggiorno, il retro è un dato utile, non una finitura nascosta. Conserva il riferimento del tessuto e di eventuali parti con colore differente: se cambi il campione dopo il primo preventivo, chiedi un totale aggiornato per quell’abbinamento preciso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Non usare «cuscini inclusi» come sinonimo di «rifatta l’imbottitura». Potrebbe indicare che si ricuciono le fodere dei cuscini lasciando com’è ciò che sta dentro. Per confrontare le opzioni, chiedi una riga per rivestimento, una per ciò che è previsto all’interno della seduta e una per l’eventuale intervento sulla struttura. Se alcune condizioni si vedranno solo con una valutazione più approfondita, distingui il totale confermato dall’importo che dipende dall’esito. È più utile una voce condizionata scritta chiaramente di una cifra unica che sembri definitiva."
+      },
+      {
+        "type": "paragraph",
+        "text": "C’è un altro confronto facile da fare prima di scegliere: appoggia i campioni nello stesso punto della stanza, senza tenerli tutti in mano sotto la luce del negozio. Vedi una trama più scura di lato? Il pelo del campione cambia tono quando lo giri? Una pezza piccola non fa vedere una cucitura lunga tra bracciolo e seduta. Se ti interessa mantenere a vista il profilo che hai ora, chiedi che venga descritto insieme al tessuto. Rifare un bordo pronunciato e fare una finitura liscia non sono lo stesso lavoro, e non danno lo stesso risultato anche scegliendo un campione simile."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando non ti è chiaro se l’usura sia superficiale, indica il punto preciso e il momento in cui compare il fastidio. «Il tessuto è lucido sul bordo» e «la seduta cede solo quando mi sposto verso il bracciolo» sono informazioni più utili di «è vecchio». Prima di confermare una cifra, chiedi chi farà la verifica, cosa può stabilire prima del ritiro e come ti verrà sottoposta una variazione. Così un eventuale controllo successivo diventa una decisione nuova, non una spesa già data per scontata."
+      },
+      {
+        "type": "heading",
+        "text": "Metti trasporto, consegna e ritiro nella colonna giusta"
+      },
+      {
+        "type": "paragraph",
+        "text": "Per l’intervento sul vecchio divano, stabilisci se deve uscire di casa o se una parte del lavoro può essere valutata senza spostarlo. Se esce, chiedi che il preventivo distingua andata e ritorno, e spieghi che cosa succede se serve movimentare elementi separati. La differenza fra un salotto al piano terra e un pianerottolo stretto al terzo piano non va risolta con una stima letta online: segnala le condizioni di accesso e fai scrivere quale servizio vale per quell’indirizzo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per il nuovo divano, «consegna compresa» può essere una riga chiara oppure lasciare aperto un punto: dove sarà depositato, se è previsto il posizionamento e che cosa accade al divano da sostituire. La pagina BeMade per Milano indica che il ritiro del vecchio si concorda con l’ordine. Non contarlo quindi automaticamente come incluso o gratuito. Se invece hai già deciso dove spostare il vecchio divano e non chiederai il ritiro, scrivi «non richiesto» nella tua scheda: è un motivo concreto per separare quella voce, non un’ipotesi sul prezzo del servizio."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Pagina BeMade per Milano",
+            "href": "/divani-su-misura/milano"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Misura il percorso una sola volta e usa gli stessi dati con entrambi gli interlocutori. Porta la larghezza utile della porta con il battente aperto, la misura dell’accesso all’ascensore e una foto di eventuali svolte strette. Non sono un’autorizzazione alla consegna: permettono di dire cosa è già noto e cosa va ancora verificato. La guida alle misure per la consegna spiega come raccogliere i dati da comunicare prima di ordinare o programmare il ritiro."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Guida alle misure per la consegna",
+            "href": "/blog/misurare-passaggio-divano-consegna"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Esempio: quando una voce da chiarire cambia la scelta"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prendiamo due preventivi inventati, senza prezzi reali né indicazioni di listino. L’offerta A prevede 850 euro per rifoderare e 120 euro per il trasporto di andata e ritorno: 970 euro di voci confermate, con i cuscini ancora da chiarire. L’offerta B è di 1.160 euro per un divano nuovo consegnato, con il ritiro del vecchio ancora da definire. Entrambe indicano l’IVA compresa. Sulla carta c’è uno scarto di 190 euro, ma è la differenza tra le sole voci confermate: non è ancora il risparmio che porterai a casa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se entrambe le alternative rispondono alla tua esigenza e la questione del ritiro è risolta a costo zero, il conto si può chiudere. In questo scenario ipotetico, con un intervento sui cuscini confermato a 150 euro, A arriva a 1.120 euro e resta sotto B di 40 euro. Se quell’intervento costa invece 220 euro, A arriva a 1.190 euro, quindi 30 euro in più di B. Il margine di 190 euro coincide con la soglia per i cuscini solo a queste condizioni. Se anche il ritiro del vecchio aggiunge un costo a B, quel margine va calcolato di nuovo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Questi numeri non dicono che cosa sia più comodo. Se il nuovo che hai provato ti costringe a stare con i piedi sospesi oppure il vecchio tiene esattamente il punto del soggiorno che vuoi lasciare libero, è ragionevole non decidere per uno scarto di qualche decina di euro. Se invece il comfort del vecchio non si può correggere con il lavoro proposto, il confronto corretto non è «tessuto nuovo contro divano nuovo»: è scegliere se il lavoro A risolve il motivo per cui stai spendendo."
+      },
+      {
+        "type": "heading",
+        "text": "Se provi il nuovo, cerca una differenza che riesci a descrivere"
+      },
+      {
+        "type": "paragraph",
+        "text": "In showroom non serve provare dieci modelli in fretta. Prova prima una seduta vicina alla tua, poi una che cambi il punto che non funziona: profondità, altezza da terra o sostegno quando ti metti di lato. Rimani seduto come fai a casa, verifica dove appoggiano le ginocchia e prova ad alzarti. Una schiena che resta appoggiata senza un cuscino aggiunto è un dettaglio concreto da segnare. La guida alla profondità della seduta contiene una prova semplice da ripetere su due modelli diversi."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Guida alla profondità della seduta",
+            "href": "/blog/profondita-seduta-divano-prova-showroom"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Confronta anche i tempi dall’inizio alla fine, non soltanto i giorni di lavorazione. Per il vecchio chiedi quando può essere ritirato e quando presumibilmente torna utilizzabile. Per il nuovo chiedi quale informazione manca per darti una data e come concordare consegna e ritiro, se necessari. Il tempo passato senza divano è diverso dal tempo prima dell’arrivo di un nuovo modello, se puoi continuare a usare il vecchio nel frattempo. Scrivi la prima data stimata e da che cosa dipende, senza trasformarla in un impegno se non è stata confermata."
+      },
+      {
+        "type": "heading",
+        "text": "Porta il preventivo che hai già"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cosa cambia? Cerchia tessuto, seduta, imbottiture e telaio. Chiedi che ogni voce dica se resta com’è, viene valutata o è inclusa nel lavoro. Aggiungi una foto del punto consumato e una di tutto il divano: la prima spiega il difetto, la seconda aiuta a capire la composizione."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quanto paghi in tutto? Controlla se l’IVA è esplicitata e quali voci di trasporto, consegna, montaggio e ritiro servono nel tuo caso. Segna «da chiarire» dove non hai una risposta. Se una voce non ti serve, scrivilo: domani potrai ricostruire il confronto senza chiederti perché avevi scritto zero."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando lo usi di nuovo? Annota cosa deve essere confermato prima di fissare la data. Se per te c’è un giorno importante, dillo prima del preventivo definitivo. Non ordinare solo per fare prima: verifica il passaggio che potrebbe allungare i tempi, come una scelta di rivestimento non ancora confermata o una consegna da coordinare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se vuoi mettere a confronto una seduta nuova con quella di casa, puoi portare misure, una foto e il preventivo che hai già allo showroom BeMade di Meda, in Via Marco Polo 37, oppure allo showroom BeMade di Arcore, in Via Felice Matteucci 50. Non serve avere già deciso: l’obiettivo della prova è uscire sapendo quale differenza hai sentito e quali voci mancano, così puoi confrontare le due scelte senza guardare solo il prezzo."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Showroom BeMade di Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade di Arcore",
+            "href": "/showroom-arcore"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "penisola-divano-destra-sinistra-passaggio",
     "title": "Penisola del divano a destra o a sinistra? Prima misura il passaggio",
     "excerpt": "Confronta le due configurazioni della chaise longue, misura il passaggio con porte e sedie in uso e porta la pianta negli showroom BeMade di Meda o Arcore.",
