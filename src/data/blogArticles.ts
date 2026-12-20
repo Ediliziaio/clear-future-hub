@@ -39,6 +39,178 @@ export const CATEGORIES = [
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "divano-sotto-finestra-anta-tenda-termosifone",
+    "title": "Divano sotto la finestra: come misurare anta, tenda e termosifone",
+    "excerpt": "Prima di scegliere un divano sotto una finestra, prova apertura e accesso alla maniglia. Misure, esempio e foto da portare negli showroom BeMade di Meda e Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/divano-sotto-finestra-anta-tenda-termosifone.webp",
+    "imageAlt": "Angolo di una finestra socchiusa sopra uno schienale in tessuto, con tenda raccolta di lato.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-12-20",
+    "readTime": 9,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Puoi mettere il divano sotto una finestra se riesci ad aprire l’anta come ti serve, a raggiungere la maniglia e a usare tende e riscaldamento senza spostare il divano ogni volta. Non basta leggere l’altezza del davanzale. Misura il punto più basso dell’anta quando si muove, l’altezza massima del divano con i suoi cuscini e lo spazio che occuperà da quella parete. Una differenza di pochi centimetri sulla carta non è una conferma: dipende anche da dove passa l’anta e da quanto puoi arretrare il mobile."
+      },
+      {
+        "type": "heading",
+        "text": "Prima di misurare, decidi come userai la finestra"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una finestra che apri completamente tutte le mattine va trattata diversamente da quella che usi spesso a ribalta e spalanchi solo per pulire. Se è una portafinestra, chiediti invece chi la attraversa e che cosa porta in mano. Spalancarla una volta in una stanza vuota non dimostra che passerai comodo quando ci saranno un divano, la tenda montata e qualcuno seduto dal lato più vicino."
+      },
+      {
+        "type": "paragraph",
+        "text": "Apri la finestra con il soggiorno nella sua disposizione abituale, per quanto possibile. Guarda dove appoggiano i piedi mentre prendi la maniglia e in quale punto l’anta si avvicina al futuro schienale. Poi osserva il gesto con la tenda sia aperta sia chiusa. Il conflitto può non essere l’urto del serramento: capita che l’anta passi, ma per raggiungere la maniglia si debba ogni volta piegarsi sopra il divano. È una differenza che un disegno in pianta da solo non fa vedere."
+      },
+      {
+        "type": "paragraph",
+        "text": "Controlla quale parte si muove davvero. Una finestra a battente che apre all’interno descrive un percorso nel soggiorno; uno scorrevole cambia la posizione dell’anta lungo il telaio e ha bisogno di accesso per comandarlo e per entrare, se è una portafinestra. Anche la posizione del comando dipende dal modello. Alcune finestre da tetto, per esempio, hanno un comando superiore proprio per l’uso in presenza di mobili sottostanti: non è una regola trasferibile alla tua finestra. Per acquistare il divano conta la prova sul serramento che hai, non la scelta di un nome per il tipo di apertura."
+      },
+      {
+        "type": "heading",
+        "text": "Le misure si prendono rispetto alla stessa parete"
+      },
+      {
+        "type": "paragraph",
+        "text": "Comincia dal pavimento finito e misura l’altezza della parte di anta che potrebbe incontrare il divano, non solo il bordo della mensola sotto il vetro. Segna il punto in una fotografia laterale tenendo la finestra nella posizione che usi. Se un elemento sporge più degli altri, misura anche la sua posizione rispetto al muro. Bastano due viste: una frontale per capire a quale lato appartiene l’anta e una laterale per leggere dove si sviluppa il movimento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Poi fissa la posizione reale del retro del divano. Il battiscopa, la piega di una tenda e la sporgenza di un radiatore possono impedirti di accostarlo come nello schizzo iniziale. Per la pianta, annota dal muro sia la linea del retro sia quella del fronte: la distanza tra le due è la profondità complessiva, non la profondità della seduta. Se il divano arretra o avanza di dieci centimetri, si spostano entrambe le linee. Recuperare un’apertura può quindi voler dire perdere spazio proprio dalla parte del tavolino o del passaggio."
+      },
+      {
+        "type": "paragraph",
+        "text": "In negozio fai mettere per iscritto l’altezza massima della configurazione che hai provato. Un cuscino mobile sopra lo schienale, oppure un poggiatesta quando è alzato, cambiano il risultato rispetto alla sola struttura. Non escluderli perché sono accessori: se pensi di tenerli durante l’uso normale, vanno misurati nella posizione normale. Per distinguere l’ingombro esterno dalla sensazione quando ti siedi, puoi usare anche la guida BeMade sulla profondità della seduta indicata in fondo."
+      },
+      {
+        "type": "heading",
+        "text": "Due divani simili, una finestra che funziona in un solo caso"
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina un soggiorno in cui il punto basso dell’anta in movimento è a 92 cm dal pavimento, nella zona che coincide con lo schienale. Il primo divano arriva a 87 cm anche con i cuscini d’uso disposti normalmente: in quella posizione rimangono 5 cm nominali. Il secondo misura 88 cm con la struttura, ma 96 con il cuscino alto. Se occupa la stessa zona, arriva 4 cm sopra il bordo dell’anta. Nell’esempio il primo merita una prova, il secondo è da ripensare: il dato delle sole strutture li faceva sembrare quasi equivalenti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ora immagina di far avanzare entrambi per tenere libera la zona dell’anta. Il fronte del divano si avvicina di altrettanto al resto della stanza. Nel caso ipotetico in cui prima rimanessero 74 cm tra divano e bordo del tavolino, avanzare di 12 cm ne lascerebbe 62. Non sono misure consigliate né minimi universali: sono un modo per vedere il prezzo spaziale di una scelta e provarlo con il percorso che usi davvero. Prova a passare lì come fai a casa, non soltanto guardando il numero."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se l’anta non passa affatto sopra il volume del divano, confrontare quelle due altezze potrebbe non servire. Il rilievo va letto tutto insieme. Uno schienale più basso non risolve nemmeno una tenda che deve scorrere in una zona ormai occupata, o una maniglia che puoi raggiungere solo dal lato dove vorresti mettere la penisola. Separare i problemi ti evita di rinunciare al comfort per risolvere un ostacolo che si trova in un altro punto."
+      },
+      {
+        "type": "heading",
+        "text": "Tenda, termosifone e manutenzione: tre prove prima della scelta"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tira tutta la tenda verso il lato in cui resta raccolta. Una tenda aperta non scompare: il tessuto occupa spazio, soprattutto se è lungo o foderato. Poi richiudila e guarda se può restare distesa senza impigliarsi dietro bracciolo o cuscino. Se sopra il termosifone hai una tenda corta, misurala comunque nella posizione che raggiunge a finestra aperta. Evita di contare sul fatto che ogni volta potrai infilarla dietro il divano: se la soluzione richiede quel gesto quotidianamente, il tessuto non è realmente libero."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se sotto la finestra c’è un radiatore, non trasformare la distanza dall’anta nella distanza consigliata dall’impianto. ENEA invita a evitare mobili e tendaggi che ostacolano la diffusione del calore davanti ai radiatori. Per un apparecchio specifico valgono le indicazioni del produttore e, in caso di dubbio, il parere dell’installatore: non c’è qui un numero uguale per tutti. Verifica inoltre che la manopola o il comando restino raggiungibili. Se non riesci a tenere libero il radiatore nella posizione progettata, valuta un’altra parete o un diverso orientamento del divano prima di ordinare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Infine pensa alla pulizia. Riesci a lavare il vetro come lo fai adesso? Puoi accedere al davanzale senza salire sull’imbottito? Se l’unica difficoltà emerge quando togli la tenda per lavarla, puoi giudicare quel gesto con calma. Se invece apri ogni mattina e già nella prova devi allungarti in una posizione scomoda, il compromesso riguarda ogni giorno di utilizzo. Due fotografie fatte nella normale posizione di apertura aiutano più di una foto ravvicinata della sola maniglia."
+      },
+      {
+        "type": "heading",
+        "text": "Quando vicino alla finestra c’è anche l’uscita sul balcone"
+      },
+      {
+        "type": "paragraph",
+        "text": "Traccia il percorso tra il lato da cui arrivi e la portafinestra. Un divano angolare può lasciare parecchio vuoto di fronte all’anta ma mettere il bracciolo proprio nel punto da cui ci si avvicina. Se dall’uscita porti un vassoio o sposti una sedia da esterno, simula il giro con l’anta nella posizione d’uso e con la tenda raccolta. Lascia libero il passaggio effettivo: non serve disegnare una linea ideale che attraversa la zona dei cuscini."
+      },
+      {
+        "type": "paragraph",
+        "text": "Con due configurazioni quasi uguali, verifica quale lato lascia libero il comando e permette di avvicinarsi alla porta. Non chiedere soltanto «destra o sinistra» senza specificare da dove guardi il divano. Fotografa una freccia sullo schizzo o segnala «lato portafinestra». La guida al lato della penisola aiuta a confrontare lo sviluppo in pianta, mentre qui l’ostacolo da verificare è il gesto di raggiungere, aprire e attraversare il serramento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Non assumere che la stessa prova valga per ogni anta di un serramento a più parti. Quella che apri per arieggiare può essere diversa da quella che serve per il passaggio normale. Se il radiatore, la tenda o un nuovo serramento verranno montati dopo, chiedi il disegno con le quote finite e annota sul foglio ciò che è ancora provvisorio. Trattare una misura prevista come già verificata è più rischioso che lasciare chiaramente una domanda aperta."
+      },
+      {
+        "type": "heading",
+        "text": "Un sopralluogo domestico in due altezze"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se stai ancora scegliendo il divano, ripeti la prova con due sagome leggere anziché una sola. Per ciascuna, segna l’altezza in posizione normale e poi l’ingombro più alto che vuoi poter usare. La seconda misura serve solo se quell’opzione ti interessa davvero. Non farti guidare da una regola astratta su quale schienale sia migliore: il confronto è fra due configurazioni misurate nello stesso soggiorno. Se la prima lascia libero il battente ma la seconda rende più comoda la seduta, verifica se puoi spostare soltanto la parte alta dalla zona dell’anta anziché abbassare tutto il divano."
+      },
+      {
+        "type": "paragraph",
+        "text": "Accanto al disegno scrivi l’esito di ciascuna prova: «apre e raggiungo la maniglia», «apre ma non arrivo alla maniglia» oppure «l’anta incontra la sagoma». Sono tre risultati diversi. Per il secondo può servire un accesso laterale; per il terzo serve cambiare posizione, altezza o configurazione e verificare di nuovo. Se il rilievo è incerto, non scegliere con il valore più favorevole: porta il dubbio insieme alle foto, così la configurazione vista in negozio si può verificare con lo stesso riferimento."
+      },
+      {
+        "type": "heading",
+        "text": "Cosa portare negli showroom di Meda e Arcore"
+      },
+      {
+        "type": "paragraph",
+        "text": "Porta tre foto: finestra chiusa dal centro della stanza, anta aperta vista di lato, angolo della tenda o del radiatore se è rilevante. Aggiungi un foglio con l’altezza utile nella vera zona di incrocio, la linea del retro, quella del fronte e il punto più stretto del percorso. Segna se l’anta che hai provato serve a ventilare o a passare. Nelle immagini evita dettagli personali e, se possibile, indica il verso di apertura senza bisogno di mostrare l’esterno di casa."
+      },
+      {
+        "type": "paragraph",
+        "text": "In uno showroom BeMade a Meda o Arcore, in Brianza, parti dal problema anziché dalla larghezza totale del modello. Una domanda spendibile è: «Quanto misura qui, con questi cuscini e con il poggiatesta alzato, e quale parte resta più sporgente?». Se stai confrontando due composizioni, usa le stesse condizioni di misura per entrambe. Chiedi di poter fare anche la prova di seduta: abbassare lo schienale solo per far passare l’anta non è una buona scelta se poi non ti sostiene come desideri."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se una misura è al limite, riportala a casa prima di chiudere l’ordine. Delimita il fronte sul pavimento con nastro rimovibile dove è adatto alla finitura e usa un oggetto leggero e stabile per rappresentare l’altezza; non forzare l’anta contro un ostacolo e non spostare apparecchi per fare la prova. La scelta è pronta quando puoi spiegare con un gesto semplice come aprirai la finestra e da quale lato passerai, non solo quando la larghezza scritta sul preventivo è inferiore a quella della parete."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Showroom BeMade a Meda: indirizzo e prenotazione",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade ad Arcore: indirizzo e prenotazione",
+            "href": "/showroom-arcore"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Altre verifiche per il soggiorno"
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Come provare la profondità della seduta",
+            "href": "/blog/profondita-seduta-divano-prova-showroom"
+          },
+          {
+            "label": "Come scegliere il lato della penisola",
+            "href": "/blog/penisola-divano-destra-sinistra-passaggio"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Fonti per le verifiche di finestra e riscaldamento"
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "ENEA: indicazioni su arredi e tende davanti ai radiatori, punto 6",
+            "href": "https://www.media.enea.it/comunicati-e-news/archivio-anni/anno-2021/energia-riscaldamenti-10-consigli-per-risparmiare-e-tutelare-l-ambiente.html"
+          },
+          {
+            "label": "VELUX: esempio di apertura a bilico con comando superiore",
+            "href": "https://www.velux.it/prodotti/finestre-per-tetti-falda/finestra-per-tetti-singola/finestra-per-tetti-standard"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "rifoderare-divano-o-comprare-nuovo",
     "title": "Rifoderare il divano o comprarlo nuovo? Come confrontare due preventivi",
     "excerpt": "Quando vale la pena rifoderare il divano? Confronta tessuto, cuscini, trasporto e ritiro con un esempio di preventivo e una scheda da portare in showroom.",
