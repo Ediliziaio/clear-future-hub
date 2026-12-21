@@ -39,6 +39,152 @@ export const CATEGORIES = [
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "distanza-divano-tavolo-pranzo-passaggio-sedie",
+    "title": "Divano dietro al tavolo da pranzo: come misurare il passaggio con le sedie in uso",
+    "excerpt": "Quanta distanza lasciare tra il divano e il tavolo? Prova la sedia accostata, occupata ed estratta, poi porta misure e foto a BeMade Meda o Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/distanza-divano-tavolo-pranzo-passaggio-sedie.webp",
+    "imageAlt": "Una sedia in legno tirata indietro da un tavolo da pranzo, di fronte al retro di un divano chiaro.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-12-21",
+    "readTime": 10,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Misura lo spazio tra il bordo del tavolo e il retro del divano con le sedie in uso, non soltanto quando sono tutte accostate. Nello stesso punto, prova la sedia accostata, con una persona seduta e tirata indietro per alzarsi. Verifica poi se l’altra persona riesce a fare il giro che compie davvero, con un piatto in mano o portando qualcosa dalla cucina. È quella prova che ti dice se tenere la disposizione, scegliere un divano meno profondo o spostare il tavolo."
+      },
+      {
+        "type": "paragraph",
+        "text": "La domanda riguarda due mobili che spesso vengono scelti separatamente. Il divano si valuta da davanti, per come ci si siede e per la distanza dal televisore. Il tavolo si guarda con le sedie ordinate, magari fotografato senza nessuno intorno. Quando li metti schiena contro schiena nel soggiorno, invece, il retro del divano diventa il limite del posto a tavola. Una pianta senza persone ti dice se i mobili entrano, non se puoi usarli insieme senza chiedere a qualcuno di spostarsi ogni volta."
+      },
+      {
+        "type": "heading",
+        "text": "Prima scegli il percorso che deve restare aperto"
+      },
+      {
+        "type": "paragraph",
+        "text": "Individua da dove arriva chi apparecchia e quali posti deve raggiungere. Se dal piano cucina si passa sempre dietro le sedie, quella striscia di pavimento fa parte del percorso quotidiano. Se il tavolo si serve comodamente dal lato opposto e dietro il divano si va solo ad aprire una credenza, la stessa strettoia pesa meno. Non cercare di rendere ogni lato uguale per forza: metti spazio dove si ripete il gesto che vuoi rendere comodo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fai anche la prova partendo dalla posizione da cui si gira davvero. A volte due persone riescono a stare una dietro l’altra lungo il tavolo, ma chi porta il piatto non ha spazio per voltarsi all’altezza dell’angolo del divano. Guarda dove cambia direzione il corpo, non solo il segmento tra bordo e schienale. In una stanza irregolare misura più di una sezione, per esempio davanti al centro del tavolo e vicino al suo spigolo. Conserva quella più sfavorevole lungo il tragitto normale, senza fare la media delle due."
+      },
+      {
+        "type": "heading",
+        "text": "Segna l’ingombro del divano vero, non quello della seduta"
+      },
+      {
+        "type": "paragraph",
+        "text": "Usa il metro sul pavimento per riportare sullo schizzo la distanza tra tavolo e parete opposta, dove andrebbe il divano. Poi segna con il nastro la linea che rappresenta la parte più sporgente del divano verso il tavolo. Non basta la larghezza lungo la parete. Usa la profondità complessiva della configurazione che stai guardando e tieni conto di eventuali elementi che impediscono al mobile di stare nella posizione immaginata. Anche pochi centimetri di distacco, se effettivamente necessari, vanno sottratti allo spazio condiviso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando il tavolo si trova dietro lo schienale e il divano non è contro una parete, misurare da una parete vicina può essere fuorviante. In quel caso riporta entrambe le sagome sul pavimento e misura direttamente tra bordo e schienale. Se il divano ha una forma curva, traccia il punto più avanzato verso il passaggio, non la linea ideale tra i suoi due estremi. Per rendere utile la prova visiva, puoi mettere una scatola dove il volume dello schienale si avvicinerebbe alla sedia: una linea piatta non fa percepire quanto ci si debba girare o sporgere con le braccia."
+      },
+      {
+        "type": "heading",
+        "text": "Prova la stessa sedia in tre posizioni"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prendi la sedia che usi, non un modello più sottile scelto per far tornare il disegno. Misura quanto supera il bordo del tavolo lungo il percorso quando è accostata. Poi fai sedere una persona normalmente e ripeti la misura senza chiederle di tenersi più vicina al piano. Infine misura quanto sporge la sedia nel momento in cui chi la usa si prepara ad alzarsi o a sedersi. Se le gambe o i braccioli del tavolo non le permettono di rientrare completamente, il dato della prima prova lo farà già vedere."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se in quel passaggio si alternano una sedia semplice, una con braccioli e un seggiolone, ripeti la prova con ciascuno di quelli che usi davvero. Non serve simulare situazioni che non si presentano mai; serve sapere se il progetto funziona anche quando in casa si cena, si fanno i compiti o si apparecchia in fretta. Usa un oggetto leggero e non fragile come prova, per esempio un vassoio vuoto. Se per passare devi chiedere a chi è seduto di spostarsi, annota in quale posizione della sedia succede e con che frequenza ti aspetti che succeda."
+      },
+      {
+        "type": "heading",
+        "text": "Un esempio: dieci centimetri cambiano il risultato, non le abitudini"
+      },
+      {
+        "type": "paragraph",
+        "text": "Facciamo un esempio ipotetico. Dal bordo del tavolo alla linea massima che puoi occupare con il fronte del divano ci sono 203 cm utili. Hai tracciato quella linea per non invadere il passaggio dall’altro lato. Il primo divano è profondo 98 cm e il secondo 88 cm, senza distacchi aggiuntivi nel caso ipotizzato. Tra tavolo e schienale restano quindi 105 cm con il primo, 115 cm con il secondo. Fin qui entrambi sembrano possibili, ma hai misurato la stanza prima che qualcuno si sieda."
+      },
+      {
+        "type": "paragraph",
+        "text": "La sedia scelta sporge 28 cm quando è accostata, 53 cm con una persona seduta e 70 cm quando viene tirata indietro. Con il primo divano rimangono rispettivamente 77, 52 e 35 cm. Con il secondo rimangono 87, 62 e 45 cm. I numeri non sono distanze consigliate: sono il risultato di misure inventate a scopo illustrativo. La scelta dipende dal fatto che il percorso debba funzionare anche mentre ci si alza, o solamente quando le persone sono sedute e il tavolo è già apparecchiato."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nell’esempio potresti guadagnare altri 20 cm avvicinando il tavolo al lato opposto, ma li toglieresti proprio da quel lato. Prima di considerare risolto il passaggio, verifica che non si sia spostato il problema davanti a una madia, dietro le sedie opposte o verso il punto da cui arrivano i piatti. Se il tavolo è allungabile, ripeti tutto con la prolunga aperta. Non è detto che sporga verso il divano: anche se si allunga di lato, può spostare lo spigolo nel punto in cui gira chi attraversa la stanza."
+      },
+      {
+        "type": "heading",
+        "text": "Quando ha senso tenere il divano e cambiare disposizione"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se il posto a tavola sul lato del passaggio è occupato raramente, prova a spostarlo su un’altra estremità prima di cambiare divano. Controlla però che quella sedia abbia spazio per le gambe e che non finisca proprio dietro un’altra persona quando viene tirata indietro. Un posto che entra nel disegno ma non viene mai usato non risolve il problema. Se al contrario il tavolo si serve da entrambi i lati tutti i giorni, riservare più margine al percorso può valere più della simmetria nella stanza."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una seconda prova consiste nel girare il tavolo o farlo scorrere lungo la parete. Prendi una foto dalla porta della stanza prima e dopo, poi ripeti lo stesso giro. Può cambiare il punto in cui incontri il divano: non più lungo tutto lo schienale ma soltanto vicino all’angolo. Se l’alternativa è comprare un divano più compatto, confronta anche come ti siedi. La profondità della seduta e la profondità esterna sono misure diverse; scegliere una seduta che non ti piace per recuperare centimetri sul retro sarebbe un compromesso inutile se un altro schienale più sottile ottiene lo stesso risultato."
+      },
+      {
+        "type": "heading",
+        "text": "Tavolo rotondo, rettangolare o allungabile: cosa misurare diversamente"
+      },
+      {
+        "type": "paragraph",
+        "text": "Con un tavolo rettangolare è facile misurare la distanza a metà lato, ma controlla anche le testate. Una sedia messa di sbieco vicino allo spigolo può entrare nel percorso più di quanto mostri una misura perfettamente perpendicolare al tavolo. Con un tavolo rotondo, prendi la quota vicino alla sedia che finisce effettivamente sul tragitto. Non utilizzare il solo diametro come se descrivesse anche l’ingombro delle persone attorno al tavolo. Se cambi la posizione di un posto, verifica il percorso nella nuova direzione."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un tavolo allungabile va provato nelle due configurazioni che userai. In quella di tutti i giorni conta poter passare senza pensarci. In quella per gli ospiti puoi anche accettare un percorso diverso, ma decidi in anticipo quale sia e provalo prima che arrivino. La guida di pianificazione IKEA distingue, a sua volta, lo spazio per estrarre una sedia da quello per passare dietro le persone sedute. Il principio è utile; le misure di un esempio generale non sostituiscono le tue sedie, il tuo tavolo e il percorso effettivo."
+      },
+      {
+        "type": "heading",
+        "text": "Tre errori che falsano la prova"
+      },
+      {
+        "type": "paragraph",
+        "text": "Il primo è tenere fermo il tavolo ma cambiare la sedia a metà confronto. Registrare 28 cm con la sedia più piccola e 53 cm con quella più grande non racconta il movimento della stessa sedia. Se stai valutando anche di cambiare sedie, fai due colonne complete, una per modello. Così capisci se sono i braccioli a impedire l’accostamento o se il problema resta anche senza braccioli, quando una persona è già seduta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Il secondo è iniziare la misura dal piede del tavolo. Il corpo può incontrare prima il bordo del piano, mentre la sedia si ferma contro un traverso sotto il piano. Segna il bordo a terra con il metro tenuto verticale per riferire tutte le prove alla stessa linea. Poi fai una fotografia laterale: serve a spiegare una misura anomala, per esempio una sedia che a tavola resta più fuori perché i braccioli non passano sotto. Non cercare di farla rientrare forzandola solo per ottenere un numero migliore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Il terzo è fare la prova senza uno degli oggetti che vive abitualmente in quella zona. Un carrello, un cesto o una sedia alta possono lasciare libero il centro ma chiudere proprio la curva all’estremità. Prima di decidere, rifai il tragitto nella disposizione di un giorno normale. Se il passaggio funziona solo dopo aver spostato tre cose, il progetto non ha risolto il passaggio: ti ha lasciato una piccola operazione da fare ogni volta."
+      },
+      {
+        "type": "heading",
+        "text": "Cosa portare in showroom a Meda o Arcore"
+      },
+      {
+        "type": "paragraph",
+        "text": "Porta uno schizzo con l’orientamento della stanza, una foto laterale in cui si vedano tavolo e sedia, e i tre ingombri della sedia misurati dal bordo del piano. Aggiungi la distanza disponibile nel punto più stretto e, se il tavolo si allunga, segna dove arriva lo spigolo a prolunga aperta. Scrivi quale passaggio vuoi preservare: per esempio dalla cucina ai due posti lato finestra, non soltanto «lasciare spazio». Quattro quote e una fotografia leggibile sono più utili di una piantina non in scala piena di frecce."
+      },
+      {
+        "type": "paragraph",
+        "text": "Negli showroom BeMade di Meda e Arcore puoi usare quelle misure per confrontare due configurazioni, a partire dalla profondità complessiva e da dove finisce davvero lo schienale. Se una soluzione sulla carta lascia lo stesso margine dell’esempio che a casa ti costringeva a girarti di lato, non aspettarti che il risultato cambi solo perché il divano è nuovo. Se invece i percorsi funzionano con le sedie nella posizione abituale, puoi valutare tessuto e comfort senza affrontare di nuovo il problema alla consegna. L’obiettivo non è rispettare un numero astratto: è poter usare tavolo e divano nello stesso momento senza dover continuamente rimettere in ordine la stanza."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Showroom BeMade Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade Arcore",
+            "href": "/showroom-arcore"
+          },
+          {
+            "label": "Come provare la profondità della seduta",
+            "href": "/blog/profondita-seduta-divano-prova-showroom"
+          },
+          {
+            "label": "IKEA Italia: guida alla scelta del tavolo da pranzo",
+            "href": "https://www.ikea.com/it/it/rooms/dining/how-to/la-tua-guida-alla-scelta-del-tavolo-da-pranzo-perfetto-pxmuEeoQuGpjiwXh0U6yTPxN/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "divano-sotto-finestra-anta-tenda-termosifone",
     "title": "Divano sotto la finestra: come misurare anta, tenda e termosifone",
     "excerpt": "Prima di scegliere un divano sotto una finestra, prova apertura e accesso alla maniglia. Misure, esempio e foto da portare negli showroom BeMade di Meda e Arcore.",
