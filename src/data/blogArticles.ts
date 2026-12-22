@@ -39,6 +39,200 @@ export const CATEGORIES = [
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "divano-piedini-alti-robot-aspirapolvere",
+    "title": "Divano con piedini alti: quanto spazio serve per il robot aspirapolvere?",
+    "excerpt": "Verifica lo spazio libero sotto il divano, la larghezza fra i sostegni e le misure del robot. Confronta le configurazioni a Meda o Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/divano-piedini-alti-robot-aspirapolvere.webp",
+    "imageAlt": "Robot aspirapolvere circolare che si avvicina al vano sotto un divano in tessuto sollevato da terra.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-12-22",
+    "readTime": 10,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Se vuoi che il robot aspirapolvere pulisca anche sotto il nuovo divano, non chiedere soltanto quanto sono alti i piedini. Devi conoscere l’altezza libera effettiva nel punto più basso della struttura, la larghezza dell’ingresso tra i sostegni e la misura del robot quando lavora. Considera anche il pavimento sul quale entrerà: un tappeto può cambiare il risultato. Con queste informazioni puoi valutare un modello sollevato da terra senza accorgerti, soltanto dopo la consegna, che la macchina si ferma proprio davanti al divano."
+      },
+      {
+        "type": "paragraph",
+        "text": "Il vantaggio di lasciare una zona accessibile non è riservare qualche centimetro a un elettrodomestico. È scegliere come pulirai uno dei punti del soggiorno in cui si accumulano polvere e piccoli oggetti. Se invece preferisci un divano con base bassa, puoi comunque decidere in anticipo come raggiungere il pavimento. La scelta giusta dipende dalle tue abitudini, non da una misura identica per tutte le case."
+      },
+      {
+        "type": "heading",
+        "text": "Qual è la misura che devi chiedere al rivenditore?"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’altezza di un piedino può essere una caratteristica estetica della collezione, misurata sul singolo componente. L’altezza libera che interessa al tuo robot è invece lo spazio verticale fra la superficie sulla quale si muove la macchina e la parte più bassa che incontra sotto il divano. Un telaio, un rinforzo centrale, una traversa o una fascia di rivestimento potrebbero scendere più in basso del punto in cui sono montati i piedini. Due modelli con lo stesso sostegno possono quindi lasciare un vano differente."
+      },
+      {
+        "type": "paragraph",
+        "text": "Osserva il modello in showroom da davanti: riesci a vedere il pavimento sotto tutta la seduta oppure soltanto fra i piedini esterni? Se la composizione ha più moduli, guarda come si incontrano. Anche quando il fronte appare completamente libero, al centro potrebbe esserci un elemento di sostegno che divide l’area in due. Non trarre conclusioni dal solo profilo laterale o dalla foto. Chiedi una misura presa sulla versione che stai valutando, distinguendo gli elementi che saranno effettivamente presenti nel tuo ordine."
+      },
+      {
+        "type": "paragraph",
+        "text": "La presentazione di Dylan nella collezione BeMade indica piedini cromati da 15 centimetri. È un esempio di caratteristica che vale la pena approfondire nella prova: non equivale a una dichiarazione che qualunque robot passi sotto la composizione, né ad una misura garantita dello spazio libero. Se stai confrontando questo modello con uno più vicino a terra, chiedi di verificare la luce disponibile e la presenza di sostegni intermedi. È la differenza tra leggere una scheda e controllare ciò che serve a casa tua."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Collezione BeMade",
+            "href": "/#collezione"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Misura il tuo robot, anche se conosci già il modello"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cerca il nome esatto sulla confezione o nell’app dell’apparecchio. Una famiglia di prodotti può comprendere versioni con sensori diversi, e il nome abbreviato che usi in casa potrebbe non identificare quella che possiedi. Nella scheda tecnica cerca l’altezza complessiva del robot; se ci sono torrette o componenti mobili, verifica in quali condizioni la misura dichiarata si applica. Non confonderla con l’altezza della base di ricarica."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per esempio, iRobot indica per Roomba j7 dimensioni di 33,8 per 33,9 per 8,7 centimetri. Roborock presenta invece Saros 10 con un profilo di 7,98 centimetri nel contesto del sistema di navigazione con sensore retrattile. Sono due esempi pubblici di apparecchi diversi, non una raccomandazione di acquisto: una sola misura standard per tutti i robot non descriverebbe entrambe le situazioni. Per il tuo modello valgono le istruzioni specifiche e le condizioni previste dal produttore."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Dimensioni dichiarate del Roomba j7",
+            "href": "https://www.irobot.it/irobot_roomba/roomba_j7_ottime_condizioni_p_12761RA-814020/"
+          },
+          {
+            "label": "Profilo e sistema retrattile del Saros 10",
+            "href": "https://it.roborock.com/pages/roborock-saros-10"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Se non hai ancora acquistato il robot, non scegliere il divano in base a un’altezza approssimativa trovata in una pubblicità. Inizia con due o tre apparecchi che stai davvero considerando e confronta le misure dichiarate, tenendo separata la compatibilità con tappeti, sensori e navigazione. Puoi progettare un vano più generoso, naturalmente, ma anche questo non garantisce il funzionamento di ogni futura macchina. Annota il requisito che vuoi far verificare prima di confermare l’ordine."
+      },
+      {
+        "type": "heading",
+        "text": "Fai un rilievo in tre punti sotto la struttura"
+      },
+      {
+        "type": "paragraph",
+        "text": "Su un pavimento piano prendi la distanza verticale in prossimità dell’ingresso del vano, poi più all’interno e in corrispondenza del sostegno o del punto più basso visibile. Per un divano angolare ripeti la verifica sulle due parti principali. Non occorre sollevare o smontare nulla: per raggiungere punti poco visibili chiedi al personale di showroom di mostrarti la struttura o il disegno tecnico. Se non riesci a misurare il fondo in sicurezza, lascialo come misura da verificare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Il riferimento inferiore deve rappresentare lo stesso piano sul quale corre il robot. Su un pavimento liscio è semplice; con un tappeto il ragionamento cambia. Se il divano poggia a terra e il robot entra passando sopra un tappeto che si trova soltanto nella zona frontale, il suo punto più alto può avvicinarsi alla fascia del divano. Se anche i piedini poggiano sul tappeto, la luce non si ricava sottraendo automaticamente lo spessore da tutte le misure: sostegni e macchina possono affondare in maniera diversa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Anche una coperta lasciata cadere sulla seduta, una balza o un cavo possono occupare lo spazio che sulla carta sembrava disponibile. Il cavo di alimentazione di una composizione relax, per esempio, va gestito nel modo previsto dalle istruzioni del modello. Non spostarlo verso i componenti meccanici per fare entrare il robot. Una misura del vano accompagnata da una fotografia del punto che lo restringe aiuta a formulare la domanda giusta, senza modificare il divano."
+      },
+      {
+        "type": "heading",
+        "text": "Esempio: 12 centimetri di piedino non sono sempre 12 centimetri liberi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Immaginiamo due divani, A e B, con piedini alti 12 centimetri. In A la fascia inferiore lascia 10,5 centimetri nel punto più basso lungo il percorso, ma l’ingresso del robot avviene da un tratto di tappeto che, nell'esempio, alza la sua base di 1 centimetro rispetto al pavimento. Lo spazio verticale riferito a quel piano si riduce a 9,5 centimetri. Con un robot ipotetico alto 9 centimetri rimangono soltanto 5 millimetri di margine geometrico. Questo non è un via libera: mancano ancora la verifica delle condizioni del pavimento e le indicazioni del fabbricante."
+      },
+      {
+        "type": "paragraph",
+        "text": "In B, invece, un rinforzo centrale arriva a 8,5 centimetri sopra il pavimento. Anche senza tappeto, l'apparecchio da 9 centimetri non dispone dell'altezza necessaria in quel punto. Potrebbe raggiungere una parte del vano entrando di lato, ma non per questo passare oltre il rinforzo. In entrambi gli esempi i piedini riportati sulla scheda sono alti uguale; il percorso effettivamente utilizzabile, invece, è diverso."
+      },
+      {
+        "type": "paragraph",
+        "text": "I valori sono inventati per mostrare il calcolo, non rappresentano le dimensioni di modelli BeMade o un margine minimo consigliato. Una macchina larga 34 centimetri potrebbe inoltre non entrare tra due sostegni distanti 32, anche se l’altezza fosse sufficiente. Prima di scegliere la composizione devi quindi verificare una seconda dimensione: l’apertura orizzontale effettivamente utilizzabile. Un passaggio appena più largo della macchina, senza lo spazio necessario per le manovre previste, non garantisce che l’apparecchio riesca a pulire e a tornare indietro."
+      },
+      {
+        "type": "heading",
+        "text": "Considera come dovrà uscire, non soltanto come entra"
+      },
+      {
+        "type": "paragraph",
+        "text": "Disegna sul foglio la forma della base del divano come se stessi osservando il soggiorno dall'alto. Segna il fronte aperto, i sostegni, gli eventuali collegamenti tra moduli e i lati accostati alla parete. Immagina di far arrivare il robot dal punto in cui si trova normalmente: potrebbe avere spazio per entrare frontalmente ma non per ruotare vicino a una gamba interna. Un tavolino che viene spostato spesso può cambiare l’accesso anche se non si trova direttamente sotto la seduta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se il divano include una penisola, non dare per scontato che l'intero vano sottostante sia un unico rettangolo. Verifica dove cambiano profondità, sostegni e collegamenti. Per il lato della penisola puoi proseguire con la guida dedicata ai passaggi del soggiorno. In questo caso, però, interessa il tragitto della macchina sotto la struttura, non quello delle persone lungo i braccioli."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Come decidere il lato della penisola senza chiudere il passaggio",
+            "href": "/blog/penisola-divano-destra-sinistra-passaggio"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Se riproduci una prova a casa con l'apparecchio che già possiedi, non spingerlo a forza sotto il mobile e non usarlo per verificare un ostacolo troppo basso. Misura prima e segui le modalità di utilizzo indicate dal fabbricante. Anche una macchina con un sensore adatto agli spazi bassi può incontrare una superficie irregolare. Quando una zona non risulta adatta, valuta le funzioni di esclusione previste per quel preciso modello e un metodo diverso per pulirla."
+      },
+      {
+        "type": "heading",
+        "text": "Il caso del divano relax o del divano letto"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un divano con parti mobili non va valutato come una base fissa. Il vano che vedi a meccanismo chiuso può cambiare quando si estende il poggiapiedi o si apre il letto. La compatibilità con l'aspirapolvere va quindi considerata insieme alle istruzioni e alle prescrizioni di sicurezza del divano e dell'apparecchio. Non azionare il meccanismo mentre il robot, un oggetto, una persona o un animale si trova nella zona interessata dal movimento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Chiedi in showroom dove sono collocati i meccanismi e se l'area sottostante deve restare libera durante l'uso. Se vuoi mantenere una pulizia automatica, può essere più sensato evitare quel vano piuttosto che cercare una soluzione al limite delle misure. Non sostituire i piedini di un divano già montato con componenti più alti non approvati: cambieresti la configurazione dei sostegni, l'altezza della seduta e forse il funzionamento delle parti mobili. Per modifiche a un modello esistente occorre una valutazione del produttore o del rivenditore."
+      },
+      {
+        "type": "heading",
+        "text": "Non scegliere l’altezza della seduta soltanto per la pulizia"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un divano sollevato da terra può dare un'impressione di leggerezza, mentre una base più vicina al pavimento può essere ciò che cerchi per l'estetica del soggiorno. L'altezza dei piedini non va comunque decisa isolatamente rispetto al comfort. Un cambiamento della configurazione può influire sulla posizione della seduta da terra, a seconda di come il produttore ha progettato il modello. Prova a sederti, ad alzarti e ad appoggiare i piedi come faresti a casa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se hai due alternative, una con vano accessibile e l'altra con una seduta che senti più comoda, scrivi accanto a ciascuna come prevedi di pulire. Nel secondo caso puoi chiedere se esiste un'altra modalità di manutenzione compatibile con le istruzioni del produttore. Non è indispensabile che il robot raggiunga ogni centimetro della stanza: conta capire quali zone rimarranno escluse e se per te sono gestibili."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Come provare la profondità della seduta prima di scegliere",
+            "href": "/blog/profondita-seduta-divano-prova-showroom"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Cosa portare negli showroom di Meda e Arcore"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prepara il nome completo del robot, l'altezza e la larghezza riportate nella sua scheda, la foto del pavimento con il tappeto che intendi tenere e un piccolo disegno del lato da cui dovrebbe entrare. Porta anche le misure della stanza. Non serve acquistare un robot nuovo per fare la prova: se lo stai già usando, parti dalle sue caratteristiche e dal comportamento che osservi ogni giorno."
+      },
+      {
+        "type": "paragraph",
+        "text": "Durante la visita chiedi al consulente di identificare la configurazione precisa del divano, il punto inferiore più basso misurabile e la disposizione dei supporti. Se stai valutando due rivestimenti o due tipi di piedino, verifica che la misura sia riferita alla variante indicata nel preventivo. Quando un dettaglio non è ancora definito, scrivi «da verificare» accanto alla voce, anziché assumere per buona la misura della composizione esposta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Puoi confrontare le soluzioni negli showroom BeMade di Meda e Arcore. L'obiettivo è uscire dalla visita con una decisione sulla seduta e sul modo in cui terrai pulito il soggiorno, non con una promessa generica di compatibilità. Prima dell'ordine chiedi che le caratteristiche rilevanti siano identificate per la configurazione scelta. Se poi cambi tappeto o modello di robot, saprai esattamente quali misure controllare di nuovo."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Scopri lo showroom BeMade di Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Scopri lo showroom BeMade di Arcore",
+            "href": "/showroom-arcore"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "distanza-divano-tavolo-pranzo-passaggio-sedie",
     "title": "Divano dietro al tavolo da pranzo: come misurare il passaggio con le sedie in uso",
     "excerpt": "Quanta distanza lasciare tra il divano e il tavolo? Prova la sedia accostata, occupata ed estratta, poi porta misure e foto a BeMade Meda o Arcore.",
