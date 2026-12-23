@@ -39,6 +39,190 @@ export const CATEGORIES = [
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "divano-schienale-alto-basso",
+    "title": "Divano con schienale alto o basso: come scegliere il sostegno giusto",
+    "excerpt": "Schienale alto, basso o poggiatesta regolabile? Confronta altezza utile, appoggio di spalle e nuca e prova le configurazioni negli showroom BeMade di Meda e Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/divano-schienale-alto-basso.webp",
+    "imageAlt": "Divano in tessuto color tortora con un poggiatesta sollevato e gli altri abbassati, in un soggiorno contemporaneo.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-12-23",
+    "readTime": 12,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Se vuoi appoggiare anche la parte alta della schiena mentre guardi la televisione, leggi o ti riposi, prova un divano con schienale alto oppure un modello dotato di poggiatesta regolabile. Uno schienale basso può essere altrettanto piacevole se preferisci una seduta per conversare, una linea essenziale e non ti interessa avere un appoggio dietro la nuca. La decisione non si prende però dal numero di centimetri indicato come altezza totale del divano: conta soprattutto quanto lo schienale ti sostiene a partire dalla superficie sulla quale sei seduto, nella posizione in cui lo userai davvero."
+      },
+      {
+        "type": "paragraph",
+        "text": "È una differenza facile da perdere di vista quando si confrontano cataloghi, foto di arredamento e modelli esposti in negozio. Due divani possono essere alti allo stesso modo e arrivare in punti diversi della tua schiena. Un terzo, apparentemente basso, può offrire un appoggio supplementare quando alzi i poggiatesta. Per scegliere con criterio conviene dunque osservare tre cose insieme: il punto in cui termina il sostegno, la forma del cuscino contro il corpo e la posizione che puoi assumere senza dover continuamente aggiustare come sei seduto."
+      },
+      {
+        "type": "heading",
+        "text": "Altezza totale e altezza utile dello schienale: perché non sono la stessa misura"
+      },
+      {
+        "type": "paragraph",
+        "text": "Il disegno tecnico o la scheda di un divano riportano spesso l’altezza complessiva a partire dal pavimento. Serve per capire come sarà l’insieme quando lo guarderai nel soggiorno, ma include la distanza da terra della seduta. Se il divano è alto sulle gambe o ha una seduta particolarmente spessa, una parte di quei centimetri si trova sotto il corpo. Lo spazio disponibile per la schiena non si può dedurre confrontando soltanto le altezze complessive di due modelli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prendiamo due composizioni ipotetiche, per mostrare come ragionare sui numeri. Il divano A misura 98 centimetri da terra alla parte superiore dello schienale e 46 centimetri da terra alla superficie di seduta. Il divano B misura 100 centimetri complessivi, con seduta a 51 centimetri. La differenza fra le due quote vale rispettivamente 52 e 49 centimetri. B è più alto esternamente di 2 centimetri, ma A presenta una differenza verticale di 3 centimetri in più tra le due superfici. Non ne deriva che A sostenga certamente meglio le spalle: la forma dei cuscini, la loro compressione e l’inclinazione possono cambiare il punto di contatto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Le quote di questo esempio sono semplicemente numeri illustrativi, non misure di articoli a catalogo, né una regola ergonomica. Quando un produttore fornisce già una quota specifica dello schienale, utilizza il suo disegno e chiedi da quali punti viene misurata. La scheda del modello ESKILSTUNA a tre posti di IKEA, per esempio, distingue l’altezza complessiva (100 cm), l’altezza della seduta (45 cm) e quella dello schienale (56 cm): sono tre campi riportati separatamente. La sottrazione geometrica dei primi due numeri restituisce 55 cm, non sostituisce la quota dichiarata per lo schienale. Questo è un caso concreto in cui il metodo di misura merita di essere chiarito prima del confronto."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Scheda tecnica ESKILSTUNA a 3 posti, misure (IKEA Italia)",
+            "href": "https://www.ikea.com/it/it/p/eskilstuna-divano-a-3-posti-hillared-beige-s39537397/"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Schienale alto: quando ti serve realmente il sostegno in più"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se la parte della giornata che trascorri sul divano è soprattutto la sera, mentre guardi un film o ascolti musica, presta attenzione a dove arrivano i cuscini quando scegli di rilassarti. Se terminano molto prima delle spalle potresti preferire un supporto più alto; se raggiungono le spalle, ma la testa non trova un punto in cui appoggiarsi, verifica se è disponibile un elemento che prolunga lo schienale. Il primo obiettivo è distinguere il sostegno delle spalle dal sostegno della nuca. Non sempre ti servono entrambi nello stesso momento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un profilo alto, tuttavia, non è automaticamente più comodo. Se la parte superiore del cuscino ti sembra troppo sporgente, prova a guardare diritto davanti a te senza spingere il capo in avanti. Se una parte della schiena resta lontana dal rivestimento, chiedi di confrontare una seconda forma, non soltanto un’altezza diversa. In alcune composizioni cambiano anche la morbidezza della parte superiore e il modo in cui sono disposti i diversi strati dell’imbottitura. Il contatto percepito durante i primi secondi può essere differente da quello che preferisci dopo una normalissima pausa."
+      },
+      {
+        "type": "heading",
+        "text": "Schienale basso: quando ha senso scegliere una linea orizzontale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un divano basso può lasciare visivamente più spazio nella stanza, soprattutto quando separa la zona conversazione dal resto del soggiorno e lo guardi anche da dietro. In questa situazione il bordo superiore diventa un elemento della composizione architettonica: puoi vedere più facilmente le persone sedute dall’altra parte, oppure il decorso di una parete e delle sue finiture. Il valore di questa scelta è estetico e pratico, ma non sostituisce la prova del sostegno."
+      },
+      {
+        "type": "paragraph",
+        "text": "La seduta destinata a conversazioni, a brevi pause o a ricevere ospiti non deve necessariamente offrire un appoggio completo della testa. Conta piuttosto che sia piacevole stare con il busto nella posizione che scegli normalmente, che tu riesca a parlare senza scivolare continuamente in avanti e che il bordo superiore del cuscino non ti sembri fastidioso. Alcuni schienali bassi hanno una forma avvolgente, altri sono più lineari: anche dentro questa categoria il comportamento cambia in misura significativa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una buona domanda è se desideri davvero conservare il profilo basso in tutte le situazioni. Se ti piace vederlo quando entri in soggiorno, ma la sera cerchi un appoggio in più, vale la pena provare una terza soluzione. Potresti apprezzare un modello con un cuscino aggiuntivo, oppure una struttura che possa essere regolata quando serve. La possibilità di abbassare l’elemento dopo l’uso è una caratteristica distinta dalla comodità che ti offre quando è alzato: entrambe vanno valutate."
+      },
+      {
+        "type": "heading",
+        "text": "Poggiatesta regolabile, removibile o schienale fisso: cosa cambia"
+      },
+      {
+        "type": "paragraph",
+        "text": "Uno schienale fisso ha una geometria definita: ti siedi e trovi la stessa forma senza dover cambiare configurazione. Il punto forte è la continuità del profilo, particolarmente gradita quando tutti i posti vengono utilizzati con modalità simili. Un poggiatesta regolabile può invece permettere di modificare la parte superiore del divano, se la sua specifica costruzione lo consente. Non sempre un movimento di inclinazione modifica anche l’altezza utile: chiedi quale regolazione sia effettivamente disponibile."
+      },
+      {
+        "type": "paragraph",
+        "text": "Esistono anche appoggi accessori che possono essere inseriti o tolti. Sono utili da confrontare con i meccanismi integrati se desideri mantenere il divano nella sua forma base per una parte del tempo. La scheda del SÖRVALLEN a tre posti di IKEA indica, per esempio, che per un sostegno più alto è possibile aggiungere poggiatesta. Il fatto che un produttore preveda un accessorio in una determinata famiglia non significa che si possa aggiungerne uno a un qualsiasi altro modello. Verifica gli elementi compatibili e la stabilità del montaggio con il venditore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nella collezione presentata da BeMade trovi esempi di un'altra impostazione: LEGEND è descritto con poggiatesta reclinabili, mentre GLAMOUR viene presentato con poggiatesta regolabili. Sono caratteristiche indicate nelle rispettive descrizioni, non la conferma che tutte le configurazioni, i posti o gli esemplari attualmente disponibili abbiano le stesse regolazioni. Il confronto in showroom deve partire dalla configurazione che ti interessa: alza l’appoggio, osserva il punto di contatto con la schiena e fai la stessa prova con un modello fisso. Non scegliere il meccanismo soltanto perché appare più ricco di funzioni."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Scheda SÖRVALLEN a 3 posti, accessorio poggiatesta (IKEA Italia)",
+            "href": "https://www.ikea.com/it/it/p/soervallen-divano-a-3-posti-viarp-beige-marrone-s59419411/"
+          },
+          {
+            "label": "Collezione BeMade",
+            "href": "/#collezione"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Come fare una prova di seduta che distingua schiena, spalle e testa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Per un confronto utile non serve misurare il corpo con formule complicate. Inizia dalla posizione che assumi abitualmente, evitando di irrigidirti per sembrare perfettamente composto davanti al venditore. Prova a stare seduto con la schiena sostenuta, gli occhi rivolti verso un punto comodo e le spalle rilassate. Nota se cerchi di sollevare la testa, se preferisci lasciarla appoggiata o se ti viene spontaneo inclinarti diversamente. Descrivi l’esperienza con questi dettagli, anziché limitarti a dire che un modello è morbido o duro."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ripeti la prova su due modelli simili per caratteristiche generali, ma con profili differenti. Se stai usando un cuscino lombare oppure un cuscino decorativo, prova anche senza, per capire quale parte del sostegno è propria dello schienale e quale dipende dall'accessorio. Poi riprendi la tua posizione normale. Devi poter scegliere una configurazione che ti piaccia davvero: eliminare un cuscino soltanto per semplificare il confronto sarebbe poco sensato se a casa intendi utilizzarlo ogni giorno."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per la televisione immagina la sua posizione rispetto alla seduta. Se per guardarla preferisci mantenere la testa non appoggiata, non obbligarti a cercare un contatto con il poggiatesta. Se invece vuoi poter appoggiare la nuca, verifica il sostegno proprio nel momento in cui guardi verso il punto immaginato. Per leggere, prova il gesto che faresti con un libro o una rivista in mano. Il divano deve essere giudicato nelle modalità d’uso che hai in mente, non dalla sola posa più fotogenica."
+      },
+      {
+        "type": "paragraph",
+        "text": "Infine, resta qualche minuto nella posizione che preferisci, se il punto vendita lo consente. Cambia posizione spontaneamente prima di passare al prossimo modello. È possibile che la forma inizialmente più soffice ti piaccia meno dopo un po’, o che un cuscino apparentemente rigido abbia il sostegno che cerchi. La prova non è una valutazione sanitaria e non identifica il divano adatto a particolari condizioni fisiche: serve a riconoscere una preferenza personale di comfort e a riportarla in modo comprensibile nella scelta."
+      },
+      {
+        "type": "heading",
+        "text": "Due persone, due stature: la stessa altezza può avere risultati diversi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina una coppia che usa il divano insieme per guardare le serie televisive. La prima persona, seduta nella configurazione di prova, trova che lo schienale raggiunga comodamente le spalle; la seconda, più alta, vorrebbe che un elemento arrivasse un poco più in alto. Con uno schienale fisso potrebbero avere due percezioni diverse sullo stesso divano. Scegliere semplicemente la versione più alta rischierebbe di non risolvere la preferenza di chi cerca un appoggio più contenuto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Provate allora una composizione in cui sia possibile distinguere le preferenze dei singoli posti. Non tutti i poggiatesta sono regolabili separatamente: verificate se il movimento riguarda un unico elemento o una parte comune a più sedute. Provate a stare seduti nello stesso momento con le impostazioni che avete scelto, poi scambiatevi i posti. Se, per esempio, la regolazione desiderata esiste soltanto sul modulo laterale, occorre decidere chi si siederà abitualmente lì e se questa scelta rimarrà comoda anche quando avrete ospiti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per prendere nota usate un piccolo foglio: per ogni persona e posto segnate dove termina l’appoggio, quale configurazione avete provato e che cosa vorreste cambiare. Non è necessario attribuire un punteggio numerico al comfort; una frase come «spalle appoggiate, preferisco poter abbassare il poggiatesta» è molto più utile di un generico otto su dieci. Chiedete al consulente di riportare nel preventivo gli elementi esatti che avete provato. Un nome di modello, da solo, non descrive necessariamente la combinazione selezionata."
+      },
+      {
+        "type": "heading",
+        "text": "Quando lo schienale cambia anche il profilo del divano nella stanza"
+      },
+      {
+        "type": "paragraph",
+        "text": "Uno schienale regolabile non si valuta soltanto mentre è fermo. Alcuni meccanismi hanno bisogno di spazio per passare da una posizione all’altra. Il già citato ESKILSTUNA di IKEA a tre posti, ad esempio, richiede secondo la sua scheda 15 centimetri fra il divano e la parete per il movimento del poggiatesta: è un’indicazione del produttore per quella specifica composizione, non un margine da applicare a tutti i divani. Per un’altra configurazione chiedi quale sia la sporgenza massima durante e dopo la regolazione, sulla base delle istruzioni del modello."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se mobili, boiserie o mensole si trovano dietro la zona in cui si muove lo schienale, porta con te uno schema del soggiorno e indica a quale altezza si trovano. Il punto è garantire che la posizione in cui desideri appoggiarti sia effettivamente utilizzabile. Un meccanismo che puoi aprire soltanto quando il divano è spostato dalla parete rischia di restare inutilizzato. In caso di impedimenti verifica prima l’ingombro preciso, oppure confronta una soluzione fissa. Non rinunciare al sostegno desiderato sulla base della sola profondità nominale."
+      },
+      {
+        "type": "heading",
+        "text": "Come confrontare le alternative in uno showroom a Meda o Arcore"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prima della visita individua due configurazioni che ti incuriosiscono: una con profilo continuo, alto o basso secondo i tuoi gusti, e una con appoggio superiore differente. Porta la misura di un divano che conosci e, se possibile, una foto laterale; indica cosa ti piace e cosa vorresti migliorare, senza presumere che replicare i centimetri garantisca la stessa sensazione. Se desideri misure personalizzate, specifica fin dall’inizio quale componente vuoi modificare e quali altre caratteristiche vorresti conservare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Per completare il confronto, puoi partire dalla guida BeMade sulla profondità della seduta: quella misura riguarda la distanza disponibile per sederti e non equivale all’altezza utile dello schienale. Sono due verifiche complementari. Se una composizione è quella che preferisci, chiedi una scheda con misure della versione definitiva, con eventuali accessori, regolazioni previste e condizioni d’ingombro dichiarate. Confronta ciò che hai provato con ciò che stai per ordinare, senza dare per scontato che la resa di un esemplare esposto sia identica a ogni variante del catalogo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Negli showroom BeMade di Meda, in Via Marco Polo 37, e Arcore, in Via Felice Matteucci 50, puoi organizzare una visita e partire da questa esigenza precisa: capire in quale posizione desideri appoggiare la schiena e dove vorresti poter appoggiare la testa. Prima di scegliere la data controlla le informazioni della sede; se vuoi confrontare un particolare modello o accessorio, chiedi se è possibile provarlo. La scelta più interessante non è necessariamente il divano con lo schienale più alto, ma quella che ti consente di alternare le posizioni che ami e di ritrovare in soggiorno l’aspetto che avevi immaginato."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Guida BeMade alla profondità della seduta",
+            "href": "/blog/profondita-seduta-divano-prova-showroom"
+          },
+          {
+            "label": "Showroom BeMade Meda: indirizzo e visita",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade Arcore: indirizzo e visita",
+            "href": "/showroom-arcore"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "divano-piedini-alti-robot-aspirapolvere",
     "title": "Divano con piedini alti: quanto spazio serve per il robot aspirapolvere?",
     "excerpt": "Verifica lo spazio libero sotto il divano, la larghezza fra i sostegni e le misure del robot. Confronta le configurazioni a Meda o Arcore.",
