@@ -39,6 +39,228 @@ export const CATEGORIES = [
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "divano-relax-spazio-apertura-distanza-parete",
+    "title": "Divano relax: quanto spazio serve per aprirlo senza ingombrare il soggiorno?",
+    "excerpt": "Quanto spazio lasciare tra divano relax e parete? Misura l’ingombro aperto, il passaggio davanti e il movimento zero wall. Porta le quote negli showroom BeMade di Meda e Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/divano-relax-spazio-apertura-distanza-parete.webp",
+    "imageAlt": "Divano in tessuto tortora con poggiapiedi reclinabile esteso, tavolino e metro in un soggiorno luminoso.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2026-12-29",
+    "readTime": 10,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Se stai scegliendo un divano relax, la distanza dalla parete da lasciare libera dipende dal movimento del modello che ordinerai. Non basta conoscere la profondità a meccanismo chiuso: devi verificare quanto avanza la pediera, dove arriva lo schienale quando si inclina e quanto spazio ti resta per passare. Anche un sistema che consente di reclinare il divano vicino alla parete occupa spazio davanti alla seduta quando è aperto."
+      },
+      {
+        "type": "paragraph",
+        "text": "La domanda da portare in negozio non è quindi soltanto «quanto è profondo?», ma «quanto spazio occupa durante tutto il movimento, mantenendo il distacco posteriore richiesto?». Questa differenza conta soprattutto in un soggiorno in cui il tavolino, la porta per la cucina o il passaggio verso una finestra sono vicini al divano. Un mobile che sta perfettamente sulla planimetria da chiuso potrebbe costringerti, ogni sera, a spostare altri arredi. Verificare le misure prima dell'ordine ti permette di scegliere una composizione che userai volentieri anche con il meccanismo aperto."
+      },
+      {
+        "type": "heading",
+        "text": "Divano relax: le tre quote da chiedere al venditore"
+      },
+      {
+        "type": "paragraph",
+        "text": "La prima misura è l'ingombro esterno da chiuso, ossia l'estensione da dietro lo schienale fino alla parte più avanzata del divano. Non confonderla con la profondità della seduta su cui ti siedi, che riguarda quanto spazio hai fra il bordo del cuscino e l'appoggio della schiena. La profondità della seduta può aiutarti a scegliere il comfort, ma non indica il volume occupato dal mobile nella stanza."
+      },
+      {
+        "type": "paragraph",
+        "text": "La seconda misura riguarda la parte posteriore: quanta distanza richiede il modello dalla superficie che non deve urtare durante la reclinazione. In una casa questa superficie può essere il muro, ma anche un battiscopa pronunciato, un termosifone, una tenda raccolta o una mensola bassa. Considera ciò che sporge all'altezza interessata dal movimento, non soltanto la parete disegnata sulla pianta."
+      },
+      {
+        "type": "paragraph",
+        "text": "La terza è la massima estensione raggiunta davanti a quel riferimento, a pediera e schienale in movimento. Chiedi non solo la configurazione finale, ma anche l'ingombro nelle posizioni intermedie, perché il punto più avanzato o arretrato può dipendere dalla traiettoria del meccanismo. La misura deve riguardare l'intera configurazione, con gli elementi che effettivamente intendi acquistare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un esempio concreto di quanto sia importante leggere una scheda con attenzione viene dal nostro catalogo. Nella scheda BeMade Legend le versioni fisse o relax di diversi elementi laterali e centrali riportano profondità di 105 centimetri; il movimento elettrico è un'opzione. Questa quota non documenta, da sola, né il distacco dal muro né l'estensione del meccanismo in apertura. È esattamente il tipo di dato supplementare che conviene chiedere prima di scegliere una composizione."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Scheda di prodotto Legend (BeMade)",
+            "href": "https://www.bemade.it/divano-legend"
+          },
+          {
+            "label": "Guida alla profondità della seduta e alla prova in showroom",
+            "href": "/blog/profondita-seduta-divano-prova-showroom"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Che cosa cambia con un divano relax zero wall?"
+      },
+      {
+        "type": "paragraph",
+        "text": "L'espressione zero wall indica una tipologia di movimento progettata per limitare lo spazio necessario dietro la spalliera. Un meccanismo di questo tipo può traslare parte della seduta in avanti durante la reclinazione; in questo modo lo schienale non deve necessariamente arretrare quanto farebbe in una soluzione che ruota verso il muro."
+      },
+      {
+        "type": "paragraph",
+        "text": "Il libretto di Castello Sofà, per esempio, descrive la funzione scorrevole dei propri modelli zero wall: il principio è portare seduta e schienale verso la parte anteriore mentre il divano si apre. Il documento fa comunque riferimento a un distacco dalla parete. Non è un valore da applicare a un altro prodotto: è un esempio di come il nome commerciale da solo non specifichi tutti gli ingombri."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se il soggiorno è stretto, questa tecnologia può essere un'opzione sensata da confrontare. Non leggere però «zero wall» come «zero spazio». La pediera può avanzare, la seduta può traslare e il tavolino deve restare fuori dalla zona di movimento. Anche l'accesso a una presa o agli elementi dietro il mobile va considerato. Chiedi la distanza minima indicata per quel preciso meccanismo e misura lo spazio davanti, anziché assumere che qualunque modello possa toccare la parete."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Libretto prodotto Castello Sofà, sezione funzioni relax",
+            "href": "https://www.castellosofa.com/schede-tecniche/Castello-Sofa-Libretto-prodotto-Certificato-qualita.pdf#page=27"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Seduta scorrevole, chaise longue e reclinazione: non sono la stessa cosa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una seduta estraibile modifica la porzione di cuscino disponibile per appoggiare le gambe, ma non implica necessariamente una pediera che si solleva o uno schienale che cambia inclinazione. Una chaise longue offre già in posizione normale una superficie lunga: può essere comoda per distendersi, ma il suo ingombro permanente è diverso da quello di un elemento che torna compatto dopo l'uso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prima di confrontare due divani relax, chiedi dunque di vedere il movimento che ti interessa: è possibile soltanto allungare la seduta? Si inclina anche lo schienale? La pediera si alza? I singoli posti funzionano separatamente? Queste domande aiutano sia a capire l'esperienza di seduta sia a individuare quali parti del soggiorno devono rimanere libere."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una composizione con due posti reclinabili, ad esempio, può essere utilizzata in due modi diversi nello stesso momento. Una persona guarda la televisione con le gambe distese, mentre l'altra resta nella posizione di conversazione. Se il tavolino è centrale e davanti a entrambe le sedute, verifica tutte e due le posizioni. Se preferisci una penisola, misura anche il passaggio laterale che rimane quando il mobile è nella configurazione completa."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Come scegliere il lato della penisola e verificare il passaggio",
+            "href": "/blog/penisola-divano-destra-sinistra-passaggio"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Come misurare lo spazio a casa prima di entrare in showroom"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prendi una pianta, anche disegnata a mano. Segna il punto in cui vuoi collocare il divano e il primo ostacolo verso cui si apre: spesso è il bordo del tavolino, ma potrebbe essere il mobile TV, l'angolo di un tappeto spesso o il percorso verso il balcone. Misura la distanza a partire da un riferimento posteriore preciso, considerando ciò che sporge dalla parete."
+      },
+      {
+        "type": "paragraph",
+        "text": "Misura poi quanto ti piacerebbe mantenere libero per camminare. Non esiste un unico numero adatto a tutte le case: il percorso che usi per attraversare il soggiorno ogni giorno merita più attenzione di una zona che non serve al passaggio. Pensa anche a chi vive con te, alle borse della spesa, a un eventuale ausilio alla mobilità o a una porta che deve poter aprirsi. In presenza di esigenze di accessibilità, il progetto va verificato con chi ha le competenze adeguate."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se hai già il tavolino che desideri mantenere, aggiungi anche la sua larghezza e la posizione delle gambe. Spostarlo di lato può liberare il movimento di un elemento, ma non sempre il risultato è utile: verifica che il nuovo ingombro non finisca proprio nel punto in cui passi per raggiungere un'altra stanza."
+      },
+      {
+        "type": "paragraph",
+        "text": "Porta con te tre informazioni: la misura dalla superficie posteriore all'ostacolo anteriore, il passaggio che vuoi conservare e uno schizzo o una foto laterale del soggiorno. In negozio chiedi di confrontare le tue quote con quelle della configurazione precisa; un modello di esempio con un bracciolo differente o un elemento centrale fisso non dà necessariamente la risposta per il divano che ordinerai."
+      },
+      {
+        "type": "heading",
+        "text": "Un esempio: 220 centimetri dal muro al tavolino"
+      },
+      {
+        "type": "paragraph",
+        "text": "Immagina un soggiorno ipotetico in cui la distanza tra la superficie posteriore di riferimento e il bordo del tavolino sia 220 centimetri. Dopo aver rispettato il distacco minimo richiesto dal modello, supponiamo che l'estensione massima misurata dallo stesso riferimento arrivi a 155 centimetri. In questo dato lo spazio dietro il divano è già compreso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Il calcolo è semplice: 220 meno 155 uguale 65 centimetri liberi davanti. Se il tuo obiettivo personale fosse conservare 75 centimetri, mancherebbero 10 centimetri. Questa misura di 75 è soltanto una preferenza ipotetica usata per l'esempio, non una distanza prescritta né una garanzia di accessibilità."
+      },
+      {
+        "type": "paragraph",
+        "text": "Puoi valutare un tavolino meno profondo, spostarlo di qualche centimetro nella direzione appropriata, oppure confrontare un altro divano. L'importante è non sottrarre una seconda volta la distanza posteriore, già inclusa nella misura di 155. Se invece il venditore ti consegna la sola profondità del mobile aperto, senza includere il distacco, devi aggiungere tale distanza prima di calcolare lo spazio residuo. Mantieni sempre lo stesso sistema di riferimento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Il caso cambia ancora se il tavolino non occupa tutta la larghezza utile. Traccia sullo schizzo la fascia di ciascun posto reclinabile. Un passaggio laterale non compensa un urto davanti alla pediera; viceversa, una buona area libera davanti al divano non garantisce che una porta laterale resti utilizzabile. Sono due verifiche diverse."
+      },
+      {
+        "type": "heading",
+        "text": "E il cavo di un divano relax elettrico?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se scegli la motorizzazione, individua la presa prima dell'ordine. La posizione dietro o sul lato del divano può modificare il modo in cui intendi collocarlo. Una presa non deve diventare irraggiungibile solo perché il divano viene accostato al muro, e il percorso del cavo va considerato fuori dalle parti in movimento e dalle zone di passaggio. Chiedi al venditore la posizione dell'alimentazione e segui le istruzioni della configurazione acquistata."
+      },
+      {
+        "type": "paragraph",
+        "text": "Il manuale Dondi, nella sezione dedicata al relax, mostra perché la distinzione tra tipo di movimento e installazione conta. Descrive azionamenti manuali ed elettrici e precauzioni proprie del suo prodotto, tra cui il collegamento previsto e l'uso corretto della pediera. Non sostituisce le istruzioni di BeMade o di un altro divano."
+      },
+      {
+        "type": "paragraph",
+        "text": "Durante la prova non lasciare bambini, animali o oggetti nella zona di apertura. Fai mostrare il funzionamento al personale seguendo il manuale del modello, senza improvvisare modifiche al sistema o al collegamento elettrico. Se la disposizione delle prese richiede lavori, chiedi un parere a un installatore qualificato. Il nostro esempio di misurazione serve solo a pianificare gli arredi, non è una procedura di installazione del meccanismo."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Manuale Dondi, istruzioni dedicate al meccanismo relax",
+            "href": "https://dondiarreda.it/static/media/libretto-istruzioni-e-manutenzione-2024-web.pdf#page=17"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "La prova che vale la visita in showroom a Meda o Arcore"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se vivi in Brianza e stai valutando un divano nuovo, una visita in showroom può farti risparmiare una decisione basata su una fotografia. Chiedi prima se è possibile vedere la configurazione con il movimento desiderato. La prova di un esemplare e la verifica delle quote di ordine sono complementari: il modello esposto può dare una sensazione di comfort, ma il disegno della composizione acquistata resta fondamentale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando sei seduto, prova la posizione normale e poi, con l'assistenza del personale, la posizione relax che useresti davvero. Verifica dove rimangono i piedi, se lo schienale ti sostiene come desideri e se i comandi sono facilmente raggiungibili. Confronta la profondità e il risultato visivo da chiuso. È utile osservare il divano anche dal fianco, perché così capisci se durante l'apertura cambia il punto di appoggio rispetto alla parete."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prima di decidere, chiedi di riportare sul preventivo o sulla scheda della composizione le quote effettive disponibili: ingombro a riposo, arretramento necessario, massimo ingombro in movimento e posizione dell'alimentazione se elettrico. Se un dato non è disponibile durante la visita, chiedi che venga verificato prima della conferma. Non serve indovinare una misura: meglio distinguerla chiaramente da quelle già accertate."
+      },
+      {
+        "type": "paragraph",
+        "text": "A Meda e Arcore puoi consultare le pagine dei due showroom BeMade e organizzare la visita più comoda per te. Porta il tuo schizzo, anche una semplice foto con tre misure annotate. Il punto non è riempire il soggiorno con il divano più grande possibile, ma trovare il rapporto fra il comfort quando ti rilassi e uno spazio che continua a funzionare quando ti alzi."
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "Showroom BeMade Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade Arcore",
+            "href": "/showroom-arcore"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Domande frequenti sui divani relax e sulle misure"
+      },
+      {
+        "type": "paragraph",
+        "text": "Quanto deve essere distante un divano relax dal muro? Dipende dalla geometria del modello, dal movimento e dagli elementi dietro al divano. Chiedi il distacco minimo indicato dal produttore, compresi eventuali requisiti di installazione, invece di usare la quota consigliata per un modello differente."
+      },
+      {
+        "type": "paragraph",
+        "text": "Posso mettere il tavolino davanti a un divano relax? Sì, se resta fuori dalla traiettoria delle parti mobili e lascia il passaggio necessario per il tuo soggiorno. Calcola lo spazio residuo dal punto più avanzato del divano aperto fino al bordo del tavolino e verifica anche le posizioni intermedie."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un divano zero wall è sempre più piccolo? Non necessariamente. La particolare meccanica riguarda soprattutto il movimento rispetto alla parete, non l'ingombro totale o il numero di posti. Confronta le quote chiuse e aperte della composizione effettiva."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una seduta estraibile richiede le stesse misure di un relax elettrico? No: una seduta che scorre e una pediera reclinabile possono seguire traiettorie diverse. Osserva il comportamento del modello preciso e chiedi il massimo ingombro richiesto durante l'uso."
+      }
+    ]
+  },
+  {
     "slug": "divano-schienale-alto-basso",
     "title": "Divano con schienale alto o basso: come scegliere il sostegno giusto",
     "excerpt": "Schienale alto, basso o poggiatesta regolabile? Confronta altezza utile, appoggio di spalle e nuca e prova le configurazioni negli showroom BeMade di Meda e Arcore.",
