@@ -39,6 +39,192 @@ export const CATEGORIES = [
 
 export const blogArticles: BlogArticle[] = [
   {
+    "slug": "divano-braccioli-stretti-larghi-larghezza-seduta",
+    "title": "Divano con braccioli stretti o larghi? Come scegliere la larghezza utile della seduta",
+    "excerpt": "Braccioli stretti o larghi: scopri quanto spazio rimane per sederti, confronta le misure e prova la composizione negli showroom BeMade di Meda e Arcore.",
+    "category": "Guida all'Acquisto",
+    "image": "/blog-media/divano-braccioli-stretti-larghi-larghezza-seduta.webp",
+    "imageAlt": "Divano chiaro con braccioli sottili e seduta ampia, accanto a una poltrona con appoggi più larghi in un soggiorno luminoso.",
+    "imageCaption": "Immagine illustrativa generata con IA: non raffigura un modello BeMade né uno showroom reale.",
+    "date": "2027-01-01",
+    "readTime": 10,
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Se stai scegliendo fra un divano con braccioli stretti e uno con braccioli larghi, parti da una misura che spesso passa in secondo piano: la larghezza utile della seduta. È lo spazio che hai effettivamente a disposizione fra i due braccioli, diverso dalla larghezza totale del mobile. A parità di ingombro, braccioli più sottili possono lasciare più spazio per sedersi. Un bracciolo largo, invece, può diventare un appoggio confortevole quando leggi, guardi la televisione o ti distendi. Nessuna delle due soluzioni è migliore per tutte le case."
+      },
+      {
+        "type": "paragraph",
+        "text": "La differenza si sente soprattutto quando hai uno spazio preciso da rispettare, ma non vuoi rinunciare alla comodità di chi si siede con te. In un appartamento a Monza, per esempio, il divano potrebbe dover convivere con un mobile vicino alla finestra; in una casa più grande della Brianza potresti invece avere libertà di scelta sulla larghezza. In entrambi i casi vale la pena confrontare non soltanto la silhouette del divano, ma anche le misure effettive della configurazione che userai."
+      },
+      {
+        "type": "heading",
+        "text": "Larghezza del divano e larghezza della seduta: due misure diverse"
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando leggi che un divano misura 210 centimetri, quella cifra comprende normalmente le due estremità del mobile. Non significa che tu abbia due metri e dieci su cui sederti: ci possono essere braccioli, imbottiture, parti strutturali sporgenti o cuscini laterali. Per capire quale porzione rimane utilizzabile, cerca nella scheda tecnica una voce dedicata alla larghezza della seduta. Se non è presente, chiedi al venditore di indicarla separatamente alla larghezza esterna."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un semplice confronto fra schede tecniche pubbliche chiarisce il punto. Nelle rispettive schede IKEA, SALTMYRAN a tre posti riporta 187 centimetri di larghezza complessiva e 158 di seduta; STOCKHOLM a tre posti riporta 211 centimetri di larghezza e 158 di seduta. Non sono modelli BeMade e non li stiamo confrontando per qualità o comfort: servono soltanto a mostrare come due mobili con quote esterne diverse possano offrire la stessa misura dichiarata per sedersi."
+      },
+      {
+        "type": "paragraph",
+        "text": "La differenza fra queste misure non coincide necessariamente con lo spessore esatto di ciascun bracciolo. Se la sagoma si allarga verso il pavimento, oppure se lo schienale avvolge la seduta, il punto più esterno può trovarsi a un'altezza diversa. La distanza fra le estremità interne dei braccioli può cambiare anche tra il fronte dei cuscini e il fondo. Per questo la misura della seduta dichiarata dal produttore o rilevata sul mobile completo è più affidabile di una sottrazione fatta su una fotografia."
+      },
+      {
+        "type": "heading",
+        "text": "Un esempio: stessi 210 centimetri, due modi di usarli"
+      },
+      {
+        "type": "paragraph",
+        "text": "Supponiamo che due persone stiano arredando un soggiorno nel quale hanno individuato uno spazio massimo per il solo divano di 210 centimetri, dopo aver tenuto conto del passaggio e degli altri arredi. Consideriamo due ipotetiche composizioni lineari, perfettamente simmetriche e con braccioli che occupano sempre lo stesso spazio all'altezza della seduta. Nella prima, ciascun bracciolo occupa 20 centimetri; nella seconda, ciascuno occupa 10 centimetri."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nel primo caso il calcolo è 210 meno 20 meno 20, cioè 170 centimetri utili. Nel secondo è 210 meno 10 meno 10, cioè 190 centimetri utili. Il divano non cambia larghezza totale, ma recupera 20 centimetri fra i braccioli. Sono misure dimostrative, non specifiche di prodotti in catalogo. Nella realtà vanno poi considerati gli elementi imbottiti e la forma dei braccioli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se le persone che usano il divano sono prevalentemente due, la prima soluzione potrebbe essere piacevole proprio per gli appoggi laterali. Se invece sullo stesso divano si siedono spesso tre amici, quei 20 centimetri possono rendere più agevole dividersi la seduta. Non equivalgono automaticamente a un posto aggiuntivo: il numero di persone dipende anche dalle corporature, dalla suddivisione dei cuscini e dal tipo di appoggio tra un posto e l'altro. Non scegliere da una divisione aritmetica soltanto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prova anche a invertire la domanda. Immagina di aver bisogno di 190 centimetri utili, ma di preferire davvero due braccioli da 20 centimetri. Nello stesso modello geometrico semplificato, il divano dovrebbe essere largo 230 centimetri invece di 210. Verifica allora se modificare la disposizione del soggiorno permetta quella dimensione senza compromettere una porta, un percorso o l'uso del mobile vicino. Se non è possibile, la decisione sui braccioli diventa parte del progetto, non un dettaglio estetico."
+      },
+      {
+        "type": "heading",
+        "text": "Quando ha senso scegliere braccioli stretti"
+      },
+      {
+        "type": "paragraph",
+        "text": "I braccioli sottili sono una soluzione da valutare se vuoi lasciare più spazio centrale senza aumentare la larghezza del divano. Possono essere particolarmente utili quando la seduta deve stare fra due pareti, accanto a una libreria che vuoi conservare oppure vicino a una zona di passaggio. Una forma leggera lascia inoltre più visibile il pavimento se il divano ha elementi sollevati da terra, ma questo effetto dipende dall'intero disegno, non dai soli braccioli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una famiglia che usa il soggiorno come punto d'incontro potrebbe preferire privilegiare lo spazio centrale rispetto alle estremità. Anche chi acquista un divano per un bilocale può apprezzare una seduta ben sfruttata. In entrambi i casi chiedi come il bracciolo si raccorda ai cuscini: un profilo sottile ma sporgente verso l'interno all'altezza delle spalle può influire sulla posizione in cui ti siedi. Misura il mobile e provalo, invece di giudicarlo soltanto dalla vista frontale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Uno spessore minore non implica automaticamente che il bracciolo sia duro o poco confortevole. Materiale, forma, altezza e imbottitura possono cambiare molto la sensazione. Durante la prova siediti vicino a un'estremità e appoggia l'avambraccio come faresti per leggere. Se devi sollevare la spalla o curvarti verso l'esterno per raggiungere l'appoggio, quella geometria potrebbe non adattarsi alla tua posizione abituale, a prescindere da quanta larghezza rimanga al centro."
+      },
+      {
+        "type": "heading",
+        "text": "Quando un bracciolo largo può valere quei centimetri"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un bracciolo ampio e ben sagomato può offrire un appoggio interessante a chi si distende spesso sul divano oppure ama sedersi in diagonale, con un cuscino vicino al lato. Può dare all'arredo una presenza più marcata, che in un ambiente spazioso diventa parte del linguaggio estetico. Un profilo ampio, tuttavia, non è necessariamente comodo: un bracciolo molto piatto e rigido si comporta diversamente da uno imbottito e arrotondato."
+      },
+      {
+        "type": "paragraph",
+        "text": "Considera anche l'altezza a cui appoggi il gomito. Uno stesso spessore, a due altezze diverse, produce due sensazioni diverse. Per qualcuno è più piacevole avere un appoggio relativamente basso quando si rilassa, per altri funziona meglio un appoggio più alto quando legge. Se in casa ci sono persone con preferenze differenti, provate entrambi i lati con la stessa postura, senza assumere che la scelta estetica di una persona corrisponda alle esigenze di tutti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Non dare per scontato che una superficie larga possa sostituire un tavolino. Un bicchiere o un piatto potrebbero essere instabili su un'imbottitura; l'appoggio di oggetti e il carico ammesso dipendono dalla destinazione prevista dal produttore. Se ti interessa avere una superficie per gli oggetti durante la serata, confronta anche un piccolo tavolino indipendente o un accessorio espressamente progettato per quella funzione. Potresti così scegliere il bracciolo per il comfort, anziché usarlo per risolvere due esigenze incompatibili."
+      },
+      {
+        "type": "heading",
+        "text": "Come misurare lo spazio disponibile in soggiorno"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prima di entrare in showroom, disegna una pianta semplice, anche a mano. Segna il tratto di parete o la porzione di pavimento che puoi destinare al divano e annota la posizione delle porte, delle finestre, dei termosifoni e degli altri mobili. Misura il punto più restrittivo, senza sottrarre due volte la stessa distanza. Se vuoi conservare un tavolino laterale, prendi nota del suo ingombro, non soltanto della distanza attuale dal muro."
+      },
+      {
+        "type": "paragraph",
+        "text": "Delimita sul pavimento il perimetro del divano che stai valutando con nastro removibile adatto alla superficie o con fogli di carta. Dentro quel perimetro, prova a rappresentare lo spazio che occuperebbero due braccioli diversi. Non devi disegnare una perfetta pianta tecnica: devi riuscire a vedere dove finisce la seduta e dove inizierebbe l'appoggio. Passeggia lungo il percorso che usi ogni giorno, apri la porta vicina e verifica se puoi raggiungere gli arredi senza dover cambiare abitudini."
+      },
+      {
+        "type": "paragraph",
+        "text": "Attenzione all'angolo del mobile. Se una parte del divano interferisce con una maniglia, una tenda raccolta o un elemento sporgente, spesso non basta avere qualche centimetro a disposizione all'altezza del pavimento. La misura utile è quella relativa all'altezza e alla forma effettiva del divano. Porta anche le misure del percorso di consegna: ingresso, ascensore e svolte più strette. Un mobile che può stare nella stanza non necessariamente riesce a entrarci assemblato."
+      },
+      {
+        "type": "heading",
+        "text": "Divani su misura, modulari e con penisola: cosa chiedere"
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando valuti una soluzione componibile, verifica se i braccioli fanno parte del modulo laterale oppure si aggiungono come elementi separati. Chiedi la larghezza completa della composizione, comprensiva di terminali, raccordi e qualsiasi accessorio scelto. Sommare le larghezze dei soli moduli centrali rischia di produrre un totale incompleto. Nel caso di una penisola, annota separatamente le misure del lato lungo e della parte che avanza nel soggiorno."
+      },
+      {
+        "type": "paragraph",
+        "text": "La personalizzazione non significa che ogni gruppo di elementi possa combinarsi liberamente. Alcune strutture sono progettate solo con certe tipologie di terminale, altre possono offrire possibilità diverse. Nella pagina BeMade dedicata ai divani su misura per Milano è descritto il lavoro sulle dimensioni della composizione; per sapere se un determinato bracciolo è realizzabile su un modello preciso, la verifica va fatta con il consulente. Chiedi una soluzione definita anziché presumere che tutte le varianti esistano."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando ricevi due preventivi, confrontali sulla configurazione disegnata e non soltanto sul nome del modello. Uno potrebbe comprendere un terminale ampio, l'altro uno stretto o un elemento senza bracciolo. Controlla la seduta utile dichiarata, gli eventuali meccanismi e il modo in cui sono collegati i moduli. Se hai esigenze di consegna particolari, chiedi quali parti possono essere trasportate separatamente e quali condizioni deve rispettare il passaggio. Annota le risposte sullo stesso disegno che userai per la scelta."
+      },
+      {
+        "type": "heading",
+        "text": "La prova in showroom: non limitarti a sederti al centro"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prova innanzitutto il posto che useresti più spesso, poi spostati vicino al bracciolo. Siediti con i piedi in una posizione naturale, come a casa, e prova per qualche minuto l'appoggio del gomito. Se preferisci distenderti, chiedi di fare una prova anche in quella posizione. Se usi spesso un cuscino sotto la testa, considera lo spazio occupato da quel cuscino insieme alla sagoma del bracciolo. Una prova al centro non racconta il posto laterale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Se acquisti il divano con un'altra persona, sedetevi contemporaneamente e cambiate posto. In una seduta unica, la sensazione può essere diversa rispetto a quella di un mobile con diversi cuscini. Osservate dove si trovano le giunture, se preferite stare più vicini o separati e se entrambi riuscite ad appoggiare le braccia senza occupare il posto dell'altro. Non cercate una misura ideale universale: la prova serve a capire quanto vi trovate bene nella configurazione che avete davanti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Infine, misurate o fatevi indicare le tre principali quote: ingombro complessivo, distanza interna fra i braccioli e altezza dell'appoggio rispetto alla seduta. Se il modello che state provando è diverso da quello che intendete ordinare, chiedete quali quote cambiano. Annotate anche quale rivestimento e quale imbottitura sono presenti nell'esemplare esposto, perché possono influire sulla sensazione durante la prova. Una fotografia del modello e del preventivo, se consentita, aiuta a ricordare la configurazione."
+      },
+      {
+        "type": "heading",
+        "text": "Scegliere il divano a Meda o Arcore: cosa portare"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se vivi a Milano, Monza o in Brianza e stai confrontando divani su misura, puoi consultare le pagine dedicate agli showroom BeMade di Meda e Arcore. Per rendere utile la visita, prepara le misure della stanza, l'ingombro massimo consentito, una foto d'insieme e una preferenza iniziale sui braccioli. Se non hai ancora deciso fra due forme, chiedi di confrontare larghezza utile e comfort in due configurazioni compatibili con le tue necessità. Non è indispensabile aver già scelto un modello."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prima di organizzarti controlla i riferimenti aggiornati della sede e, se cerchi una particolare variante, chiedi se è possibile vederla o provarla. L'obiettivo è tornare a casa con una configurazione comprensibile: quanto spazio occuperà, quanto spazio rimarrà per sedersi e come funzioneranno gli appoggi laterali. La scelta migliore è quella che tiene insieme queste tre risposte con il modo in cui vivi realmente il soggiorno, non quella che sembra più grande guardandola in una fotografia."
+      },
+      {
+        "type": "heading",
+        "text": "Schede tecniche e approfondimenti"
+      },
+      {
+        "type": "links",
+        "items": [
+          {
+            "label": "BeMade: divani su misura per Milano",
+            "href": "/divani-su-misura/milano"
+          },
+          {
+            "label": "Showroom BeMade di Meda",
+            "href": "/showroom-meda"
+          },
+          {
+            "label": "Showroom BeMade di Arcore",
+            "href": "/showroom-arcore"
+          },
+          {
+            "label": "Come valutare la profondità della seduta",
+            "href": "/blog/profondita-seduta-divano-prova-showroom"
+          },
+          {
+            "label": "Come misurare il passaggio per la consegna",
+            "href": "/blog/misurare-passaggio-divano-consegna"
+          },
+          {
+            "label": "IKEA SALTMYRAN a tre posti: sezione misure",
+            "href": "https://www.ikea.com/it/it/p/saltmyran-divano-a-3-posti-oereryd-grigio-beige-40618514/"
+          },
+          {
+            "label": "IKEA STOCKHOLM a tre posti: sezione misure",
+            "href": "https://www.ikea.com/it/it/p/stockholm-divano-a-3-posti-seglora-naturale-80245051/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "divano-relax-spazio-apertura-distanza-parete",
     "title": "Divano relax: quanto spazio serve per aprirlo senza ingombrare il soggiorno?",
     "excerpt": "Quanto spazio lasciare tra divano relax e parete? Misura l’ingombro aperto, il passaggio davanti e il movimento zero wall. Porta le quote negli showroom BeMade di Meda e Arcore.",
